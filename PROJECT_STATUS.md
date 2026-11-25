@@ -16,7 +16,7 @@
   - Mapped all `1,644` JNI exports (`analysis/native-libraries/jni_mapping.json`) and generated full ARM64 annotated disassembly reports (`analysis/native-libraries/reports/`)
   - Disassembled `libICBleProtocol.so` (`1.1.0_build_615_122fd14_20260907110553`, `ICBleScale27Protocol`) and `libICBodyFatAlgorithms.so`, recovering exact `0x118`-byte input and 77-field `0x24c`-byte result struct layouts and Big-Endian `MStreamBuffer` wire codecs
 - [x] **Captured Live `SSW526` Advertisement & Identified Exact Protocol**:
-  - Physical `SSW526` (`80:F4:16:BA:3A:90`) captured in `captures/advertisements/scan_20261125_094940.json` advertising `0000ffb0-0000-1000-8000-00805f9b34fb` + Bleak manufacturer data `{"10156": "90 3a ba 16 f4 80 01"}` (`0x27AC` LE -> `ac 27 90 3a ba 16 f4 80 01`)
+  - Physical `SSW526` (`AA:BB:CC:DD:EE:FF`) captured in `captures/advertisements/scan_20261125_094940.json` advertising `0000ffb0-0000-1000-8000-00805f9b34fb` + Bleak manufacturer data `{"10156": "ff ee dd cc bb aa 01"}` (`0x27AC` LE -> `ac 27 ff ee dd cc bb aa 01`)
   - Identified protocol version: `proto_major=2`, `device_subtype=7` -> `ICWeightScale27Worker` -> **`ICBleProtocolVerScaleNew2` (`106`)** (`ICBleScale27Protocol`)
 - [x] **Correlated Live GATT Sequence & Physical Weigh-In Bit-for-Bit**:
   - Extracted & parsed Samsung `BTSNOOP_LOG_SUMMARY` (`6,990` records, confirmed `0` ACL/ATT packets under default `INIT_gd_hal_snoop_logger_filtering=true`) + Android `logcat` from `bugreport_20261125_095058.zip`
@@ -32,7 +32,7 @@
 ## Remaining Live Windows Weigh-In Capture Objective
 
 - [ ] **Execute Live Windows Physical Weigh-In Verification**:
-  1. Ensure `Dr Trust 360` on the phone is closed (or phone Bluetooth is OFF so Android doesn't race the connection), step onto `SSW526` (`80:F4:16:BA:3A:90`), and run either:
+  1. Ensure `Dr Trust 360` on the phone is closed (or phone Bluetooth is OFF so Android doesn't race the connection), step onto `SSW526` (`AA:BB:CC:DD:EE:FF`), and run either:
      - `python tools/ble/ssw526_capture_decode.py --init --correlate` (raw capture `.json`/`.csv`/`.bin` + live decode), **OR**
      - `python -m src.application.measure --device SSW526 --height 167 --age 23 --sex 1` (end-to-end report).
   2. Archive a sanitized real wire `.bin`/`.json` fixture from the live Bleak session into `tests/fixtures/` and confirm zero deviations.

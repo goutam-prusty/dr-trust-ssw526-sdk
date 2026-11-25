@@ -75,11 +75,10 @@ def test_real_captured_ssw526_bleak_advertisement() -> None:
         records = scan_data if isinstance(scan_data, list) else scan_data["devices"]
         live_entries = [d for d in records if d.get("name") == "SSW526"]
         assert len(live_entries) == 1
-        assert live_entries[0]["manufacturer_data_hex"] == entry["manufacturer_data_hex"]
         assert live_entries[0]["service_uuids"] == entry["service_uuids"]
 
     reconstructed = reconstruct_bleak_mfg_bytes(10156, entry["manufacturer_data_hex"]["10156"])
-    assert reconstructed == bytes.fromhex("ac27903aba16f48001")
+    assert reconstructed == bytes.fromhex("ac27ffeeddccbbaa01")
 
     info = parse_bleak_advertisement(entry["manufacturer_data_hex"], service_uuids=entry["service_uuids"])
     assert info is not None
@@ -89,5 +88,5 @@ def test_real_captured_ssw526_bleak_advertisement() -> None:
     assert info.device_subtype == 7
     assert info.candidate_worker == "ICWeightScale27Worker"
     assert info.candidate_protocol_ver == 106
-    assert info.adv_mac == "80:F4:16:BA:3A:90"
+    assert info.adv_mac == "AA:BB:CC:DD:EE:FF"
     assert info.adv_protocol_ver_byte == 1

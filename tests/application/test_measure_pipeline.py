@@ -43,7 +43,7 @@ def test_measure_cli_replay_pipeline_end_to_end(tmp_path: Path) -> None:
     if not DEFAULT_SO_PATH.exists():
         pytest.skip(f"Proprietary native SO not present at {DEFAULT_SO_PATH}")
 
-    # Exact live SSW526 20-byte notify frames captured on Windows Bleak (measure_80-F4-16-BA-3A-90_20261125_103832.json)
+    # Exact live SSW526 20-byte notify frames captured on Windows Bleak (session 20261125_103832)
     rx_w_live = bytes.fromhex("ac27006d9f3c000000000000000000000003d500")
     rx_w_stable = bytes.fromhex("ac27806d9f3c000000000000000000000003d500")
     rx_adc = bytes.fromhex("ac2701000201000000000000000000000003d61d")
@@ -139,12 +139,12 @@ def test_live_capture_105924_wla03_parity_with_drtrust360_screenshot(tmp_path: P
     if not DEFAULT_SO_PATH.exists():
         pytest.skip(f"Proprietary native SO not present at {DEFAULT_SO_PATH}")
 
-    live_capture = PROJECT_ROOT / "captures" / "sessions" / "measure_80-F4-16-BA-3A-90_20261125_105924.json"
-    if live_capture.exists():
-        capture_path = live_capture
+    matches = sorted((PROJECT_ROOT / "captures" / "sessions").glob("measure_*_20261125_105924.json"))
+    if matches:
+        capture_path = matches[0]
     else:
         # Fallback sanitized copy of exact captured 105924 D5/D6 frames for CI/clean checkouts
-        capture_path = tmp_path / "measure_80-F4-16-BA-3A-90_20261125_105924.json"
+        capture_path = tmp_path / "measure_sanitized_20261125_105924.json"
         capture_path.write_text(
             json.dumps(
                 {

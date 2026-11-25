@@ -1,7 +1,7 @@
 {
   "source": "captures/advertisements/scan_20261125_094940.json (SSW526 entry only; nearby unrelated devices removed)",
   "timestamp": "2026-11-25T04:19:40.423289+00:00",
-  "address": "80:F4:16:BA:3A:90",
+  "address": "AA:BB:CC:DD:EE:FF",
   "name": "SSW526",
   "local_name": "SSW526",
   "rssi": -54,
@@ -9,6 +9,6 @@
     "0000ffb0-0000-1000-8000-00805f9b34fb"
   ],
   "manufacturer_data_hex": {
-    "10156": "90 3a ba 16 f4 80 01"
+    "10156": "ff ee dd cc bb aa 01"
   }
 }

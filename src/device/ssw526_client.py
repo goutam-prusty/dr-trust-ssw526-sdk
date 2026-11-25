@@ -52,7 +52,7 @@ from src.reports.builder import (  # noqa: E402
     build_legacy_report_dict,
 )
 
-DEFAULT_SSW526_ADDRESS = "80:F4:16:BA:3A:90"
+DEFAULT_SSW526_ADDRESS = "00:00:00:00:00:00"
 LOGGER = logging.getLogger("ssw526.ble")
 
 
@@ -77,7 +77,7 @@ def compute_body_composition_report(
 
 async def discover_ssw526_address(timeout: float = 8.0, preferred_address: str | None = None) -> str:
     """Scan passively for `SSW526` and verify its `0xAC 0x27` Scale27 advertisement."""
-    if preferred_address:
+    if preferred_address and preferred_address != DEFAULT_SSW526_ADDRESS:
         recs = await scan_ble_devices(timeout=min(timeout, 5.0), address_filter=preferred_address)
         if recs:
             return recs[0].address

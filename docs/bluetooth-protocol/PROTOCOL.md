@@ -1,6 +1,6 @@
 # Dr Trust Legend 526 (SSW526) — Preliminary BLE Protocol Specification
 
-**Device Under Test**: Dr Trust Legend 526 (`SSW526`, S/N `W52625020515735`)  
+**Device Under Test**: Dr Trust Legend 526 (`SSW526`, S/N `<SSW526_SERIAL>`)  
 **Companion App**: DrTrust 360 (`com.nurecausa.drtrustscaleconnect` v7.4.9, `versionCode=190`)  
 **SHA-256 of Reference APK**: `2C9B5D85F7B682E161C7EE5571D9504EA741B29219E081F87685D0CF9E7BDEDC`  
 
@@ -35,11 +35,11 @@ Every protocol claim in this document is annotated with an evidence level:
    `ICDeviceManager.getScanResult` ([ICDeviceManager.java](file:///d:/dr-trust-reverse-engineering/analysis/jadx/sources/cn/icomon/icdevicemanager/ICDeviceManager.java#L680-L755)) and `ICBleHandler.onDiscoverPeripheral` parse AD records using `ICScanRecord` (`0x02/0x03` 16-bit Service UUIDs, `0x09` Local Name, `0x16` Service Data, `0xFF` Manufacturer Data).
    - Special manufacturer headers handled include `0xAC` (`-84`) / `0xCA` (`-54`), dual-manufacturer-record packets (promoting index `1` and injecting `0000FFB0-...`), `PPlusOTA`, `wliot.` (`FE95`), and `CMB` prefixes.
 3. **Target `SSW526` Advertisement Payload [Confirmed]**:  
-   Observed live from physical `SSW526` (`80:F4:16:BA:3A:90`, RSSI `-54`) in [scan_20261125_094940.json](file:///d:/dr-trust-reverse-engineering/captures/advertisements/scan_20261125_094940.json):
+   Observed live from physical `SSW526` (`AA:BB:CC:DD:EE:FF`, RSSI `-54`) in [scan_20261125_094940.json](file:///d:/dr-trust-reverse-engineering/captures/advertisements/scan_20261125_094940.json):
    - Local Name: `"SSW526"`
    - Service UUID: `0000ffb0-0000-1000-8000-00805f9b34fb`
-   - Bleak Manufacturer Data: `{"10156": "90 3a ba 16 f4 80 01"}` (`10156 = 0x27AC` LE -> reconstructed AD payload `ac 27 90 3a ba 16 f4 80 01`)
-   - Decoded fields: magic `0xAC`, flags `0x27` (`Connect`, `proto_major=2`, `device_subtype=7`), reversed MAC `80:F4:16:BA:3A:90`, `protocol_ver=1` -> **`ICWeightScale27Worker` / `ICBleProtocolVerScaleNew2` (`106`)**.
+   - Bleak Manufacturer Data: `{"10156": "ff ee dd cc bb aa 01"}` (`10156 = 0x27AC` LE -> reconstructed AD payload `ac 27 ff ee dd cc bb aa 01`)
+   - Decoded fields: magic `0xAC`, flags `0x27` (`Connect`, `proto_major=2`, `device_subtype=7`), reversed MAC `AA:BB:CC:DD:EE:FF`, `protocol_ver=1` -> **`ICWeightScale27Worker` / `ICBleProtocolVerScaleNew2` (`106`)**.
 
 ---
 
@@ -63,7 +63,7 @@ Observed live in Android `bta_gattc_display_explore_record` on `SM-A556E` (MTU n
 ## 4. Connection Lifecycle, Commands & Packet Encoding (`ICWeightScale27Worker` / `ver=106`)
 
 1. **Non-Bonded Central Connectivity [Confirmed on Android Stack]**:
-   - `dumpsys bluetooth_manager` confirms `SSW526` (`80:F4:16:BA:3A:90`) uses unencrypted / unbonded BLE (`Pairing Algorithm LE: N/A`, `Encryption status LE: N/A`), and `DrTrust 360` closes its GATT client after each session (`REASON_UNREGISTER_CLIENT`), allowing Windows/Bleak to connect directly whenever `DrTrust 360` is disconnected.
+   - `dumpsys bluetooth_manager` confirms `SSW526` (`AA:BB:CC:DD:EE:FF`) uses unencrypted / unbonded BLE (`Pairing Algorithm LE: N/A`, `Encryption status LE: N/A`), and `DrTrust 360` closes its GATT client after each session (`REASON_UNREGISTER_CLIENT`), allowing Windows/Bleak to connect directly whenever `DrTrust 360` is disconnected.
 2. **Initialization & Measurement Sequence in `ICWeightScale27Worker` [Confirmed in Java/Smali + Live Logs]** ([ICWeightScale27Worker.java](file:///d:/dr-trust-reverse-engineering/analysis/jadx/sources/cn/icomon/icdevicemanager/manager/worker/scale/ICWeightScale27Worker.java#L885-L1051)):
    - `getDeviceType()` for `Connect` + `deviceSubType = 7` evaluates to **`0x20 | 0x07 = 0x27`**.
    - Upon discovering service `0000FFB0-...` (`FFB1` Write `prop=0x08` -> write-with-response):

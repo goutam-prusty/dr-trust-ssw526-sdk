@@ -83,7 +83,7 @@ def test_scale27_encode_user_info_0xd1() -> None:
 
 
 def test_scale27_rx_weight_0xd5_live_observed_values() -> None:
-    # Real captured SSW526 20-byte 0xD5 frames (measure_80-F4-16-BA-3A-90_20261125_103832.json)
+    # Real captured SSW526 20-byte 0xD5 frames (session 20261125_103832)
     raw_unstable = bytes.fromhex("ac27006d9f3c000000000000000000000003d500")
     raw_stable = bytes.fromhex("ac27806d9f3c000000000000000000000003d500")
 
@@ -127,7 +127,7 @@ def test_scale27_rx_weight_0xd5_live_observed_values() -> None:
 
 
 def test_scale27_rx_adc_0xd6_live_observed_impedance() -> None:
-    # Real captured SSW526 20-byte 0xD6 frame (measure_80-F4-16-BA-3A-90_20261125_103832.json)
+    # Real captured SSW526 20-byte 0xD6 frame (session 20261125_103832)
     raw_adc = bytes.fromhex("ac2701000201000000000000000000000003d61d")
     frame = decrypt_scale27_frame(raw_adc)
     assert frame.status == "perfect"

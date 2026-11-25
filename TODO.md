@@ -18,8 +18,8 @@
 ## P2 — Phase 2: BLE Protocol Discovery & Toolkit (Advertisement Verified; Raw ATT Capture Pending)
 - [x] Document preliminary SSW526 BLE protocol in `docs/bluetooth-protocol/PROTOCOL.md` with evidence levels
 - [x] Build `tools/ble/` Bleak toolkit (`ble_device.py`, `scan_devices.py`, `inspect_gatt.py`, `capture_session.py`, `export_capture.py`)
-- [x] Capture live `SSW526` BLE advertisement (`80:F4:16:BA:3A:90`, `0000ffb0`, company ID `10156 = 0x27AC` -> `ac 27 90 3a ba 16 f4 80 01`) in `captures/advertisements/scan_20261125_094940.json`
-- [ ] **[User Action Required]** Step onto `SSW526` while running `python tools/ble/capture_session.py 80:F4:16:BA:3A:90 --duration 25` (or with Android HCI Full snoop enabled) to capture raw wire ATT/GATT frames
+- [x] Capture live `SSW526` BLE advertisement (`AA:BB:CC:DD:EE:FF`, `0000ffb0`, company ID `10156 = 0x27AC` -> `ac 27 ff ee dd cc bb aa 01`) in `captures/advertisements/scan_20261125_094940.json`
+- [ ] **[User Action Required]** Step onto `SSW526` while running `python tools/ble/capture_session.py AA:BB:CC:DD:EE:FF --duration 25` (or with Android HCI Full snoop enabled) to capture raw wire ATT/GATT frames
 
 ## P3 — Phase 3: Android Runtime & Split Native Library Analysis (Protocol & BFA Verified Against Live Weigh-In)
 - [x] Create `tools/instrumentation/collect_device_info.ps1`, `capture_logcat.ps1`, `pull_split_apks.ps1`, and `collect_bt_snoop.ps1`
