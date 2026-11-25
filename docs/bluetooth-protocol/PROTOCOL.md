@@ -60,41 +60,27 @@ Observed live in Android `bta_gattc_display_explore_record` on `SM-A556E` (MTU n
 
 ---
 
-## 4. Connection Lifecycle, Commands & Packet Encoding
+## 4. Connection Lifecycle, Commands & Packet Encoding (`ICWeightScale27Worker` / `ver=106`)
 
-1. **Initialization Sequence in `ICWeightScaleNewWorker` [Confirmed in Worker]** ([ICWeightScaleNewWorker.smali](file:///d:/dr-trust-reverse-engineering/analysis/apktool/smali_classes4/cn/icomon/icdevicemanager/manager/worker/scale/ICWeightScaleNewWorker.smali#L4211-L4280)):
-   - Checks `communication_type`: if `ICDeviceCommunicationTypeBroadcast`, stays in scan mode; otherwise initiates GATT connect.
-   - Upon discovering service `0000FFB0-...`:
-     1. Calls `setNotify(true, "0000FFB0-...", "0000FFB2-...")`.
-     2. Sleeps `100 ms`.
-     3. Calls `updateUnit(userInfo.weightUnit)` (`encodeData({"device_type": 0x20, "unit": weightUnit.getValue()}, opcode=4)` -> writes to `0000FFB1-...` with response).
-     4. Calls `updateTime()`.
-     5. Fires `ICWUploadEventTypeConnected`.
-2. **Protocol Framing & Encryption / Checksums [Unknown — Native Code]**:
-   - All low-level encoding/decoding in Icomon workers delegates via JNI to `cn.icomon.icbleprotocol.ICBleProtocol` (`System.loadLibrary("ICBleProtocol")`) ([ICBleProtocol.java](file:///d:/dr-trust-reverse-engineering/analysis/jadx/sources/cn/icomon/icbleprotocol/ICBleProtocol.java)).
-   - Supported `ICBleProtocolVer` values include `ICBleProtocolVerScale` (`100`), `BroadcastScale` (`101`), `BroadcastScaleBM15` (`102`), `ScaleAE` (`103`), `ScaleA4` (`104`), `ScaleNew` (`105`), `ScaleNew2` (`106`), `WeightGeneral` (`107`), `WeightGeneralV2` (`108`), `BalanceScale` (`109`).
-   - Decoded notification maps inside `ICWeightScaleNewWorker` include packet type IDs (`package_type`: `0xA0`, `0xA4`, `0xA5`, `0xA6`, `0xA8`, `0xA9`, `0xAD`, `0xC0`, `0xC4`) containing weight fields (`weight_kg`, `weight_lb`, `weight_st`, `weight_g`, `precision_*`), `temperature`, `hr`, `adc`/`adc1`, `dianji` (electrode count), and `bfaType` ([ICWeightScaleNewWorker.smali](file:///d:/dr-trust-reverse-engineering/analysis/apktool/smali_classes4/cn/icomon/icdevicemanager/manager/worker/scale/ICWeightScaleNewWorker.smali#L183-L2565)).
-3. **Native `libICBleProtocol.so` Framing & Advertisement Classification [Confirmed in Native Binary / Hypothesis for `SSW526`]**:
-   - **Extracted Library**: `libICBleProtocol.so` (`arm64-v8a`, `1,886,056` B, SHA-256 `A3AEC3A3C8AEBC3B614F7E5ECA8526D270677243F92F40F3F6251CEABF4B8E7C`), `ICBleProtocolFactory::version()` = `"1.1.0_build_615_122fd14_20260907110553"`.
-   - **Advertisement Classification (`ICBleHandler.java:888-895, 1047-1170` + [ICWorkerManager.java](file:///d:/dr-trust-reverse-engineering/analysis/jadx/sources/cn/icomon/icdevicemanager/manager/worker/ICWorkerManager.java#L355-L399))**:
-     - If `FFB0` service UUID is present and 16-byte mfg data has `mfg[14] == 0xAC && mfg[15] == 0x26`, `ICBleHandler` permutes `[14:16] + [8:14] + [0:8]`.
-     - Byte `0` is `0xAC` or `0xCA`; Byte `1` bit 7 selects `Connect` (`0`) vs `Broadcast` (`1`), bits `6..4` (`proto_major`) and bits `3..0` (`device_subtype`) dispatch to `ICWeightScaleWoker` (`ver=100`, `major=0`), `ICWeightScaleNewWorker` (`ver=105`, `major=2, sub=0`), `ICWeightScaleA4Worker` (`ver=104`, `sub in {3..6}`), `ICWeightScale27Worker` (`ver=106`, `sub in {7,9,10}`), or `ICWeightScaleV3Worker` (`ver=107/108`, `sub in {8,11,12,13}`).
-   - **TX Framing & Checksums (`ICBleScaleNewProtocol::splitData @ 0x173a6c`, `ICBleScaleProtocol::splitData @ 0x18027c`)**:
-     - Outgoing `0xAC` packets append a 1-byte checksum `sum(buf[2:8]) & 0xFF` (verified against `encodeUnitData`: `AC <devType> FE 06 <unit> 00 CC <chk>`).
-     - `ICBleScaleGeneralProtocol::checksum @ 0x14e3ac` sums bytes `0..min(16, len-1)` mod 256.
-   - **RX Notification Verification (`ICBleScaleNewProtocol::getProtocolData @ 0x173ba0`)**:
-     - Reads opcode `cmd = (int8)buf[1]`; when `cmd < 0`, skips 6 bytes, handles `0xA3`/`0xA5` 6-byte short vs 18-byte frames, XOR-deobfuscates body bytes with `(cmd & 0xFF)`, and checks `(sum(body[:-1]) & 0x1F) == (trailer & 0x1F)`.
-     - Full protocol disassembly notes live in [NATIVE_ANALYSIS_PHASE3.md](file:///d:/dr-trust-reverse-engineering/docs/reverse-engineering/NATIVE_ANALYSIS_PHASE3.md). Live physical `SSW526` capture is still required to confirm which `ICBleProtocolVer` and AD payload hardware `W52625020515735` emits.
+1. **Non-Bonded Central Connectivity [Confirmed on Android Stack]**:
+   - `dumpsys bluetooth_manager` confirms `SSW526` (`80:F4:16:BA:3A:90`) uses unencrypted / unbonded BLE (`Pairing Algorithm LE: N/A`, `Encryption status LE: N/A`), and `DrTrust 360` closes its GATT client after each session (`REASON_UNREGISTER_CLIENT`), allowing Windows/Bleak to connect directly whenever `DrTrust 360` is disconnected.
+2. **Initialization & Measurement Sequence in `ICWeightScale27Worker` [Confirmed in Java/Smali + Live Logs]** ([ICWeightScale27Worker.java](file:///d:/dr-trust-reverse-engineering/analysis/jadx/sources/cn/icomon/icdevicemanager/manager/worker/scale/ICWeightScale27Worker.java#L885-L1051)):
+   - `getDeviceType()` for `Connect` + `deviceSubType = 7` evaluates to **`0x20 | 0x07 = 0x27`**.
+   - Upon discovering service `0000FFB0-...` (`FFB1` Write `prop=0x08` -> write-with-response):
+     1. Calls `setNotify(true, "0000FFB0-...", "0000FFB2-...")` (CCCD write `0x01 0x00`).
+     2. Sleeps `50 ms`, transmits `updateUserList()` (`encodeData(opcode=2)` -> `0xD1` paired 7-byte user slot frames, if any user has `weight >= 1.0 kg`).
+     3. Sleeps `50 ms`, transmits `updateInfo()` (`encodeData(opcode=1)` -> `0xD0` 20-byte time, UTC offset in 15-min units, unit, height, weight, age, sex, target weight, feature flags).
+     4. Resends `updateInfo()` (`0xD0`) every `1.0 s` (up to `8` retries) until the first `FFB2` notification arrives (`_checkTimer` stopped on first packet).
+     5. Upon receiving `0xD6` ADC/impedance frame, calculates body composition via `ICBodyFatAlgorithms.calc` (`ICBFATypeWLA03 = 2`) and sends `sendReplyCMD(0xD6)` (`0xDF`, `operate_type=4`, `reply_cmd=0xD6`).
+3. **Wire Framing, Checksums & Big-Endian `MStreamBuffer` [Confirmed in `libICBleProtocol.so`]** ([ble_scale27_disasm.txt](file:///d:/dr-trust-reverse-engineering/analysis/native-libraries/reports/ble_scale27_disasm.txt), implemented in [ssw526_codec.py](file:///d:/dr-trust-reverse-engineering/src/protocol/ssw526_codec.py)):
+   - **Endianness**: `MStreamBuffer` defaults `isLittleEndian = 0` (`0xa16e8`), so all multi-byte integers (`WriteShort`, `WriteInt`, `ReadShort`, `ReadInt`) are **Big-Endian**.
+   - **TX `splitData` (`0x12c96c`)**: All `0xD0`/`0xD1`/`0xDF` commands are 20 bytes ending in `[cmd, sum(buf[2:19]) & 0xFF]`.
+   - **RX `getProtocolData` (`0x12ca94`)**: When `(int8)buf[1] < 0` (`0xD5`, `0xD6`, `0xD7`), skips 6 bytes at `[2:8]`, reads 18 bytes at `[8:26]`, XORs all 18 bytes with `buf[1]`, verifies `(sum(body[:17]) & 0x1F) == (body[17] & 0x1F)`, and extracts `unit = body[17] >> 5`, `alg_type = body[15]`.
+   - **`0xD5` Weight Packing (`decodeWeightData`)**: 32-bit BE integer (`body[1:5]`) holds `weight_g = packed & 0x3FFFF`, `kg_div = (packed >> 18) & 7`, `lb_div = (packed >> 21) & 7`, `dianji` bit 24, `support_hr/ph/zx/temp` bits 25–28, `state` (stabilized) bit 31. Precision is `2 if kg_div <= 2 else 1` (`kg_div=3 -> 0.1 kg` `ROUND_HALF_UP`).
 
 ---
 
-## 5. Measurement Data & Calculation Handoff
+## 5. Independent Measurement Pipeline & Next Live Capture
 
-1. **What the Scale Transmits [Strongly Inferred from SDK]**:
-   - Four-electrode Icomon scales transmit stabilized/live weight, unit/precision, electrode count, and raw bioelectrical impedance (`adc` / `imp` in Ohms, and optionally `hr` / `temperature` depending on hardware features). Notice `ICWeightScaleV3Worker` also parses a `calc_type` / `fun_open_imp` capability descriptor (`0xA1`/`0xAA`) ([ICWeightScaleV3Worker.java](file:///d:/dr-trust-reverse-engineering/analysis/jadx/sources/cn/icomon/icdevicemanager/manager/worker/scale/ICWeightScaleV3Worker.java#L477-L550)).
-   - In `DrTrust 360`, `IcomonRepositoryImp` receives `ICWeightData` and, if `weightData.imp <= 0.0`, falls back to `552.0` before calling `reCalcBodyFatWithWeightData` (`ICBodyFatAlgorithms`) ([IcomonRepositoryImp.java](file:///d:/dr-trust-reverse-engineering/analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/repository/scale/IcomonRepositoryImp.java#L736-L745)).
-   - Furthermore, `IcomonRepositoryImp` populates `SSW526` (`"body_composition_scale_526"`) as a 4-electrode scale (`whr=0.0`, `smi=0.0`, segmental fields `0.0`), unlike `SSW527`/`532`/`533` ([ble_inventory.json](file:///d:/dr-trust-reverse-engineering/analysis/bluetooth/ble_inventory.json)).
-2. **Next Required Evidence**:
-   - Run `tools/ble/scan_devices.py` while stepping on `SSW526` to confirm advertisement MAC, local name, manufacturer payload, and service UUIDs.
-   - Connect via `tools/ble/inspect_gatt.py` and `tools/ble/capture_session.py` to log actual GATT handles/properties/notifications.
-   - Connect Android phone via ADB to pull the ABI split APK containing `libICBleProtocol.so` and `libICBodyFatAlgorithms.so`, plus capture `logcat` / BT HCI snoop during a live measurement.
+1. **Standalone CLI & Controller**: Implemented in [ssw526_capture_decode.py](file:///d:/dr-trust-reverse-engineering/tools/ble/ssw526_capture_decode.py), [ssw526_client.py](file:///d:/dr-trust-reverse-engineering/src/device/ssw526_client.py), and [measure.py](file:///d:/dr-trust-reverse-engineering/src/application/measure.py) (`python -m src.application.measure --device SSW526`).
+2. **Final Live Wire Validation**: Step onto `SSW526` (`80:F4:16:BA:3A:90`) while `DrTrust 360` is closed and execute `python -m src.application.measure --device SSW526` to archive an immutable raw Bleak `.bin`/`.json` weigh-in fixture under `tests/fixtures/`.

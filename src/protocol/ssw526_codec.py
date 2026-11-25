@@ -7,15 +7,17 @@ Derived verbatim from ARM64 disassembly of `libICBleProtocol.so`:
   - `ICBleScale27Protocol::decodeAdcData` (`0x11ea68`)
   - `ICBleScale27Protocol::decodeOtherData` (`0x11ff94`)
   - `ICBleScale27Protocol::encodeTimeAndUserInfo` (`0x128bf0`)
+  - `ICBleScale27Protocol::encodeUserInfo` (`0x1293c8`)
   - `ICBleScale27Protocol::encodeLightSetting` (`0x12c46c`)
   - `ICBleScale27Protocol::splitData` (`0x12c96c`)
-  - `ICWeightScale27Worker.java` (lines 220-645, 892-1424)
+  - `ICWeightScale27Worker.java` (lines 220-645, 885-1424)
 """
 
 from __future__ import annotations
 
 import struct
 from dataclasses import dataclass
+from decimal import Decimal, ROUND_HALF_UP
 from typing import Any
 
 # Observed live GATT attributes for SSW526 (0000ffb0 service, SM-A556E explore log)
@@ -24,7 +26,11 @@ CHAR_FFB1_WRITE_UUID = "0000ffb1-0000-1000-8000-00805f9b34fb"
 CHAR_FFB2_NOTIFY_UUID = "0000ffb2-0000-1000-8000-00805f9b34fb"
 SERVICE_DEVINFO_UUID = "0000180a-0000-1000-8000-00805f9b34fb"
 
+# ICWeightScale27Worker.getDeviceType(): Connect (0x20) | deviceSubType (0x07) = 0x27
+DEVICE_TYPE_SSW526 = 0x27
+
 CMD_CENTER_DATA = 0xD0
+CMD_USER_INFO = 0xD1
 CMD_WEIGHT_DATA = 0xD5
 CMD_ADC_DATA = 0xD6
 CMD_OTHER_DATA = 0xD7
@@ -32,6 +38,23 @@ CMD_HISTORY_DATA = 0xD8
 CMD_BURN_URL = 0xDC
 CMD_GET_PARAM = 0xDD
 CMD_LIGHT_SETTING = 0xDF
+
+PROVENANCE_TIME_AND_USER_INFO = "ICWeightScale27Worker.updateInfo() -> encodeData(opcode=1) -> ICBleScale27Protocol::encodeTimeAndUserInfo (0xD0)"
+PROVENANCE_USER_INFO = "ICWeightScale27Worker.updateUserList() -> encodeData(opcode=2) -> ICBleScale27Protocol::encodeUserInfo (0xD1)"
+PROVENANCE_REPLY_CMD = "ICWeightScale27Worker.sendReplyCMD() -> encodeData(opcode=0xDF, operate_type=4) -> encodeLightSetting (0xDF)"
+PROVENANCE_WAKEUP = "ICWeightScale27Worker.sendWakeUp() -> encodeData(opcode=0xDF, operate_type=3) -> encodeLightSetting (0xDF)"
+
+
+@dataclass
+class UserSlot:
+    """User slot payload serialized in `0xD0` (`encodeTimeAndUserInfo`) and `0xD1` (`encodeUserInfo`)."""
+
+    user_index: int
+    height_cm: int
+    weight_kg: float
+    age: int
+    sex: int  # 1=Male, 2=Female
+    people_type: int = 0  # 0=Normal, 1=SportsMan
 
 
 @dataclass
@@ -54,9 +77,26 @@ def tx_checksum_scale27(frame19: bytes) -> int:
     return sum(frame19[2:19]) & 0xFF
 
 
+def _encode_weight_u16(weight_kg: float, people_type: int, protocol_ver: int) -> int:
+    weight_x100 = int(round(weight_kg * 100.0)) & 0xFFFF
+    if (protocol_ver - 1) < 2 and people_type == 1:
+        weight_x100 |= 0x8000
+    return weight_x100
+
+
+def _round_kg(weight_g: int, precision_kg: int) -> float:
+    q = Decimal("0.01") if precision_kg >= 2 else Decimal("0.1")
+    return float(Decimal(str(weight_g / 1000.0)).quantize(q, rounding=ROUND_HALF_UP))
+
+
+def _kg_precision_from_div(kg_div: int) -> int:
+    """Match ARM64 `decodeWeightData` (`cmp w26, #2; mov w8, #1; cinc w28, w8, ls`)."""
+    return 2 if kg_div <= 2 else 1
+
+
 def encode_time_and_user_info(
     *,
-    device_type: int,
+    device_type: int = DEVICE_TYPE_SSW526,
     epoch_seconds: int,
     utc_offset_seconds: int,
     unit: int,
@@ -73,12 +113,10 @@ def encode_time_and_user_info(
     protocol_ver: int = 1,
 ) -> bytes:
     """Build the 20-byte `0xD0` time & user config packet written to `0000FFB1`."""
-    weight_x100 = int(round(weight_kg * 100.0)) & 0xFFFF
-    if (protocol_ver - 1) < 2 and people_type == 1:
-        weight_x100 |= 0x8000
+    weight_x100 = _encode_weight_u16(weight_kg, people_type, protocol_ver)
     target_x100 = int(round(target_weight_kg * 100.0)) & 0xFFFF
 
-    if enable_little_weight == 0:
+    if not enable_little_weight:
         fun_flags = 1 if enable_imp else 0
     else:
         fun_flags = 3 if enable_imp else 2
@@ -101,26 +139,61 @@ def encode_time_and_user_info(
         target_x100,
         fun_flags & 0xFF,
         0x00,
-        0xD0,
+        CMD_CENTER_DATA,
     )
     assert len(buf) == 19
     return buf + bytes([tx_checksum_scale27(buf)])
 
 
-def encode_reply_cmd(device_type: int, reply_cmd: int) -> bytes:
+def _pack_user_slot(slot: UserSlot | None, protocol_ver: int) -> bytes:
+    if slot is None:
+        return b"\x00" * 7
+    weight_u16 = _encode_weight_u16(slot.weight_kg, slot.people_type, protocol_ver)
+    return struct.pack(
+        ">BBHBBB",
+        slot.user_index & 0xFF,
+        slot.height_cm & 0xFF,
+        weight_u16,
+        slot.age & 0xFF,
+        slot.sex & 0xFF,
+        0x00,
+    )
+
+
+def encode_user_info(
+    *,
+    device_type: int = DEVICE_TYPE_SSW526,
+    users: list[UserSlot],
+    protocol_ver: int = 1,
+) -> list[bytes]:
+    """Build 20-byte `0xD1` user-list packet(s) matching `ICBleScale27Protocol::encodeUserInfo`."""
+    valid_users = [u for u in users if u.weight_kg >= 1.0]
+    if not valid_users:
+        return []
+
+    frames: list[bytes] = []
+    total = len(valid_users)
+    for pair_idx, start in enumerate(range(0, total, 2)):
+        u1 = valid_users[start]
+        u2 = valid_users[start + 1] if start + 1 < total else None
+        header = bytes([0xAC, device_type & 0xFF, total & 0xFF, pair_idx & 0xFF])
+        body = _pack_user_slot(u1, protocol_ver) + _pack_user_slot(u2, protocol_ver)
+        frame19 = header + body + bytes([CMD_USER_INFO])
+        assert len(frame19) == 19
+        frames.append(frame19 + bytes([tx_checksum_scale27(frame19)]))
+    return frames
+
+
+def encode_reply_cmd(device_type: int = DEVICE_TYPE_SSW526, reply_cmd: int = CMD_ADC_DATA) -> bytes:
     """Build the 20-byte `0xDF` (`operate_type=4`) ACK packet sent after `0xD5`/`0xD6`."""
     buf = bytes([0xAC, device_type & 0xFF, 0x04, reply_cmd & 0xFF]) + (b"\x00" * 14) + bytes([CMD_LIGHT_SETTING])
     return buf + bytes([tx_checksum_scale27(buf)])
 
 
-def encode_wakeup(device_type: int) -> bytes:
+def encode_wakeup(device_type: int = DEVICE_TYPE_SSW526) -> bytes:
     """Build the 20-byte `0xDF` (`operate_type=3`) wake-up command."""
     buf = bytes([0xAC, device_type & 0xFF, 0x03]) + (b"\x00" * 15) + bytes([CMD_LIGHT_SETTING])
     return buf + bytes([tx_checksum_scale27(buf)])
-
-
-def _kg_precision_from_div(kg_div: int) -> int:
-    return 1 if kg_div <= 2 else 2
 
 
 def raw_adc_to_impedance(raw_adc: float, weight_kg: float) -> float:
@@ -156,7 +229,7 @@ def decode_weight_body(body16: bytes, unit: int) -> dict[str, Any]:
         "state": state,
         "is_stabilized": bool(state),
         "weight_g": weight_g,
-        "weight_kg": round(weight_g / 1000.0, precision_kg),
+        "weight_kg": _round_kg(weight_g, precision_kg),
         "precision_kg": precision_kg,
         "precision_lb": precision_lb,
         "kg_scale_division": kg_div,
@@ -202,8 +275,11 @@ def decode_adc_body(body16: bytes, unit: int) -> dict[str, Any]:
     }
     if mode == 1 and mode_off + 5 <= len(body16):
         packed = struct.unpack_from(">I", body16, mode_off + 1)[0]
-        out["weight_g"] = packed & 0x3FFFF
-        out["weight_kg"] = round((packed & 0x3FFFF) / 1000.0, _kg_precision_from_div((packed >> 18) & 0x7))
+        wg = packed & 0x3FFFF
+        prec = _kg_precision_from_div((packed >> 18) & 0x7)
+        out["weight_g"] = wg
+        out["weight_kg"] = _round_kg(wg, prec)
+        out["precision_kg"] = prec
         out["state"] = (packed >> 31) & 1
     return out
 
@@ -281,3 +357,22 @@ def decrypt_scale27_frame(frame: bytes) -> Scale27Frame:
         raw_hex=frame.hex(),
         decoded=decoded,
     )
+
+
+def format_decoded_frame_summary(frame: Scale27Frame) -> str:
+    """Format a compact human-readable diagnostic summary of a `Scale27Frame`."""
+    d = frame.decoded or {}
+    parts = [f"cmd=0x{frame.cmd:02X}", f"chk={frame.status}", f"unit={frame.unit}"]
+    if "weight_kg" in d:
+        parts.append(f"weight={d['weight_kg']}kg ({d.get('weight_g')}g)")
+    if "is_stabilized" in d:
+        parts.append(f"stable={d['is_stabilized']}")
+    if "adcs" in d:
+        parts.append(f"adcs={d['adcs']}")
+    if "alg_type" in d:
+        parts.append(f"alg_type={d['alg_type']}")
+    if "battery" in d:
+        parts.append(f"batt={d['battery']}%")
+    if "hr" in d:
+        parts.append(f"hr={d['hr']}bpm")
+    return " | ".join(parts)

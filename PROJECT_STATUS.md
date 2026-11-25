@@ -1,7 +1,7 @@
 # Project Status
 
-**Last Updated**: 2026-11-25 10:15 (+05:30)  
-**Current Phase**: Phase 4 Live Hardware Validation Partially Verified (Live Advertisement + GATT Explore Handles + Live Weigh-In/BFA Bit-Exact Match Complete; Full Unfiltered HCI ATT Payload / Bleak GATT Capture Pending)
+**Last Updated**: 2026-11-25 10:22 (+05:30)  
+**Current Phase**: Phase 5 Independent Windows Bleak Pipeline Implemented (`SSW526DeviceController`, `ssw526_capture_decode.py`, `python -m src.application.measure --device SSW526`; Live Physical Step-On Bleak Capture Pending)
 
 ## Completed Tasks
 
@@ -22,18 +22,17 @@
   - Extracted & parsed Samsung `BTSNOOP_LOG_SUMMARY` (`6,990` records, confirmed `0` ACL/ATT packets under default `INIT_gd_hal_snoop_logger_filtering=true`) + Android `logcat` from `bugreport_20261125_095058.zip`
   - Confirmed live GATT handle table (`0x1..0x7` `1800`, `0x8..0xb` `1801`, `0xc..0x11` `0000ffb0` with `0000ffb2` Notify at `0xe` and `0000ffb1` Write at `0x11`), MTU `247`, `length=20` writes, and `ICMeasureStepMeasureOver` live weigh-in (`106050 g` -> `106.1 kg`, `imp=513.0 ohm`, `ICBFATypeWLA03`, `alg_type=2`)
   - Validated `tools/decoding/native_bfa_harness.py` (`libICBodyFatAlgorithms.so`) against Dr Trust 360's live `ICMeasureStepMeasureOver` output to bit-exact IEEE-754 float parity (`delta = 0.0` across all body composition metrics)
-- [x] **Implemented Independent `Scale27` Wire Codec (`src/protocol/ssw526_codec.py`)** + upgraded `tools/ble/icomon_adv_decoder.py`, `tools/decoding/parse_samsung_btsnoop.py`, `tools/instrumentation/collect_bt_snoop.ps1`, and added `21` passing unit & live-capture regression tests in `tests/`
+- [x] **Implemented Independent `Scale27` Wire Codec (`src/protocol/ssw526_codec.py`)** (Big-Endian `MStreamBuffer`, `0xD0` time/user config, `0xD1` paired user list, `0xDF` reply/wakeup, `0xD5` weight with `kg_div > 2 -> precision_kg = 1` + `ROUND_HALF_UP`, `0xD6` ADC/impedance, `0xD7` HR/other)
+- [x] **Implemented Direct Windows Bleak Measurement Pipeline (`24` passing tests)**:
+  - Dedicated capture & decode CLI: `tools/ble/ssw526_capture_decode.py`
+  - Async Bleak GATT controller & state machine: `src/device/ssw526_client.py` (`SSW526DeviceController`, `Scale27MeasurementSession`, verified `0xD1`/`0xD0`/`0xDF` sequencing from `ICWeightScale27Worker`)
+  - End-to-end measurement & BIA CLI: `python -m src.application.measure --device SSW526` (`src/application/measure.py`, supporting both live Bleak weigh-in and `--replay` deterministic offline decoding)
+  - Confirmed from `SM-A556E` `dumpsys bluetooth_manager` that `SSW526` uses unencrypted / unbonded LE GATT (`Pairing Algorithm: N/A`, `Encryption status: N/A`) with no background phone lock once `Dr Trust 360` is closed
 
-## Outstanding Live Capture Task
+## Remaining Live Windows Weigh-In Capture Objective
 
-- [ ] **Capture Unfiltered Raw ATT Notification & Write Hex Payloads from Physical `SSW526`**:
-  - Default Samsung `BTSNOOP_LOG_SUMMARY` (`bluetooth_btsnoop_default_mode = empty`, `INIT_gd_hal_snoop_logger_filtering = true`) strips ACL/ATT payloads (`0` ATT packets in `btsnoop_20261125_095058.log`).
-  - To capture actual wire hex bytes on handles `0x000e` (`0000FFB2`) and `0x0011` (`0000FFB1`):
-    1. On `SM-A556E`, open **Settings -> Developer options -> Enable Bluetooth HCI snoop log -> Enabled (All packets)**, toggle Bluetooth OFF/ON, perform a weigh-in in `Dr Trust 360`, and run `tools/instrumentation/collect_bt_snoop.ps1 -CaptureBugreport`; **OR**
-    2. Run `python tools/ble/capture_session.py 80:F4:16:BA:3A:90 --duration 25` from Windows while stepping onto `SSW526`.
-
-## Next Actions
-
-1. Obtain unfiltered raw ATT notification & write frames from physical `SSW526` during a weigh-in.
-2. Decode captured raw ATT frames directly with `src/protocol/ssw526_codec.py` and archive a sanitized wire fixture in `tests/fixtures/`.
-3. Implement `src/device/` + `src/application/` standalone Bleak controller for end-to-end open weigh-ins.
+- [ ] **Execute Live Windows Physical Weigh-In Verification**:
+  1. Ensure `Dr Trust 360` on the phone is closed (or phone Bluetooth is OFF so Android doesn't race the connection), step onto `SSW526` (`80:F4:16:BA:3A:90`), and run either:
+     - `python tools/ble/ssw526_capture_decode.py --init --correlate` (raw capture `.json`/`.csv`/`.bin` + live decode), **OR**
+     - `python -m src.application.measure --device SSW526 --height 167 --age 23 --sex 1` (end-to-end report).
+  2. Archive a sanitized real wire `.bin`/`.json` fixture from the live Bleak session into `tests/fixtures/` and confirm zero deviations.

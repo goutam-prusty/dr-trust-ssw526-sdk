@@ -29,14 +29,15 @@
 - [x] Parse Samsung `BTSNOOP_LOG_SUMMARY` (`6,990` records -> verified `0` ACL/ATT payloads under default filtering) and correlate live `bugreport` runtime `ICMeasureStepMeasureOver` weigh-in (`106.1 kg`, `imp=513.0`, `WLA03`) bit-for-bit with `native_bfa_harness.py`
 - [ ] **[User Action Required]** Enable `Enable Bluetooth HCI snoop log -> Enabled (All packets)` in Developer Options on `SM-A556E` (toggle BT OFF/ON), weigh in on `SSW526` in `Dr Trust 360`, and re-run `collect_bt_snoop.ps1 -CaptureBugreport`
 
-## P4 — Phase 4 & 5: Protocol & Body-Composition Reconstruction
-- [x] Decode exact `SSW526` (`Scale27`, `ver=106`) TX/RX wire framing from `libICBleProtocol.so` (`src/protocol/ssw526_codec.py`)
+## P4 — Phase 4 & 5: Protocol & Body-Composition Reconstruction (Complete; Pending Live Windows Raw Fixture)
+- [x] Decode exact `SSW526` (`Scale27`, `ver=106`) TX/RX wire framing from `libICBleProtocol.so` (`src/protocol/ssw526_codec.py`, including `0xD0`, `0xD1`, `0xDF`, `0xD5`, `0xD6`, `0xD7`)
 - [x] Validate native BIA engine against live `DrTrust 360` outputs (`ICBFATypeWLA03`, `alg_type=2`)
-- [ ] Verify `src/protocol/ssw526_codec.py` directly against unfiltered captured ATT notifications (`0xD5`/`0xD6`) once Full HCI/Bleak GATT capture is collected
-- [ ] Implement full `src/device/`, `src/storage/`, and standalone CLI (`src/application/`)
+- [x] Implement dedicated `SSW526` capture & decode CLI (`tools/ble/ssw526_capture_decode.py`), Bleak device controller (`src/device/ssw526_client.py`), and end-to-end `python -m src.application.measure --device SSW526` CLI (`src/application/measure.py`)
+- [x] Add automated offline replay & pipeline tests (`tests/application/test_measure_pipeline.py`)
+- [ ] **[User Physical Scale Action]** Run `python -m src.application.measure --device SSW526` while stepping onto `SSW526` (with `Dr Trust 360` disconnected) and archive real binary wire fixtures into `tests/fixtures/`
 
-## P5 — Phase 6: Independent Implementation & End-to-End Pipeline (Foundation Ready)
-- [x] Implement initial `src/models/` (`UserProfile`, `RawScaleMeasurement`, `BodyCompositionResult`) & verified Java helpers in `src/algorithms/`
+## P5 — Phase 6: Independent Implementation & End-to-End Pipeline
+- [x] Implement `src/models/`, `src/protocol/`, `src/device/`, `src/algorithms/`, and `src/application/measure.py`
 - [x] Create `run_investigation.ps1` automation entry point
-- [x] Write `tests/protocol/test_ble_capture_export.py` (with immutable binary fixture) & `tests/algorithms/test_scale_algorithms.py`
-- [ ] Add live `SSW526` packet decoder, Bleak client controller (`src/device/`), local storage (`src/storage/`), and CLI (`src/application/`) once wire protocol & BIA formulas are confirmed
+- [x] Write comprehensive unit & pipeline tests (`24` tests passing across `tests/algorithms/`, `tests/protocol/`, `tests/application/`)
+- [ ] Verify live physical `measure --device SSW526` run directly over Windows Bleak and optionally add local SQLite history storage (`src/storage/`)

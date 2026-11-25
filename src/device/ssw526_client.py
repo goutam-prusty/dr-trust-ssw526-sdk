@@ -1,0 +1,407 @@
+"""Independent Bleak GATT controller & measurement workflow for Dr Trust Legend 526 (`SSW526`)."""
+
+from __future__ import annotations
+
+import asyncio
+import logging
+import sys
+import time
+from dataclasses import asdict, dataclass, field
+from datetime import datetime
+from pathlib import Path
+from typing import Any, Callable
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+TOOLS_BLE_DIR = PROJECT_ROOT / "tools" / "ble"
+TOOLS_DECODING_DIR = PROJECT_ROOT / "tools" / "decoding"
+for _p in (TOOLS_BLE_DIR, TOOLS_DECODING_DIR):
+    if str(_p) not in sys.path:
+        sys.path.insert(0, str(_p))
+
+from bleak import BleakClient  # noqa: E402
+from ble_device import (  # noqa: E402
+    BleScaleSession,
+    CapturedPacket,
+    bytes_to_hex,
+    save_packets_binary,
+    save_packets_csv,
+    scan_ble_devices,
+    utc_now_iso,
+    write_json,
+)
+from icomon_adv_decoder import parse_bleak_advertisement  # noqa: E402
+from native_bfa_harness import BodyFatInput, IcomonNativeBfaEngine  # noqa: E402
+
+from src.algorithms.body_composition import (  # noqa: E402
+    DEFAULT_FALLBACK_IMPEDANCE_OHM,
+    calculate_obesity_level_app,
+)
+from src.models.raw_measurement import RawScaleMeasurement  # noqa: E402
+from src.models.user_profile import UserProfile  # noqa: E402
+from src.protocol.ssw526_codec import (  # noqa: E402
+    CHAR_FFB1_WRITE_UUID,
+    CHAR_FFB2_NOTIFY_UUID,
+    CMD_ADC_DATA,
+    CMD_WEIGHT_DATA,
+    DEVICE_TYPE_SSW526,
+    PROVENANCE_REPLY_CMD,
+    PROVENANCE_TIME_AND_USER_INFO,
+    PROVENANCE_USER_INFO,
+    SERVICE_FFB0_UUID,
+    Scale27Frame,
+    UserSlot,
+    decrypt_scale27_frame,
+    encode_reply_cmd,
+    encode_time_and_user_info,
+    encode_user_info,
+    format_decoded_frame_summary,
+    raw_adc_to_impedance,
+)
+
+DEFAULT_SSW526_ADDRESS = "80:F4:16:BA:3A:90"
+LOGGER = logging.getLogger("ssw526.ble")
+
+
+@dataclass
+class Scale27MeasurementSession:
+    """Stateful packet decoder & measurement state machine mirroring `ICWeightScale27Worker.java`."""
+
+    user_profile: UserProfile | None = None
+    decoded_frames: list[dict[str, Any]] = field(default_factory=list)
+    first_packet_received: bool = False
+    is_stabilized: bool = False
+    has_impedance: bool = False
+    is_complete: bool = False
+    raw_weight_g: int = 0
+    weight_kg: float = 0.0
+    precision_kg: int = 1
+    kg_scale_division: int = 3
+    lb_scale_division: int = 3
+    electrode_count: int = 4
+    unit: int = 0
+    battery: int | None = None
+    support_zx: bool = True
+    support_hr: bool = False
+    hr_bpm: int | None = None
+    adcs_raw: list[float] = field(default_factory=list)
+    impedance_ohm: float = 0.0
+    alg_type: int | None = None
+    needs_adc_ack: bool = False
+    last_updated_at: str = ""
+
+    def ingest_notification(self, raw_bytes: bytes, timestamp: str | None = None) -> Scale27Frame:
+        """Decode an incoming raw `0000FFB2` notification payload and update session state."""
+        ts = timestamp or utc_now_iso()
+        frame = decrypt_scale27_frame(raw_bytes)
+        entry: dict[str, Any] = {
+            "timestamp": ts,
+            "raw_hex": frame.raw_hex,
+            "status": frame.status,
+            "cmd": f"0x{frame.cmd:02X}",
+            "unit": frame.unit,
+            "decoded": frame.decoded,
+            "summary": format_decoded_frame_summary(frame),
+        }
+        self.decoded_frames.append(entry)
+        if frame.status == "perfect":
+            self.first_packet_received = True
+            self.last_updated_at = ts
+
+        if frame.status == "perfect" and frame.decoded is not None:
+            d = frame.decoded
+            ptype = d.get("package_type")
+            if ptype == CMD_WEIGHT_DATA:
+                self.raw_weight_g = d["weight_g"]
+                self.weight_kg = d["weight_kg"]
+                self.precision_kg = d["precision_kg"]
+                self.kg_scale_division = d["kg_scale_division"]
+                self.lb_scale_division = d["lb_scale_division"]
+                self.electrode_count = d["electrode_count"]
+                self.unit = d["unit"]
+                self.support_zx = d.get("support_zx", True)
+                self.support_hr = d.get("support_hr", False)
+                if "battery" in d:
+                    self.battery = d["battery"]
+                if d.get("is_stabilized"):
+                    self.is_stabilized = True
+                    if not self.support_zx:
+                        self.is_complete = True
+            elif ptype == CMD_ADC_DATA:
+                adcs = list(d.get("adcs") or [])
+                self.adcs_raw = adcs
+                if d.get("weight_g"):
+                    self.raw_weight_g = d["weight_g"]
+                    self.weight_kg = d["weight_kg"]
+                    self.is_stabilized = True
+                self.alg_type = d.get("alg_type") or (self.user_profile.bfa_type_code if self.user_profile else 2)
+                if len(adcs) == 5:
+                    raw_imp = adcs[4]
+                elif adcs:
+                    raw_imp = adcs[0]
+                else:
+                    raw_imp = 0.0
+                if raw_imp > 0.0:
+                    self.impedance_ohm = raw_adc_to_impedance(raw_imp, self.weight_kg)
+                    self.has_impedance = True
+                self.needs_adc_ack = True
+                self.is_complete = True
+            elif ptype == 0xD7 and "hr" in d:
+                self.hr_bpm = d["hr"]
+        return frame
+
+    def to_raw_measurement(self) -> RawScaleMeasurement:
+        """Convert stabilized/decoded session values into a `RawScaleMeasurement`."""
+        return RawScaleMeasurement(
+            weight_kg=self.weight_kg,
+            impedance_ohm=self.impedance_ohm,
+            weight_g=self.raw_weight_g,
+            heart_rate_bpm=self.hr_bpm,
+            electrode_count=self.electrode_count,
+            is_stabilized=self.is_stabilized,
+            state=1 if self.is_stabilized else 0,
+            precision_kg=self.precision_kg,
+            kg_scale_division=self.kg_scale_division,
+            lb_scale_division=self.lb_scale_division,
+            raw_frame_hex=self.decoded_frames[-1]["raw_hex"] if self.decoded_frames else "",
+        )
+
+
+def compute_body_composition_report(
+    measurement: RawScaleMeasurement,
+    user: UserProfile,
+    alg_type: int | None = None,
+    engine: IcomonNativeBfaEngine | None = None,
+) -> dict[str, Any]:
+    """Run the original ARM64 `libICBodyFatAlgorithms.so` harness and assemble full report."""
+    bfa = engine or IcomonNativeBfaEngine()
+    used_imp = measurement.impedance_ohm if measurement.impedance_ohm > 0.0 else DEFAULT_FALLBACK_IMPEDANCE_OHM
+    used_alg = alg_type if alg_type and alg_type > 0 else (user.bfa_type_code or 2)
+    bfa_input = BodyFatInput(
+        weight_kg=measurement.weight_kg,
+        height_cm=user.height_cm,
+        sex=int(user.sex),
+        age=user.age,
+        alg_type=used_alg,
+        people_type=int(user.people_type),
+        imp1=used_imp if measurement.impedance_ohm > 0.0 else 0.0,
+    )
+    native_out = bfa.calc_full(bfa_input)
+    if measurement.impedance_ohm <= 0.0 and user.height_cm > 0:
+        # Match DrTrust 360 fallback when weight stabilized without impedance
+        bfa_fallback = BodyFatInput(
+            weight_kg=measurement.weight_kg,
+            height_cm=user.height_cm,
+            sex=int(user.sex),
+            age=user.age,
+            alg_type=used_alg,
+            people_type=int(user.people_type),
+            imp1=used_imp,
+        )
+        native_out = bfa.calc_full(bfa_fallback)
+        imp_source = f"fallback_{DEFAULT_FALLBACK_IMPEDANCE_OHM}"
+    else:
+        imp_source = "measured"
+
+    bmi_val = native_out["bmi"]
+    return {
+        "measurement": asdict(measurement),
+        "user_profile": asdict(user),
+        "algorithm": {
+            "alg_type": used_alg,
+            "impedance_source": imp_source,
+            "impedance_ohm_used": used_imp,
+            "obesity_level": calculate_obesity_level_app(bmi_val),
+        },
+        "body_composition": native_out,
+    }
+
+
+async def discover_ssw526_address(timeout: float = 8.0, preferred_address: str | None = None) -> str:
+    """Scan passively for `SSW526` and verify its `0xAC 0x27` Scale27 advertisement."""
+    if preferred_address:
+        recs = await scan_ble_devices(timeout=min(timeout, 5.0), address_filter=preferred_address)
+        if recs:
+            return recs[0].address
+    recs = await scan_ble_devices(timeout=timeout, name_filter="SSW526")
+    for rec in recs:
+        info = parse_bleak_advertisement(rec.manufacturer_data_hex, rec.service_uuids)
+        if info is not None and info.candidate_worker == "ICWeightScale27Worker":
+            return rec.address
+    if recs:
+        return recs[0].address
+    if preferred_address:
+        raise LookupError(f"SSW526 ({preferred_address}) not observed during {timeout}s BLE scan.")
+    raise LookupError(f"SSW526 not observed during {timeout}s BLE scan. Step on the scale to wake it.")
+
+
+class SSW526DeviceController:
+    """High-level Bleak GATT session controller for SSW526 (`ICWeightScale27Worker` equivalent)."""
+
+    def __init__(
+        self,
+        address: str = DEFAULT_SSW526_ADDRESS,
+        user_profile: UserProfile | None = None,
+        timeout: float = 15.0,
+        send_init: bool = True,
+        on_packet: Callable[[Scale27Frame, CapturedPacket], None] | None = None,
+    ) -> None:
+        self.address = address
+        self.user_profile = user_profile or UserProfile(height_cm=167, weight_kg=70.0, age=23, bfa_type_code=2)
+        self.timeout = timeout
+        self.send_init = send_init
+        self.on_packet = on_packet
+        self.session = Scale27MeasurementSession(user_profile=self.user_profile)
+        self.services: list[Any] = []
+        self.packets: list[CapturedPacket] = []
+        self.subscribed_chars: list[str] = []
+        self.write_with_response: bool = True
+
+    def build_init_commands(self, epoch_seconds: int | None = None, utc_offset_seconds: int | None = None) -> list[tuple[bytes, str]]:
+        """Build the exact `ICWeightScale27Worker.onUpdateNotificationState` write commands."""
+        now_ts = int(time.time()) if epoch_seconds is None else epoch_seconds
+        if utc_offset_seconds is None:
+            local_now = datetime.now().astimezone()
+            tz_off = int(local_now.utcoffset().total_seconds()) if local_now.utcoffset() else 0
+        else:
+            tz_off = utc_offset_seconds
+
+        u = self.user_profile
+        cmds: list[tuple[bytes, str]] = []
+        if u.weight_kg >= 1.0:
+            user_frames = encode_user_info(
+                device_type=DEVICE_TYPE_SSW526,
+                users=[
+                    UserSlot(
+                        user_index=u.user_index,
+                        height_cm=u.height_cm,
+                        weight_kg=u.weight_kg,
+                        age=u.age,
+                        sex=int(u.sex),
+                        people_type=int(u.people_type),
+                    )
+                ],
+                protocol_ver=1,
+            )
+            for frm in user_frames:
+                cmds.append((frm, PROVENANCE_USER_INFO))
+
+        cfg = encode_time_and_user_info(
+            device_type=DEVICE_TYPE_SSW526,
+            epoch_seconds=now_ts,
+            utc_offset_seconds=tz_off,
+            unit=int(u.weight_unit),
+            user_index=u.user_index,
+            height_cm=u.height_cm,
+            weight_kg=u.weight_kg,
+            age=u.age,
+            sex=int(u.sex),
+            target_weight_kg=u.target_weight_kg,
+            enable_imp=True,
+            people_type=int(u.people_type),
+            protocol_ver=1,
+        )
+        cmds.append((cfg, PROVENANCE_TIME_AND_USER_INFO))
+        return cmds
+
+    async def run_measurement(self, duration: float = 25.0, stop_on_complete: bool = True) -> dict[str, Any]:
+        """Connect, enumerate GATT, subscribe `FFB2`, optionally init `FFB1`, and capture packets."""
+        async with BleScaleSession(self.address, timeout=self.timeout) as ble:
+            self.services = await ble.enumerate_gatt(read_readable=True)
+            assert ble.client is not None
+
+            # Verify FFB0/FFB1/FFB2 properties match Scale27 expectations
+            ffb1_props: list[str] = []
+            for svc in self.services:
+                for ch in svc.characteristics:
+                    if ch.uuid.lower() == CHAR_FFB1_WRITE_UUID:
+                        ffb1_props = ch.properties
+            if ffb1_props and "write" not in ffb1_props and "write-without-response" in ffb1_props:
+                self.write_with_response = False
+            else:
+                self.write_with_response = True
+
+            ack_sent = False
+
+            def _notify_handler(char_uuid: str, handle: int):
+                def _cb(_sender: Any, data: bytearray) -> None:
+                    raw = bytes(data)
+                    ts = utc_now_iso()
+                    pkt = CapturedPacket(
+                        timestamp=ts,
+                        direction="notify",
+                        characteristic_uuid=char_uuid,
+                        handle=handle,
+                        hex_spaced=bytes_to_hex(raw),
+                        hex_compact=raw.hex(),
+                        length=len(raw),
+                    )
+                    ble.packets.append(pkt)
+                    if char_uuid.lower() == CHAR_FFB2_NOTIFY_UUID:
+                        frame = self.session.ingest_notification(raw, timestamp=ts)
+                        if self.on_packet:
+                            self.on_packet(frame, pkt)
+
+                return _cb
+
+            for svc in ble.client.services:
+                for ch in svc.characteristics:
+                    if "notify" in ch.properties or "indicate" in ch.properties:
+                        await ble.client.start_notify(ch, _notify_handler(str(ch.uuid), ch.handle))
+                        self.subscribed_chars.append(str(ch.uuid))
+
+            if self.send_init:
+                # Mirror ICWeightScale27Worker.onUpdateNotificationState (50ms pacing + 1s retry until rx)
+                await asyncio.sleep(0.05)
+                init_cmds = self.build_init_commands()
+                for payload, prov in init_cmds:
+                    await ble.write_verified_command(
+                        CHAR_FFB1_WRITE_UUID, payload, provenance=prov, response=self.write_with_response
+                    )
+                    await asyncio.sleep(0.05)
+
+                elapsed_retry = 0.0
+                retries = 0
+                cfg_payload, cfg_prov = init_cmds[-1]
+                while elapsed_retry < duration:
+                    if stop_on_complete and self.session.is_complete:
+                        break
+                    if self.session.needs_adc_ack and not ack_sent:
+                        ack = encode_reply_cmd(DEVICE_TYPE_SSW526, CMD_ADC_DATA)
+                        await ble.write_verified_command(
+                            CHAR_FFB1_WRITE_UUID, ack, provenance=PROVENANCE_REPLY_CMD, response=self.write_with_response
+                        )
+                        ack_sent = True
+                    if not self.session.first_packet_received and retries < 8:
+                        await asyncio.sleep(1.0)
+                        elapsed_retry += 1.0
+                        if not self.session.first_packet_received:
+                            await ble.write_verified_command(
+                                CHAR_FFB1_WRITE_UUID, cfg_payload, provenance=f"{cfg_prov} [retry {retries + 1}]", response=self.write_with_response
+                            )
+                            retries += 1
+                    else:
+                        await asyncio.sleep(0.2)
+                        elapsed_retry += 0.2
+            else:
+                waited = 0.0
+                while waited < duration:
+                    if stop_on_complete and self.session.is_complete:
+                        break
+                    await asyncio.sleep(0.2)
+                    waited += 0.2
+
+            data = ble.to_dict()
+            self.packets = list(ble.packets)
+            data["decoded_frames"] = list(self.session.decoded_frames)
+            return data
+
+
+def save_session_capture(session_data: dict[str, Any], stem: Path) -> dict[str, Path]:
+    """Persist unmodified session JSON, CSV, and immutable raw binary `.bin` files."""
+    json_path = Path(f"{stem}.json")
+    csv_path = Path(f"{stem}.csv")
+    bin_path = Path(f"{stem}.bin")
+    write_json(session_data, json_path)
+    save_packets_csv(session_data["packets"], csv_path)
+    save_packets_binary(session_data["packets"], bin_path)
+    return {"json": json_path, "csv": csv_path, "bin": bin_path}
