@@ -73,3 +73,39 @@ def test_convert_utils_formatting_and_mass_conversions() -> None:
     assert convert_kg_to_lb(0.0) == -1.0
     assert convert_kg_to_lb(70.0) == 154.3
     assert convert_lb_to_kg(154.3) == 70.0
+
+
+def test_protocol_alg_type_to_native_bfa_mapping() -> None:
+    from src.algorithms.body_composition import protocol_alg_type_to_native_bfa
+
+    # Protocol alg_type=0 keeps userInfo.bfaType (default WLA02 -> 1)
+    assert protocol_alg_type_to_native_bfa(0) == ("ICBFATypeWLA02", 1, "ICBodyFatAlgorithmInter")
+    # Physical SSW526 0xD5/0xD6 reports alg_type=3 -> ICCommon.getBFAType(3) = ICBFATypeWLA03 -> native 2 (N1)
+    assert protocol_alg_type_to_native_bfa(3) == ("ICBFATypeWLA03", 2, "ICBodyFatAlgorithmN1")
+    # Raw native 3 corresponds to WLA04 (protocol alg_type=4 -> N2)
+    assert protocol_alg_type_to_native_bfa(4) == ("ICBFATypeWLA04", 3, "ICBodyFatAlgorithmN2")
+    # Unknown non-zero falls back to ICCommon.getDefaultBFAType() -> WLA02 (1)
+    assert protocol_alg_type_to_native_bfa(99) == ("ICBFATypeWLA02", 1, "ICBodyFatAlgorithmInter")
+
+
+def test_replay_live_106_2kg_512ohm_through_wla03_and_wla04_variants() -> None:
+    from pathlib import Path
+    from src.device.ssw526_client import compute_body_composition_report
+
+    so_path = Path(__file__).resolve().parents[2] / "analysis" / "native-libraries" / "arm64-v8a" / "libICBodyFatAlgorithms.so"
+    if not so_path.exists():
+        pytest.skip(f"Proprietary native SO not present at {so_path}")
+
+    meas = RawScaleMeasurement(weight_kg=106.2, impedance_ohm=512.0, weight_g=106210, is_stabilized=True, state=1)
+    prof = UserProfile(height_cm=167, weight_kg=106.2, age=23, sex=SexType.MALE, bfa_type_code=2)
+
+    res_wla03 = compute_body_composition_report(meas, prof, alg_type=2)["body_composition"]
+    res_wla04 = compute_body_composition_report(meas, prof, alg_type=3)["body_composition"]
+
+    assert res_wla03["code"] == 0
+    assert res_wla04["code"] == 0
+    assert res_wla03["bfr"] == pytest.approx(37.46483612060547, abs=1e-4)
+    assert res_wla03["bmr"] == 1804
+    assert res_wla04["bfr"] == pytest.approx(36.41506576538086, abs=1e-4)
+    assert res_wla04["bmr"] == 1828
+    assert res_wla03["bfr"] != pytest.approx(res_wla04["bfr"], abs=0.1)

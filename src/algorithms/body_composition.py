@@ -102,3 +102,41 @@ def format_double_app(value: float) -> float:
         return -1.0
     rounded = Decimal(str(value)).quantize(Decimal("0.01"), rounding=ROUND_HALF_EVEN)
     return float(rounded)
+
+
+# Verified from ICCommon.getBFAType(int) -> ICConstant.ICBFAType -> ICBodyFatAlgorithmsType -> native ICBodyFatAlgorithm::calc
+PROTOCOL_ALG_TO_IC_BFA: dict[int, tuple[str, int, str]] = {
+    2: ("ICBFATypeWLA02", 1, "ICBodyFatAlgorithmInter"),
+    3: ("ICBFATypeWLA03", 2, "ICBodyFatAlgorithmN1"),
+    4: ("ICBFATypeWLA04", 3, "ICBodyFatAlgorithmN2"),
+    7: ("ICBFATypeWLA07", 6, "ICBodyFatAlgorithmWLA07"),
+    25: ("ICBFATypeWLA25", 24, "ICBodyFatAlgorithmWLA25"),
+    34: ("ICBFATypeWLA34", 33, "ICBodyFatAlgorithmWLA34"),
+    35: ("ICBFATypeWLA35", 34, "ICBodyFatAlgorithmWLA35"),
+    36: ("ICBFATypeWLA36", 35, "ICBodyFatAlgorithmWLA36"),
+    37: ("ICBFATypeWLA37", 36, "ICBodyFatAlgorithmWLA37"),
+    43: ("ICBFATypeWLA43", 42, "ICBodyFatAlgorithmWLA43"),
+}
+
+
+def protocol_alg_type_to_native_bfa(
+    protocol_alg_type: int,
+    user_bfa_type_value: int = 1,
+) -> tuple[str, int, str]:
+    """Map Scale27 `0xD5`/`0xD6` `alg_type` byte via `ICCommon.getBFAType()` to native `algType`.
+
+    In `ICWeightScale27Worker.java:539-543`:
+    - If `protocol_alg_type == 0`, the app retains `userInfo.bfaType` (default `ICBFATypeWLA02` = 1).
+    - Otherwise `ICCommon.getBFAType(protocol_alg_type)` selects an `ICBFAType` enum whose
+      `.getValue()` has a -1 offset relative to the `WLAxx` / protocol code (e.g. `3 -> WLA03 -> 2`).
+    - Unknown non-zero codes fall back to `ICCommon.getDefaultBFAType()` (`ICBFATypeWLA02` = 1).
+    """
+    if protocol_alg_type == 0:
+        for enum_name, native_val, native_cls in PROTOCOL_ALG_TO_IC_BFA.values():
+            if native_val == user_bfa_type_value:
+                return (enum_name, native_val, native_cls)
+        return ("ICBFATypeWLA02", 1, "ICBodyFatAlgorithmInter")
+    return PROTOCOL_ALG_TO_IC_BFA.get(
+        protocol_alg_type,
+        ("ICBFATypeWLA02", 1, "ICBodyFatAlgorithmInter"),
+    )

@@ -75,12 +75,20 @@ Observed live in Android `bta_gattc_display_explore_record` on `SM-A556E` (MTU n
 3. **Wire Framing, Checksums & Big-Endian `MStreamBuffer` [Confirmed in `libICBleProtocol.so`]** ([ble_scale27_disasm.txt](file:///d:/dr-trust-reverse-engineering/analysis/native-libraries/reports/ble_scale27_disasm.txt), implemented in [ssw526_codec.py](file:///d:/dr-trust-reverse-engineering/src/protocol/ssw526_codec.py)):
    - **Endianness**: `MStreamBuffer` defaults `isLittleEndian = 0` (`0xa16e8`), so all multi-byte integers (`WriteShort`, `WriteInt`, `ReadShort`, `ReadInt`) are **Big-Endian**.
    - **TX `splitData` (`0x12c96c`)**: All `0xD0`/`0xD1`/`0xDF` commands are 20 bytes ending in `[cmd, sum(buf[2:19]) & 0xFF]`.
-   - **RX `getProtocolData` (`0x12ca94`)**: When `(int8)buf[1] < 0` (`0xD5`, `0xD6`, `0xD7`), skips 6 bytes at `[2:8]`, reads 18 bytes at `[8:26]`, XORs all 18 bytes with `buf[1]`, verifies `(sum(body[:17]) & 0x1F) == (body[17] & 0x1F)`, and extracts `unit = body[17] >> 5`, `alg_type = body[15]`.
-   - **`0xD5` Weight Packing (`decodeWeightData`)**: 32-bit BE integer (`body[1:5]`) holds `weight_g = packed & 0x3FFFF`, `kg_div = (packed >> 18) & 7`, `lb_div = (packed >> 21) & 7`, `dianji` bit 24, `support_hr/ph/zx/temp` bits 25–28, `state` (stabilized) bit 31. Precision is `2 if kg_div <= 2 else 1` (`kg_div=3 -> 0.1 kg` `ROUND_HALF_UP`).
+   - **RX `getProtocolData` (`0x12ca94`)**: When `(int8)buf[1] < 0`, skips 6 bytes at `[2:8]`, reads 18 bytes at `[8:26]`, and XORs all 18 bytes with `buf[1]`. When `(int8)buf[1] >= 0` (live `SSW526` `0xAC 0x27` 20-byte frames), reads `[2:20]` unencrypted. In both paths, `body[16]` is `cmd` (`0xD5`/`0xD6`/`0xD7`), `body[17]` holds `(unit << 5) | (sum(body[:17]) & 0x1F)`, and `body[15]` is the scale's protocol `alg_type` (`3` on `SSW526`).
+   - **`0xD5` Weight Packing (`decodeWeightData`)**: 32-bit BE integer (`body[0:4]`) holds `weight_g = packed & 0x3FFFF`, `kg_div = (packed >> 18) & 7`, `lb_div = (packed >> 21) & 7`, `dianji` bit 24, `support_hr/ph/zx/temp` bits 25–28, `state` (stabilized) bit 31. Precision is `2 if kg_div <= 2 else 1` (`kg_div=3 -> 0.1 kg` `ROUND_HALF_UP`).
 
 ---
 
-## 5. Independent Measurement Pipeline & Next Live Capture
+## 5. Algorithm Selection Mapping (`protocol alg_type` vs `ICBFAType` vs Native Dispatch)
 
-1. **Standalone CLI & Controller**: Implemented in [ssw526_capture_decode.py](file:///d:/dr-trust-reverse-engineering/tools/ble/ssw526_capture_decode.py), [ssw526_client.py](file:///d:/dr-trust-reverse-engineering/src/device/ssw526_client.py), and [measure.py](file:///d:/dr-trust-reverse-engineering/src/application/measure.py) (`python -m src.application.measure --device SSW526`).
-2. **Final Live Wire Validation**: Step onto `SSW526` (`80:F4:16:BA:3A:90`) while `DrTrust 360` is closed and execute `python -m src.application.measure --device SSW526` to archive an immutable raw Bleak `.bin`/`.json` weigh-in fixture under `tests/fixtures/`.
+1. **Three Distinct Enumerations**:
+   - **Scale Protocol `alg_type` (`0xD5`/`0xD6` `body[15]`)**: `SSW526` transmits `3`.
+   - **Android App Enum (`ICCommon.getBFAType(int)` -> `ICConstant.ICBFAType` -> `ICBodyFatAlgorithmsType`)**:
+     - `ICWeightScale27Worker.java:539-543` reads `alg_type = 3` and calls `ICCommon.getBFAType(3)`, returning `ICBFATypeWLA03`, whose `.getValue()` is **`2`** (a `-1` offset from the `WLAxx` / protocol code).
+     - If `alg_type == 0`, the app keeps `userInfo.bfaType` (default `ICCommon.getDefaultBFAType() = ICBFATypeWLA02 = 1`).
+   - **Native `libICBodyFatAlgorithms.so` Dispatch (`ICBodyFatAlgorithm::calc` at `0x36e98`)**:
+     - `algType = 1` (`ICBFATypeWLA02`, protocol `2`) -> `ICBodyFatAlgorithmInter::calc`
+     - `algType = 2` (`ICBFATypeWLA03`, protocol `3`) -> `ICBodyFatAlgorithmN1::calc`
+     - `algType = 3` (`ICBFATypeWLA04`, protocol `4`) -> `ICBodyFatAlgorithmN2::calc`
+2. **Independent Measurement Pipeline**: Implemented in [ssw526_capture_decode.py](file:///d:/dr-trust-reverse-engineering/tools/ble/ssw526_capture_decode.py), [ssw526_client.py](file:///d:/dr-trust-reverse-engineering/src/device/ssw526_client.py), and [measure.py](file:///d:/dr-trust-reverse-engineering/src/application/measure.py) (`python -m src.application.measure --device SSW526`). Live Windows Bleak captures confirmed end-to-end `0xD5` + `0xD6` decoding and native BIA execution.
