@@ -151,8 +151,11 @@ class BleScaleSession:
         return self
 
     async def __aexit__(self, exc_type: Any, exc: Any, tb: Any) -> None:
-        if self.client and self.client.is_connected:
-            await self.client.disconnect()
+        try:
+            if self.client and self.client.is_connected:
+                await self.client.disconnect()
+        finally:
+            self.client = None
 
     async def enumerate_gatt(self, read_readable: bool = True) -> list[ServiceRecord]:
         """Enumerate all GATT services, characteristics, descriptors, and safe reads."""

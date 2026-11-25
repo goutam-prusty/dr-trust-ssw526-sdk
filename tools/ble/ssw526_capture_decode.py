@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
+import logging
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -97,6 +98,11 @@ def main() -> None:
     parser.add_argument("--alg-type", type=int, default=2, help="BFA algorithm enum (default 2=WLA03)")
     parser.add_argument("--out-stem", type=Path, default=None)
     args = parser.parse_args()
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
+        stream=sys.stderr,
+    )
     asyncio.run(_run(args))
 
 

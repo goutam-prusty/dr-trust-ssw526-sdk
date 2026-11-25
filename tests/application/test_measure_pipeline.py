@@ -136,3 +136,263 @@ def test_measure_cli_replay_pipeline_end_to_end(tmp_path: Path) -> None:
     assert report["algorithm"]["alg_type"] == 2
     assert report["body_composition"]["bfr"] == pytest.approx(37.3143424987793, abs=1e-4)
     assert report["body_composition"]["bmr"] == 1806
+
+
+class _FakeChar:
+    def __init__(self, uuid: str, handle: int, properties: list[str], description: str = "") -> None:
+        self.uuid = uuid
+        self.handle = handle
+        self.properties = list(properties)
+        self.description = description
+        self.descriptors: list[Any] = []
+
+
+class _FakeService:
+    def __init__(self, uuid: str, handle: int, characteristics: list[_FakeChar], description: str = "") -> None:
+        self.uuid = uuid
+        self.handle = handle
+        self.characteristics = characteristics
+        self.description = description
+
+
+def _make_ssw526_services(ffb2_handle: int = 0x0014, ffb1_handle: int = 0x0017) -> list[_FakeService]:
+    return [
+        _FakeService(
+            "00001800-0000-1000-8000-00805f9b34fb",
+            0x0001,
+            [_FakeChar("00002a00-0000-1000-8000-00805f9b34fb", 0x0005, ["read"])],
+        ),
+        _FakeService(
+            "00001801-0000-1000-8000-00805f9b34fb",
+            0x0008,
+            [_FakeChar("00002a05-0000-1000-8000-00805f9b34fb", 0x0009, ["indicate"])],
+        ),
+        _FakeService(
+            "0000ffb0-0000-1000-8000-00805f9b34fb",
+            0x000C,
+            [
+                _FakeChar("0000ffb2-0000-1000-8000-00805f9b34fb", ffb2_handle, ["notify"]),
+                _FakeChar("0000ffb1-0000-1000-8000-00805f9b34fb", ffb1_handle, ["write", "write-without-response"]),
+            ],
+        ),
+    ]
+
+
+def test_resolve_ffb0_characteristics_ignores_1801_2a05_and_finds_ffb1_ffb2() -> None:
+    from src.device.ssw526_client import resolve_ffb0_characteristics
+    from src.protocol.ssw526_codec import CHAR_FFB1_WRITE_UUID, SERVICE_FFB0_UUID
+
+    services = _make_ssw526_services(ffb2_handle=0x0024, ffb1_handle=0x0027)
+    resolved = resolve_ffb0_characteristics(services)
+    assert resolved.service.uuid.lower() == SERVICE_FFB0_UUID
+    assert resolved.write_char.uuid.lower() == CHAR_FFB1_WRITE_UUID
+    assert resolved.write_char.handle == 0x0027
+    assert resolved.notify_char.uuid.lower() == CHAR_FFB2_NOTIFY_UUID
+    assert resolved.notify_char.handle == 0x0024
+
+
+def test_controller_subscribes_only_ffb2_never_2a05_handle_0009(monkeypatch: pytest.MonkeyPatch) -> None:
+    import asyncio
+    from bleak.exc import BleakError
+    import src.device.ssw526_client as client_mod
+
+    events: list[str] = []
+    writes: list[tuple[str, bytes]] = []
+    notify_targets: list[tuple[str, int]] = []
+
+    packed_stable = 106050 | (3 << 18) | (3 << 21) | (1 << 27) | (1 << 31)
+    rx_w_stable = _wrap_rx(
+        CMD_WEIGHT_DATA,
+        bytes([0x01]) + packed_stable.to_bytes(4, "big") + bytes([0x01, 0, 88, 0]) + bytes(6) + bytes([2]),
+    )
+    adc_body = bytearray(16)
+    adc_body[0] = 0x01
+    adc_body[1] = 1
+    adc_body[3:5] = (513).to_bytes(2, "big")
+    adc_body[15] = 2
+    rx_adc = _wrap_rx(CMD_ADC_DATA, bytes(adc_body))
+
+    class _FakeBleakClient:
+        def __init__(self) -> None:
+            self.is_connected = True
+            self.services = _make_ssw526_services(ffb2_handle=0x001E, ffb1_handle=0x0021)
+            self._cb = None
+
+        async def start_notify(self, char: Any, cb: Any) -> None:
+            notify_targets.append((str(char.uuid).lower(), char.handle))
+            if char.handle == 0x0009 or str(char.uuid).lower().startswith("00002a05"):
+                raise BleakError("Could not start notify on 0009: Access Denied")
+            self._cb = cb
+            events.append(f"start_notify:{char.handle:04X}")
+
+        async def stop_notify(self, char: Any) -> None:
+            events.append(f"stop_notify:{char.handle:04X}")
+
+        async def disconnect(self) -> None:
+            self.is_connected = False
+            events.append("disconnect")
+
+    class _FakeSession:
+        def __init__(self, address: str, timeout: float = 15.0) -> None:
+            self.address = address
+            self.timeout = timeout
+            self.client = _FakeBleakClient()
+            self.packets: list[Any] = []
+            self.services: list[Any] = []
+
+        async def __aenter__(self) -> "_FakeSession":
+            events.append("connect")
+            return self
+
+        async def __aexit__(self, exc_type: Any, exc: Any, tb: Any) -> None:
+            await self.client.disconnect()
+
+        async def enumerate_gatt(self, read_readable: bool = True) -> list[Any]:
+            return self.client.services
+
+        async def write_verified_command(self, char_uuid: str, payload: bytes, provenance: str, response: bool = True) -> None:
+            writes.append((char_uuid, payload))
+            if payload[18] == 0xD0 and self.client._cb is not None:
+                self.client._cb(None, bytearray(rx_w_stable))
+                self.client._cb(None, bytearray(rx_adc))
+
+        def to_dict(self) -> dict[str, Any]:
+            return {"target_address": self.address, "services": [], "packets": []}
+
+    monkeypatch.setattr(client_mod, "BleScaleSession", _FakeSession)
+
+    ctrl = SSW526DeviceController(address=DEFAULT_SSW526_ADDRESS, retry_delay=0.0)
+    asyncio.run(ctrl.run_measurement(duration=2.0, stop_on_complete=True))
+
+    assert notify_targets == [(CHAR_FFB2_NOTIFY_UUID, 0x001E)]
+    assert ctrl.subscribed_chars == [CHAR_FFB2_NOTIFY_UUID]
+    assert len(writes) >= 2
+    assert "stop_notify:001E" in events
+    assert events[-1] == "disconnect"
+    assert ctrl.session.is_complete is True
+    assert ctrl.session.weight_kg == pytest.approx(106.1)
+
+
+def test_controller_transient_notify_failure_retries_cleanly_without_premature_writes(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    import asyncio
+    from bleak.exc import BleakError
+    import src.device.ssw526_client as client_mod
+
+    attempts = {"count": 0}
+    disconnects = {"count": 0}
+    writes: list[bytes] = []
+
+    class _FakeBleakClient:
+        def __init__(self, attempt_num: int) -> None:
+            self.is_connected = True
+            self.services = _make_ssw526_services(ffb2_handle=0x000E + attempt_num)
+
+        async def start_notify(self, char: Any, cb: Any) -> None:
+            if attempts["count"] == 1:
+                raise BleakError("Transient GATT failure")
+
+        async def stop_notify(self, char: Any) -> None:
+            return None
+
+        async def disconnect(self) -> None:
+            self.is_connected = False
+            disconnects["count"] += 1
+
+    class _FakeSession:
+        def __init__(self, address: str, timeout: float = 15.0) -> None:
+            attempts["count"] += 1
+            self.address = address
+            self.client = _FakeBleakClient(attempts["count"])
+            self.packets: list[Any] = []
+
+        async def __aenter__(self) -> "_FakeSession":
+            return self
+
+        async def __aexit__(self, exc_type: Any, exc: Any, tb: Any) -> None:
+            await self.client.disconnect()
+
+        async def enumerate_gatt(self, read_readable: bool = True) -> list[Any]:
+            return self.client.services
+
+        async def write_verified_command(self, char_uuid: str, payload: bytes, provenance: str, response: bool = True) -> None:
+            assert attempts["count"] == 2
+            writes.append(payload)
+
+        def to_dict(self) -> dict[str, Any]:
+            return {"target_address": self.address, "services": [], "packets": []}
+
+    monkeypatch.setattr(client_mod, "BleScaleSession", _FakeSession)
+
+    ctrl = SSW526DeviceController(
+        address=DEFAULT_SSW526_ADDRESS,
+        send_init=True,
+        max_connect_attempts=3,
+        retry_delay=0.0,
+    )
+    asyncio.run(ctrl.run_measurement(duration=0.0, stop_on_complete=True))
+
+    assert attempts["count"] == 2
+    assert disconnects["count"] == 2
+    assert len(writes) == 2
+
+
+def test_controller_does_not_suppress_persistent_access_denied_on_ffb2(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    import asyncio
+    from bleak.exc import BleakError
+    import src.device.ssw526_client as client_mod
+
+    attempts = {"count": 0}
+    disconnects = {"count": 0}
+    writes: list[bytes] = []
+
+    class _FakeBleakClient:
+        def __init__(self) -> None:
+            self.is_connected = True
+            self.services = _make_ssw526_services()
+
+        async def start_notify(self, char: Any, cb: Any) -> None:
+            raise BleakError("Could not start notify on 0014: Access Denied")
+
+        async def disconnect(self) -> None:
+            self.is_connected = False
+            disconnects["count"] += 1
+
+    class _FakeSession:
+        def __init__(self, address: str, timeout: float = 15.0) -> None:
+            attempts["count"] += 1
+            self.address = address
+            self.client = _FakeBleakClient()
+            self.packets: list[Any] = []
+
+        async def __aenter__(self) -> "_FakeSession":
+            return self
+
+        async def __aexit__(self, exc_type: Any, exc: Any, tb: Any) -> None:
+            await self.client.disconnect()
+
+        async def enumerate_gatt(self, read_readable: bool = True) -> list[Any]:
+            return self.client.services
+
+        async def write_verified_command(self, char_uuid: str, payload: bytes, provenance: str, response: bool = True) -> None:
+            writes.append(payload)
+
+        def to_dict(self) -> dict[str, Any]:
+            return {"target_address": self.address, "services": [], "packets": []}
+
+    monkeypatch.setattr(client_mod, "BleScaleSession", _FakeSession)
+
+    ctrl = SSW526DeviceController(
+        address=DEFAULT_SSW526_ADDRESS,
+        max_connect_attempts=2,
+        retry_delay=0.0,
+    )
+    with pytest.raises(BleakError, match="Access Denied"):
+        asyncio.run(ctrl.run_measurement(duration=0.2, stop_on_complete=True))
+
+    assert attempts["count"] == 2
+    assert disconnects["count"] == 2
+    assert writes == []
