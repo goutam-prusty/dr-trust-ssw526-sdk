@@ -382,3 +382,18 @@ def format_decoded_frame_summary(frame: Scale27Frame) -> str:
     if "hr" in d:
         parts.append(f"hr={d['hr']}bpm")
     return " | ".join(parts)
+
+
+class Scale27ProtocolCodec:
+    """`ProtocolCodec` implementation wrapping `ICBleScale27Protocol` (ver 106)."""
+
+    def decode_notification(self, raw_bytes: bytes) -> Scale27Frame:
+        return decrypt_scale27_frame(raw_bytes)
+
+    def encode_init_sequence(self, profile: Any) -> list[tuple[bytes, str]]:
+        from src.measurements.session import build_scale27_init_commands
+
+        return build_scale27_init_commands(profile)
+
+    def encode_ack(self, cmd: int = CMD_ADC_DATA) -> bytes:
+        return encode_reply_cmd(DEVICE_TYPE_SSW526, cmd)

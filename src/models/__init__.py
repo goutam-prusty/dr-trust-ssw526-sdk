@@ -1,12 +1,19 @@
-"""Data models matching DrTrust 360 and Icomon ICDeviceManager structures."""
+"""Backward-compatible re-exports of canonical models from `src.core.models`."""
 
-from .body_composition import BodyCompositionResult
-from .raw_measurement import RawScaleMeasurement
-from .user_profile import PeopleType, SexType, UserProfile, WeightUnit
+from src.core.models import (
+    BodyCompositionResult,
+    PeopleType,
+    RawMeasurement,
+    RawScaleMeasurement,
+    SexType,
+    UserProfile,
+    WeightUnit,
+)
 
 __all__ = [
     "BodyCompositionResult",
     "PeopleType",
+    "RawMeasurement",
     "RawScaleMeasurement",
     "SexType",
     "UserProfile",

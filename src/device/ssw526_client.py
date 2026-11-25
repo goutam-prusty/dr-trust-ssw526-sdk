@@ -30,158 +30,30 @@ from ble_device import (  # noqa: E402
     write_json,
 )
 from icomon_adv_decoder import parse_bleak_advertisement  # noqa: E402
-from native_bfa_harness import BodyFatInput, IcomonNativeBfaEngine  # noqa: E402
-
-from src.algorithms.body_composition import (  # noqa: E402
-    DEFAULT_FALLBACK_IMPEDANCE_OHM,
-    PROTOCOL_ALG_TO_IC_BFA,
-    calculate_obesity_level_app,
-    protocol_alg_type_to_native_bfa,
+from src.adapters.native_bfa_adapter import UnicornNativeBfaAdapter  # noqa: E402
+from src.core.models.raw_measurement import RawMeasurement, RawScaleMeasurement  # noqa: E402
+from src.core.models.user_profile import UserProfile  # noqa: E402
+from src.measurements.session import (  # noqa: E402
+    Scale27MeasurementSession,
+    build_scale27_init_commands,
 )
-from src.models.raw_measurement import RawScaleMeasurement  # noqa: E402
-from src.models.user_profile import UserProfile  # noqa: E402
 from src.protocol.ssw526_codec import (  # noqa: E402
     CHAR_FFB1_WRITE_UUID,
     CHAR_FFB2_NOTIFY_UUID,
     CMD_ADC_DATA,
-    CMD_WEIGHT_DATA,
     DEVICE_TYPE_SSW526,
     PROVENANCE_REPLY_CMD,
-    PROVENANCE_TIME_AND_USER_INFO,
-    PROVENANCE_USER_INFO,
     SERVICE_FFB0_UUID,
     Scale27Frame,
-    UserSlot,
-    decrypt_scale27_frame,
     encode_reply_cmd,
-    encode_time_and_user_info,
-    encode_user_info,
-    format_decoded_frame_summary,
-    raw_adc_to_impedance,
+)
+from src.reports.builder import (  # noqa: E402
+    build_body_composition_report,
+    build_legacy_report_dict,
 )
 
 DEFAULT_SSW526_ADDRESS = "80:F4:16:BA:3A:90"
 LOGGER = logging.getLogger("ssw526.ble")
-
-
-@dataclass
-class Scale27MeasurementSession:
-    """Stateful packet decoder & measurement state machine mirroring `ICWeightScale27Worker.java`."""
-
-    user_profile: UserProfile | None = None
-    decoded_frames: list[dict[str, Any]] = field(default_factory=list)
-    first_packet_received: bool = False
-    is_stabilized: bool = False
-    has_impedance: bool = False
-    is_complete: bool = False
-    raw_weight_g: int = 0
-    weight_kg: float = 0.0
-    precision_kg: int = 1
-    kg_scale_division: int = 3
-    lb_scale_division: int = 3
-    electrode_count: int = 4
-    unit: int = 0
-    battery: int | None = None
-    support_zx: bool = True
-    support_hr: bool = False
-    hr_bpm: int | None = None
-    adcs_raw: list[float] = field(default_factory=list)
-    impedance_ohm: float = 0.0
-    alg_type: int | None = None
-    needs_adc_ack: bool = False
-    last_updated_at: str = ""
-
-    def ingest_notification(self, raw_bytes: bytes, timestamp: str | None = None) -> Scale27Frame:
-        """Decode an incoming raw `0000FFB2` notification payload and update session state."""
-        ts = timestamp or utc_now_iso()
-        frame = decrypt_scale27_frame(raw_bytes)
-        entry: dict[str, Any] = {
-            "timestamp": ts,
-            "raw_hex": frame.raw_hex,
-            "status": frame.status,
-            "cmd": f"0x{frame.cmd:02X}",
-            "unit": frame.unit,
-            "decoded": frame.decoded,
-            "summary": format_decoded_frame_summary(frame),
-        }
-        self.decoded_frames.append(entry)
-        if frame.status == "perfect":
-            self.first_packet_received = True
-            self.last_updated_at = ts
-
-        if frame.status == "perfect" and frame.decoded is not None:
-            d = frame.decoded
-            ptype = d.get("package_type")
-            if ptype == CMD_WEIGHT_DATA:
-                self.raw_weight_g = d["weight_g"]
-                self.weight_kg = d["weight_kg"]
-                self.precision_kg = d["precision_kg"]
-                self.kg_scale_division = d["kg_scale_division"]
-                self.lb_scale_division = d["lb_scale_division"]
-                self.electrode_count = d["electrode_count"]
-                self.unit = d["unit"]
-                self.support_zx = d.get("support_zx", True)
-                self.support_hr = d.get("support_hr", False)
-                if "battery" in d:
-                    self.battery = d["battery"]
-                if d.get("alg_type") is not None:
-                    self.alg_type = d.get("alg_type")
-                if d.get("is_stabilized"):
-                    self.is_stabilized = True
-            elif ptype == CMD_ADC_DATA:
-                adcs = list(d.get("adcs") or [])
-                self.adcs_raw = adcs
-                if d.get("weight_g"):
-                    self.raw_weight_g = d["weight_g"]
-                    self.weight_kg = d["weight_kg"]
-                    self.is_stabilized = True
-                if d.get("alg_type") is not None and d.get("alg_type") != 0:
-                    self.alg_type = d.get("alg_type")
-                elif self.alg_type is None:
-                    self.alg_type = d.get("alg_type")
-                if len(adcs) == 5:
-                    raw_imp = adcs[4]
-                elif adcs:
-                    raw_imp = adcs[0]
-                else:
-                    raw_imp = 0.0
-                if raw_imp > 0.0:
-                    self.impedance_ohm = raw_adc_to_impedance(raw_imp, self.weight_kg)
-                    self.has_impedance = True
-                self.needs_adc_ack = True
-                self.is_complete = True
-            elif ptype == 0xD7 and "hr" in d:
-                self.hr_bpm = d["hr"]
-        return frame
-
-    def to_raw_measurement(self) -> RawScaleMeasurement:
-        """Convert stabilized/decoded session values into a `RawScaleMeasurement`."""
-        return RawScaleMeasurement(
-            weight_kg=self.weight_kg,
-            impedance_ohm=self.impedance_ohm,
-            weight_g=self.raw_weight_g,
-            heart_rate_bpm=self.hr_bpm,
-            electrode_count=self.electrode_count,
-            is_stabilized=self.is_stabilized,
-            state=1 if self.is_stabilized else 0,
-            precision_kg=self.precision_kg,
-            kg_scale_division=self.kg_scale_division,
-            lb_scale_division=self.lb_scale_division,
-            raw_frame_hex=self.decoded_frames[-1]["raw_hex"] if self.decoded_frames else "",
-        )
-
-
-def _resolve_native_alg_metadata(
-    protocol_alg_type: int | None,
-    fallback_native_alg: int,
-) -> tuple[str, int, str]:
-    """Map optional raw protocol `alg_type` -> `(android_bfa_type, native_alg_type, native_alg_class)`."""
-    if protocol_alg_type is not None:
-        return protocol_alg_type_to_native_bfa(protocol_alg_type, user_bfa_type_value=fallback_native_alg)
-    for enum_name, native_val, native_cls in PROTOCOL_ALG_TO_IC_BFA.values():
-        if native_val == fallback_native_alg:
-            return (enum_name, native_val, native_cls)
-    return (f"Custom({fallback_native_alg})", fallback_native_alg, "Unknown")
 
 
 def compute_body_composition_report(
@@ -189,60 +61,18 @@ def compute_body_composition_report(
     user: UserProfile,
     protocol_alg_type: int | None = None,
     alg_type: int | None = None,
-    engine: IcomonNativeBfaEngine | None = None,
+    engine: Any = None,
 ) -> dict[str, Any]:
-    """Run the original ARM64 `libICBodyFatAlgorithms.so` harness and assemble full report."""
-    bfa = engine or IcomonNativeBfaEngine()
-    used_imp = measurement.impedance_ohm if measurement.impedance_ohm > 0.0 else DEFAULT_FALLBACK_IMPEDANCE_OHM
-    fallback_native_alg = alg_type if alg_type and alg_type > 0 else (user.bfa_type_code or 2)
-    android_bfa_type, used_alg, native_alg_class = _resolve_native_alg_metadata(
+    """Run the original ARM64 `libICBodyFatAlgorithms.so` harness and assemble legacy report dict."""
+    adapted_engine = UnicornNativeBfaAdapter(engine=engine) if engine is not None else None
+    report = build_body_composition_report(
+        measurement=measurement,
+        user=user,
         protocol_alg_type=protocol_alg_type,
-        fallback_native_alg=fallback_native_alg,
+        alg_type=alg_type,
+        engine=adapted_engine,
     )
-    bfa_input = BodyFatInput(
-        weight_kg=measurement.weight_kg,
-        height_cm=user.height_cm,
-        sex=int(user.sex),
-        age=user.age,
-        alg_type=used_alg,
-        people_type=int(user.people_type),
-        imp1=used_imp if measurement.impedance_ohm > 0.0 else 0.0,
-    )
-    native_out = bfa.calc_full(bfa_input)
-    if measurement.impedance_ohm <= 0.0 and user.height_cm > 0:
-        # Match DrTrust 360 fallback when weight stabilized without impedance
-        bfa_fallback = BodyFatInput(
-            weight_kg=measurement.weight_kg,
-            height_cm=user.height_cm,
-            sex=int(user.sex),
-            age=user.age,
-            alg_type=used_alg,
-            people_type=int(user.people_type),
-            imp1=used_imp,
-        )
-        native_out = bfa.calc_full(bfa_fallback)
-        imp_source = f"fallback_{DEFAULT_FALLBACK_IMPEDANCE_OHM}"
-    else:
-        imp_source = "measured"
-
-    bmi_val = native_out["bmi"]
-    meas_dict = asdict(measurement)
-    meas_dict["protocol_alg_type"] = protocol_alg_type
-    return {
-        "measurement": meas_dict,
-        "user_profile": asdict(user),
-        "algorithm": {
-            "protocol_alg_type": protocol_alg_type,
-            "android_bfa_type": android_bfa_type,
-            "native_alg_type": used_alg,
-            "native_alg_class": native_alg_class,
-            "alg_type": used_alg,
-            "impedance_source": imp_source,
-            "impedance_ohm_used": used_imp,
-            "obesity_level": calculate_obesity_level_app(bmi_val),
-        },
-        "body_composition": native_out,
-    }
+    return build_legacy_report_dict(report)
 
 
 async def discover_ssw526_address(timeout: float = 8.0, preferred_address: str | None = None) -> str:
@@ -356,50 +186,11 @@ class SSW526DeviceController:
 
     def build_init_commands(self, epoch_seconds: int | None = None, utc_offset_seconds: int | None = None) -> list[tuple[bytes, str]]:
         """Build the exact `ICWeightScale27Worker.onUpdateNotificationState` write commands."""
-        now_ts = int(time.time()) if epoch_seconds is None else epoch_seconds
-        if utc_offset_seconds is None:
-            local_now = datetime.now().astimezone()
-            tz_off = int(local_now.utcoffset().total_seconds()) if local_now.utcoffset() else 0
-        else:
-            tz_off = utc_offset_seconds
-
-        u = self.user_profile
-        cmds: list[tuple[bytes, str]] = []
-        if u.weight_kg >= 1.0:
-            user_frames = encode_user_info(
-                device_type=DEVICE_TYPE_SSW526,
-                users=[
-                    UserSlot(
-                        user_index=u.user_index,
-                        height_cm=u.height_cm,
-                        weight_kg=u.weight_kg,
-                        age=u.age,
-                        sex=int(u.sex),
-                        people_type=int(u.people_type),
-                    )
-                ],
-                protocol_ver=1,
-            )
-            for frm in user_frames:
-                cmds.append((frm, PROVENANCE_USER_INFO))
-
-        cfg = encode_time_and_user_info(
-            device_type=DEVICE_TYPE_SSW526,
-            epoch_seconds=now_ts,
-            utc_offset_seconds=tz_off,
-            unit=int(u.weight_unit),
-            user_index=u.user_index,
-            height_cm=u.height_cm,
-            weight_kg=u.weight_kg,
-            age=u.age,
-            sex=int(u.sex),
-            target_weight_kg=u.target_weight_kg,
-            enable_imp=True,
-            people_type=int(u.people_type),
-            protocol_ver=1,
+        return build_scale27_init_commands(
+            self.user_profile,
+            epoch_seconds=epoch_seconds,
+            utc_offset_seconds=utc_offset_seconds,
         )
-        cmds.append((cfg, PROVENANCE_TIME_AND_USER_INFO))
-        return cmds
 
     def _log_discovered_gatt(self, services: list[Any], resolved: ResolvedFfb0Gatt | None = None) -> None:
         """Log discovered GATT services/characteristics without personal profile data."""
