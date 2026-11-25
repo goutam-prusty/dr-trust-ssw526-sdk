@@ -121,7 +121,8 @@ foreach ($name in $results.tools.Keys) {
     $entry = $results.tools[$name]
     $status = if ($entry.installed) { "OK     " } elseif ($entry.required) { "MISSING" } else { "OPT    " }
     $color = if ($entry.installed) { "Green" } elseif ($entry.required) { "Red" } else { "Yellow" }
-    Write-Host ("[{0}] {1,-14} {2}" -f $status, $name, ($entry.path ?? "(not found)")) -ForegroundColor $color
+    $displayPath = if ($entry.path) { $entry.path } else { "(not found)" }
+    Write-Host ("[{0}] {1,-14} {2}" -f $status, $name, $displayPath) -ForegroundColor $color
 }
 
 Write-Host "`n=== Python Packages ===" -ForegroundColor Cyan
