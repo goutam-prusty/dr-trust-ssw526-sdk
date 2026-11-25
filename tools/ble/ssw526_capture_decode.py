@@ -76,7 +76,13 @@ async def _run(args: argparse.Namespace) -> None:
         meas = ctrl.session.to_raw_measurement()
         print(f"Decoded Measurement: weight={meas.weight_kg} kg ({meas.weight_g} g), imp={meas.impedance_ohm} ohm, stable={meas.is_stabilized}")
         if args.correlate:
-            report = compute_body_composition_report(meas, profile, alg_type=ctrl.session.alg_type)
+            report = compute_body_composition_report(
+                meas,
+                profile,
+                protocol_alg_type=ctrl.session.alg_type,
+                alg_type=args.alg_type,
+            )
+            print("Algorithm Mapping:", json.dumps(report["algorithm"], indent=2))
             print("Native BIA Correlation:", json.dumps(report["body_composition"], indent=2))
     else:
         print("No weight measurement packets decoded within capture window.")

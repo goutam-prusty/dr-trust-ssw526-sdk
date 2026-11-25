@@ -125,9 +125,99 @@ def test_measure_cli_replay_pipeline_end_to_end(tmp_path: Path) -> None:
     report = json.loads(proc.stdout)
     assert report["measurement"]["weight_kg"] == pytest.approx(106.3)
     assert report["measurement"]["impedance_ohm"] == pytest.approx(513.0)
-    assert report["algorithm"]["alg_type"] == 3
-    assert report["body_composition"]["bfr"] > 35.0
-    assert report["body_composition"]["bmr"] > 1700
+    assert report["measurement"]["protocol_alg_type"] == 3
+    assert report["algorithm"]["protocol_alg_type"] == 3
+    assert report["algorithm"]["android_bfa_type"] == "ICBFATypeWLA03"
+    assert report["algorithm"]["native_alg_type"] == 2
+    assert report["algorithm"]["native_alg_class"] == "ICBodyFatAlgorithmN1"
+    assert report["algorithm"]["alg_type"] == 2
+    assert report["body_composition"]["bfr"] == pytest.approx(37.466739654541016, abs=1e-4)
+    assert report["body_composition"]["bmr"] == 1805
+
+
+def test_live_capture_105924_wla03_parity_with_drtrust360_screenshot(tmp_path: Path) -> None:
+    if not DEFAULT_SO_PATH.exists():
+        pytest.skip(f"Proprietary native SO not present at {DEFAULT_SO_PATH}")
+
+    live_capture = PROJECT_ROOT / "captures" / "sessions" / "measure_80-F4-16-BA-3A-90_20261125_105924.json"
+    if live_capture.exists():
+        capture_path = live_capture
+    else:
+        # Fallback sanitized copy of exact captured 105924 D5/D6 frames for CI/clean checkouts
+        capture_path = tmp_path / "measure_80-F4-16-BA-3A-90_20261125_105924.json"
+        capture_path.write_text(
+            json.dumps(
+                {
+                    "target_address": DEFAULT_SSW526_ADDRESS,
+                    "packets": [
+                        {
+                            "timestamp": "2026-11-25T05:29:24.095962+00:00",
+                            "direction": "notify",
+                            "characteristic_uuid": CHAR_FFB2_NOTIFY_UUID,
+                            "handle": 13,
+                            "hex_compact": "ac27806d9ec4000000000000000000000003d507",
+                            "length": 20,
+                        },
+                        {
+                            "timestamp": "2026-11-25T05:29:24.365274+00:00",
+                            "direction": "notify",
+                            "characteristic_uuid": CHAR_FFB2_NOTIFY_UUID,
+                            "handle": 13,
+                            "hex_compact": "ac2701000200000000000000000000000003d61c",
+                            "length": 20,
+                        },
+                    ],
+                }
+            ),
+            encoding="utf-8",
+        )
+
+    proc = subprocess.run(
+        [
+            sys.executable,
+            "-m",
+            "src.application.measure",
+            "--device",
+            "SSW526",
+            "--replay",
+            str(capture_path),
+            "--height",
+            "167",
+            "--age",
+            "23",
+            "--sex",
+            "1",
+            "--json",
+        ],
+        cwd=PROJECT_ROOT,
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    report = json.loads(proc.stdout)
+
+    assert report["measurement"]["weight_kg"] == pytest.approx(106.2)
+    assert report["measurement"]["impedance_ohm"] == pytest.approx(512.0)
+    assert report["measurement"]["protocol_alg_type"] == 3
+    assert report["algorithm"]["protocol_alg_type"] == 3
+    assert report["algorithm"]["android_bfa_type"] == "ICBFATypeWLA03"
+    assert report["algorithm"]["native_alg_type"] == 2
+    assert report["algorithm"]["native_alg_class"] == "ICBodyFatAlgorithmN1"
+
+    # Compare against Dr Trust 360 screenshot (106.30 kg vs 106.2 kg capture)
+    bc = report["body_composition"]
+    assert bc["bmi"] == pytest.approx(38.10, abs=0.05)
+    assert bc["bfr"] == pytest.approx(37.46, abs=0.10)
+    assert bc["muscle"] == pytest.approx(59.41, abs=0.10)
+    assert bc["water"] == pytest.approx(45.15, abs=0.10)
+    assert bc["bone"] == pytest.approx(3.32, abs=0.02)
+    assert abs(bc["bmr"] - 1805) <= 2
+    assert bc["age"] == 30
+    assert bc["vfal"] == pytest.approx(20.09, abs=0.10)
+    assert bc["subcutfat"] == pytest.approx(31.73, abs=0.10)
+    assert bc["protein"] == pytest.approx(14.26, abs=0.05)
+    assert bc["sm"] == pytest.approx(40.40, abs=0.05)
+    assert bc["bodyScore"] == pytest.approx(64.0, abs=1.0)
 
 
 class _FakeChar:

@@ -34,7 +34,9 @@ from native_bfa_harness import BodyFatInput, IcomonNativeBfaEngine  # noqa: E402
 
 from src.algorithms.body_composition import (  # noqa: E402
     DEFAULT_FALLBACK_IMPEDANCE_OHM,
+    PROTOCOL_ALG_TO_IC_BFA,
     calculate_obesity_level_app,
+    protocol_alg_type_to_native_bfa,
 )
 from src.models.raw_measurement import RawScaleMeasurement  # noqa: E402
 from src.models.user_profile import UserProfile  # noqa: E402
@@ -122,6 +124,8 @@ class Scale27MeasurementSession:
                 self.support_hr = d.get("support_hr", False)
                 if "battery" in d:
                     self.battery = d["battery"]
+                if d.get("alg_type") is not None:
+                    self.alg_type = d.get("alg_type")
                 if d.get("is_stabilized"):
                     self.is_stabilized = True
             elif ptype == CMD_ADC_DATA:
@@ -131,7 +135,10 @@ class Scale27MeasurementSession:
                     self.raw_weight_g = d["weight_g"]
                     self.weight_kg = d["weight_kg"]
                     self.is_stabilized = True
-                self.alg_type = d.get("alg_type") or (self.user_profile.bfa_type_code if self.user_profile else 2)
+                if d.get("alg_type") is not None and d.get("alg_type") != 0:
+                    self.alg_type = d.get("alg_type")
+                elif self.alg_type is None:
+                    self.alg_type = d.get("alg_type")
                 if len(adcs) == 5:
                     raw_imp = adcs[4]
                 elif adcs:
@@ -164,16 +171,34 @@ class Scale27MeasurementSession:
         )
 
 
+def _resolve_native_alg_metadata(
+    protocol_alg_type: int | None,
+    fallback_native_alg: int,
+) -> tuple[str, int, str]:
+    """Map optional raw protocol `alg_type` -> `(android_bfa_type, native_alg_type, native_alg_class)`."""
+    if protocol_alg_type is not None:
+        return protocol_alg_type_to_native_bfa(protocol_alg_type, user_bfa_type_value=fallback_native_alg)
+    for enum_name, native_val, native_cls in PROTOCOL_ALG_TO_IC_BFA.values():
+        if native_val == fallback_native_alg:
+            return (enum_name, native_val, native_cls)
+    return (f"Custom({fallback_native_alg})", fallback_native_alg, "Unknown")
+
+
 def compute_body_composition_report(
     measurement: RawScaleMeasurement,
     user: UserProfile,
+    protocol_alg_type: int | None = None,
     alg_type: int | None = None,
     engine: IcomonNativeBfaEngine | None = None,
 ) -> dict[str, Any]:
     """Run the original ARM64 `libICBodyFatAlgorithms.so` harness and assemble full report."""
     bfa = engine or IcomonNativeBfaEngine()
     used_imp = measurement.impedance_ohm if measurement.impedance_ohm > 0.0 else DEFAULT_FALLBACK_IMPEDANCE_OHM
-    used_alg = alg_type if alg_type and alg_type > 0 else (user.bfa_type_code or 2)
+    fallback_native_alg = alg_type if alg_type and alg_type > 0 else (user.bfa_type_code or 2)
+    android_bfa_type, used_alg, native_alg_class = _resolve_native_alg_metadata(
+        protocol_alg_type=protocol_alg_type,
+        fallback_native_alg=fallback_native_alg,
+    )
     bfa_input = BodyFatInput(
         weight_kg=measurement.weight_kg,
         height_cm=user.height_cm,
@@ -201,10 +226,16 @@ def compute_body_composition_report(
         imp_source = "measured"
 
     bmi_val = native_out["bmi"]
+    meas_dict = asdict(measurement)
+    meas_dict["protocol_alg_type"] = protocol_alg_type
     return {
-        "measurement": asdict(measurement),
+        "measurement": meas_dict,
         "user_profile": asdict(user),
         "algorithm": {
+            "protocol_alg_type": protocol_alg_type,
+            "android_bfa_type": android_bfa_type,
+            "native_alg_type": used_alg,
+            "native_alg_class": native_alg_class,
             "alg_type": used_alg,
             "impedance_source": imp_source,
             "impedance_ohm_used": used_imp,

@@ -100,7 +100,12 @@ def run_measure_pipeline(args: argparse.Namespace) -> dict[str, Any]:
         )
 
     raw_meas = state.to_raw_measurement()
-    report = compute_body_composition_report(raw_meas, profile, alg_type=state.alg_type)
+    report = compute_body_composition_report(
+        raw_meas,
+        profile,
+        protocol_alg_type=state.alg_type,
+        alg_type=args.alg_type,
+    )
     report["session"] = {
         "device": args.device,
         "target_address": session_data.get("target_address"),
@@ -117,7 +122,11 @@ def _print_human_report(report: dict[str, Any]) -> None:
     alg = report["algorithm"]
     print("\n=== Dr Trust Legend 526 (SSW526) Measurement Report ===")
     print(f"Weight            : {m['weight_kg']:.2f} kg ({m['weight_g']} g, stabilized={m['is_stabilized']})")
-    print(f"Impedance         : {m['impedance_ohm']:.1f} ohm ({alg['impedance_source']}, alg_type={alg['alg_type']})")
+    print(
+        f"Impedance         : {m['impedance_ohm']:.1f} ohm ({alg['impedance_source']}, "
+        f"protocol_alg_type={alg['protocol_alg_type']}, "
+        f"bfa={alg['android_bfa_type']}, native_alg_type={alg['native_alg_type']})"
+    )
     print(f"BMI               : {bc['bmi']:.1f} ({alg['obesity_level']})")
     print(f"Body Fat          : {bc['bfr']:.2f} %")
     print(f"Subcutaneous Fat  : {bc['subcutfat']:.2f} %")
