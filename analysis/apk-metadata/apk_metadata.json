@@ -1,0 +1,422 @@
+{
+  "filename": "DrTrust 360.apk",
+  "size_bytes": 172193263,
+  "sha256": "2C9B5D85F7B682E161C7EE5571D9504EA741B29219E081F87685D0CF9E7BDEDC",
+  "package_name": "com.nurecausa.drtrustscaleconnect",
+  "app_name": "DrTrust 360",
+  "version_name": "7.4.9",
+  "version_code": "190",
+  "min_sdk": "23",
+  "target_sdk": "35",
+  "max_sdk": null,
+  "permissions": [
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE",
+    "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "android.permission.ACCESS_BACKGROUND_LOCATION",
+    "android.permission.ACCESS_COARSE_LOCATION",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_MEDIA_LOCATION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.ACTIVITY_RECOGNITION",
+    "android.permission.ANSWER_PHONE_CALLS",
+    "android.permission.BLUETOOTH",
+    "android.permission.BLUETOOTH_ADMIN",
+    "android.permission.BLUETOOTH_ADVERTISE",
+    "android.permission.BLUETOOTH_CONNECT",
+    "android.permission.BLUETOOTH_SCAN",
+    "android.permission.CALL_PHONE",
+    "android.permission.CAMERA",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE",
+    "android.permission.INTERNET",
+    "android.permission.MODIFY_PHONE_STATE",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.PROCESS_INCOMING_CALLS",
+    "android.permission.READ_CONTACTS",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.READ_PHONE_STATE",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "com.android.vending.BILLING",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "com.google.android.things.permission.USE_PERIPHERAL_IO",
+    "com.nurecausa.drtrustscaleconnect.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "activities": [
+    "com.android.billingclient.api.ProxyBillingActivity",
+    "com.android.billingclient.api.ProxyBillingActivityV2",
+    "com.facebook.CustomTabActivity",
+    "com.facebook.CustomTabMainActivity",
+    "com.facebook.FacebookActivity",
+    "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+    "com.google.android.gms.common.api.GoogleApiActivity",
+    "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+    "com.nureca.deviceDetectionLib.DetectorActivity",
+    "com.nureca.deviceDetectionLib.NewCameraActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.DeviceEcgControlActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.FitnessTrackerControlActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.ActivityAlarmSetActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.ActivityModeActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.AlarmListActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.AlarmSetActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.BaseFitnessActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.BasicInfoActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.CameraActivityOld",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.DetailDataActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.DeviceInfoActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.HeartRateInfoActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.HeartRateSetActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.HrvReadDataActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.NotifyActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.ScreenModeTest",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.SetGoalActivity",
+    "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.TotalDataActivity",
+    "com.nurecausa.drtrustscaleconnect.authentication.ui.activity.NewLoginActivity",
+    "com.nurecausa.drtrustscaleconnect.authentication.ui.activity.NewRegistrationActivity",
+    "com.nurecausa.drtrustscaleconnect.dietplan.presentation.view.activity.DietPlanActivity",
+    "com.nurecausa.drtrustscaleconnect.home.ui.AiRiskAnalysisActivity",
+    "com.nurecausa.drtrustscaleconnect.onboarding.ui.activity.NepalNewRegistrationActivity",
+    "com.nurecausa.drtrustscaleconnect.onboarding.ui.activity.NewOnboardingActivity",
+    "com.nurecausa.drtrustscaleconnect.onboarding.ui.activity.OnboardingProfileActivity",
+    "com.nurecausa.drtrustscaleconnect.profile.ui.activity.UserPhoneNumberUpdateActivity",
+    "com.nurecausa.drtrustscaleconnect.profile.ui.activity.UserSettingActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.AssessmentFormActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.Bp.BpCameraActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.Bp.BpMeasureActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.Bp.BpShowDataActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.DeviceWarrantyDetailActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.DrTrustStoreActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.GraphTest",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.HomeActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.Nutrition.CaloriesTrackerActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.Nutrition.EditFoodActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.Nutrition.NutritionDataActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.Nutrition.SearchFoodActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.PairFatScaleActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.SplashActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.Tutorial527",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.UserDevicePairActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.Users.AddNewUserActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.Users.EditFamilyUsersActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.Users.EditUsersActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.Users.OtherUsersActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.Users.UnitSettingsActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.Users.ViewOtherUserActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.AccountsEnterOtpActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.ChangeEmailActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.ChangeEmailAddressActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.ChangePasswordActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.LinkEmailActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.LinkEmailAddressActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.aiAnalysisList.AiAnalysisActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.content.ShowContentActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.contents.PlayAudioControlActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.contents.PlayVideoContentActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.AddDeviceActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.CantFindDeviceActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.DeviceDetailActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.DeviceInfoActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.DeviceMgmtActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessAppNotificationsActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerAddAlarmActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerAlarmActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerCameraActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerContactsActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerDeviceSettingsActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerFaceDownloadActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerFaceSettingsActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerUnitSettingsActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.NewWatchDeviceSettingsActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.drtrustmenu.HelpSupportActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.drtrustmenu.MenuWebviewActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.drtrustmenu.PlanPassActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.drtrustmenu.RequestSupportActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.ecg.EcgFullGraphActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.ecg.EcgGraphShowDataActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.ecg.EcgPairMeasureActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.PairFitnessTrackerActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.exercise.ExerciseListActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.exercise.ExerciseShowDataActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.exercise.HeartRateShowDataActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.hrv.HrvDataListActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.hrv.HrvShowDataActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.sleep.SleepDataListActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.sleep.SleepStagesInfoActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.glucometer.GlucoHbInfoActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.glucometer.GlucoShowDataActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.glucometer.GlucometerManualActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.glucometer.GlucometerMeasureActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.healthGuardians.AddGuardiansActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.healthGuardians.EditGuardiansActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.healthGuardians.HealthGuardiansActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.home.CustomChatActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.registration.EnterNewPasswordActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.registration.HealthGuardianRegistrationActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.registration.ProfileDetailSelectActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.registration.TermsConditionsActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.registration.UserRegistrationActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.ScaleActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.ScaleCompareActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartKitchenDeviceDataActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartScaleDeviceDataActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartScaleMeasureActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartScalePairMeasureActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartScalePairSunsenActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartScaleTrendActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.wellness.CalorieMeasurementActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.activities.wellness.MyGoalsActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.fragments.home.GoogleFitRequestActivity",
+    "com.nurecausa.drtrustscaleconnect.ui.fragments.water.BarGraphActivity",
+    "pub.devrel.easypermissions.AppSettingsDialogHolderActivity"
+  ],
+  "services": [
+    "aicare.net.cn.iweightlibrary.wby.WBYService",
+    "androidx.room.MultiInstanceInvalidationService",
+    "androidx.work.impl.background.systemalarm.SystemAlarmService",
+    "androidx.work.impl.background.systemjob.SystemJobService",
+    "androidx.work.impl.foreground.SystemForegroundService",
+    "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+    "com.google.android.gms.auth.api.signin.RevocationBoundService",
+    "com.google.android.gms.measurement.AppMeasurementJobService",
+    "com.google.android.gms.measurement.AppMeasurementService",
+    "com.google.firebase.components.ComponentDiscoveryService",
+    "com.google.firebase.messaging.FirebaseMessagingService",
+    "com.nurecausa.drtrustscaleconnect.notification.service.MyFirebaseMessagingService",
+    "com.nurecausa.drtrustscaleconnect.services.BleService",
+    "com.nurecausa.drtrustscaleconnect.services.BluetoothBpService",
+    "com.nurecausa.drtrustscaleconnect.services.BluetoothEcgService",
+    "com.nurecausa.drtrustscaleconnect.services.BluetoothLeService",
+    "com.nurecausa.drtrustscaleconnect.services.BluetoothMultiService",
+    "com.nurecausa.drtrustscaleconnect.services.NotificationListener",
+    "com.nurecausa.drtrustscaleconnect.services.glucometer.UsbService"
+  ],
+  "receivers": [
+    "androidx.profileinstaller.ProfileInstallReceiver",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
+    "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+    "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+    "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+    "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+    "com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver",
+    "com.facebook.CurrentAccessTokenExpirationBroadcastReceiver",
+    "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+    "com.google.android.gms.measurement.AppMeasurementReceiver",
+    "com.google.firebase.iid.FirebaseInstanceIdReceiver"
+  ],
+  "providers": [
+    "androidx.startup.InitializationProvider",
+    "com.facebook.internal.FacebookInitProvider",
+    "com.google.firebase.provider.FirebaseInitProvider",
+    "com.nurecausa.drtrustscaleconnect.utils.NurecaFileProvider"
+  ],
+  "meta_data": [
+    {
+      "{http://schemas.android.com/apk/res/android}name": "android.hardware.usb.action.USB_DEVICE_ATTACHED",
+      "{http://schemas.android.com/apk/res/android}resource": "@7F170002"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "android.support.FILE_PROVIDER_PATHS",
+      "{http://schemas.android.com/apk/res/android}resource": "@7F170009"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.firebase.messaging.default_notification_icon",
+      "{http://schemas.android.com/apk/res/android}resource": "@7F08033A"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.firebase.messaging.default_notification_color",
+      "{http://schemas.android.com/apk/res/android}resource": "@7F060082"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "preloaded_fonts",
+      "{http://schemas.android.com/apk/res/android}resource": "@7F03000B"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.facebook.sdk.ApplicationId",
+      "{http://schemas.android.com/apk/res/android}value": "@7F140230"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.facebook.sdk.ClientToken",
+      "{http://schemas.android.com/apk/res/android}value": "@7F140231"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "android.support.PARENT_ACTIVITY",
+      "{http://schemas.android.com/apk/res/android}value": ".ui.activities.HomeActivity"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "androidx.emoji2.text.EmojiCompatInitializer",
+      "{http://schemas.android.com/apk/res/android}value": "androidx.startup"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "androidx.lifecycle.ProcessLifecycleInitializer",
+      "{http://schemas.android.com/apk/res/android}value": "androidx.startup"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "io.realm.kotlin.internal.RealmInitializer",
+      "{http://schemas.android.com/apk/res/android}value": "androidx.startup"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "net.danlew.android.joda.JodaTimeInitializer",
+      "{http://schemas.android.com/apk/res/android}value": "androidx.startup"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "androidx.profileinstaller.ProfileInstallerInitializer",
+      "{http://schemas.android.com/apk/res/android}value": "androidx.startup"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.firebase.components:com.google.firebase.inappmessaging.display.FirebaseInAppMessagingDisplayRegistrar",
+      "{http://schemas.android.com/apk/res/android}value": "com.google.firebase.components.ComponentRegistrar"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar",
+      "{http://schemas.android.com/apk/res/android}value": "com.google.firebase.components.ComponentRegistrar"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.firebase.components:com.google.firebase.dynamiclinks.ktx.FirebaseDynamicLinksKtxRegistrar",
+      "{http://schemas.android.com/apk/res/android}value": "com.google.firebase.components.ComponentRegistrar"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.firebase.components:com.google.firebase.dynamiclinks.internal.FirebaseDynamicLinkRegistrar",
+      "{http://schemas.android.com/apk/res/android}value": "com.google.firebase.components.ComponentRegistrar"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar",
+      "{http://schemas.android.com/apk/res/android}value": "com.google.firebase.components.ComponentRegistrar"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar",
+      "{http://schemas.android.com/apk/res/android}value": "com.google.firebase.components.ComponentRegistrar"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar",
+      "{http://schemas.android.com/apk/res/android}value": "com.google.firebase.components.ComponentRegistrar"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.firebase.components:com.google.firebase.inappmessaging.FirebaseInAppMessagingRegistrar",
+      "{http://schemas.android.com/apk/res/android}value": "com.google.firebase.components.ComponentRegistrar"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar",
+      "{http://schemas.android.com/apk/res/android}value": "com.google.firebase.components.ComponentRegistrar"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar",
+      "{http://schemas.android.com/apk/res/android}value": "com.google.firebase.components.ComponentRegistrar"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonKtxRegistrar",
+      "{http://schemas.android.com/apk/res/android}value": "com.google.firebase.components.ComponentRegistrar"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar",
+      "{http://schemas.android.com/apk/res/android}value": "com.google.firebase.components.ComponentRegistrar"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.android.play.billingclient.version",
+      "{http://schemas.android.com/apk/res/android}value": "7.1.1"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.gms.fitness.sdk.version",
+      "{http://schemas.android.com/apk/res/android}value": "20.0.0"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.google.android.gms.version",
+      "{http://schemas.android.com/apk/res/android}value": "@7F0B000C"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "backend:com.google.android.datatransport.cct.CctBackendFactory",
+      "{http://schemas.android.com/apk/res/android}value": "cct"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.android.vending.splits.required",
+      "{http://schemas.android.com/apk/res/android}value": "true"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.android.stamp.source",
+      "{http://schemas.android.com/apk/res/android}value": "https://play.google.com/store"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.android.stamp.type",
+      "{http://schemas.android.com/apk/res/android}value": "STAMP_TYPE_DISTRIBUTION_APK"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.android.vending.splits",
+      "{http://schemas.android.com/apk/res/android}resource": "@7F17000B"
+    },
+    {
+      "{http://schemas.android.com/apk/res/android}name": "com.android.vending.derived.apk.id",
+      "{http://schemas.android.com/apk/res/android}value": "3"
+    }
+  ],
+  "dex_files": [
+    "classes.dex",
+    "classes10.dex",
+    "classes11.dex",
+    "classes2.dex",
+    "classes3.dex",
+    "classes4.dex",
+    "classes5.dex",
+    "classes6.dex",
+    "classes7.dex",
+    "classes8.dex",
+    "classes9.dex"
+  ],
+  "native_libs": [],
+  "assets": [
+    {
+      "name": "assets/10class_ocr_3.tflite",
+      "size": 14207328,
+      "compressed_size": 14207328
+    },
+    {
+      "name": "assets/Welland Eight-electrode algorithm standard.xlsx",
+      "size": 20929,
+      "compressed_size": 17974
+    },
+    {
+      "name": "assets/dexopt/baseline.prof",
+      "size": 13466,
+      "compressed_size": 13466
+    },
+    {
+      "name": "assets/dexopt/baseline.profm",
+      "size": 831,
+      "compressed_size": 831
+    },
+    {
+      "name": "assets/scanner_8class_with_metadata.tflite",
+      "size": 3610827,
+      "compressed_size": 3610827
+    },
+    {
+      "name": "assets/shaders/blit_vertex_shader.glsl",
+      "size": 808,
+      "compressed_size": 472
+    },
+    {
+      "name": "assets/shaders/copy_external_fragment_shader.glsl",
+      "size": 815,
+      "compressed_size": 498
+    },
+    {
+      "name": "assets/store_lottie.json",
+      "size": 182677,
+      "compressed_size": 122749
+    },
+    {
+      "name": "assets/tflite_label_map.txt",
+      "size": 41,
+      "compressed_size": 40
+    }
+  ],
+  "total_zip_entries": 3430
+}

@@ -1,0 +1,389 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="190" android:versionName="7.4.9" android:compileSdkVersion="35" android:compileSdkVersionCodename="15" android:requiredSplitTypes="base__abi,base__density" android:splitTypes="" package="com.nurecausa.drtrustscaleconnect" platformBuildVersionCode="35" platformBuildVersionName="15">
+  <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="35"/>
+  <supports-screens android:anyDensity="true" android:smallScreens="true" android:normalScreens="true" android:largeScreens="true" android:resizeable="true" android:xlargeScreens="true"/>
+  <uses-feature android:name="android.hardware.bluetooth_le" android:required="true"/>
+  <uses-feature android:name="android.hardware.camera" android:required="false"/>
+  <queries>
+    <package android:name="com.whatsapp"/>
+    <package android:name="com.whatsapp.w4b"/>
+    <intent>
+      <action android:name="android.intent.action.SEND"/>
+      <data android:mimeType="*/*"/>
+    </intent>
+    <intent>
+      <action android:name="android.media.action.IMAGE_CAPTURE"/>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.CHOOSER"/>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW"/>
+      <data android:scheme="https"/>
+    </intent>
+    <package android:name="com.facebook.katana"/>
+    <intent>
+      <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
+    </intent>
+    <intent>
+      <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND"/>
+    </intent>
+    <intent>
+      <action android:name="androidx.camera.extensions.action.VENDOR_ACTION"/>
+    </intent>
+  </queries>
+  <uses-permission android:name="com.android.vending.BILLING"/>
+  <uses-permission android:name="android.permission.VIBRATE"/>
+  <uses-permission android:name="android.permission.WAKE_LOCK"/>
+  <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30"/>
+  <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30"/>
+  <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="0x00010000"/>
+  <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE"/>
+  <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+  <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+  <uses-permission android:name="android.permission.ACCESS_MEDIA_LOCATION"/>
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+  <uses-permission android:name="android.permission.CAMERA"/>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+  <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+  <uses-permission android:name="android.permission.MODIFY_PHONE_STATE"/>
+  <uses-permission android:name="android.permission.CALL_PHONE"/>
+  <uses-permission android:name="android.permission.PROCESS_INCOMING_CALLS"/>
+  <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS"/>
+  <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION"/>
+  <uses-permission android:name="android.permission.READ_CONTACTS"/>
+  <uses-feature android:name="android.hardware.location.gps"/>
+  <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+  <uses-permission android:name="com.google.android.things.permission.USE_PERIPHERAL_IO"/>
+  <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"/>
+  <uses-feature android:name="android.hardware.bluetooth" android:required="false"/>
+  <uses-feature android:name="android.hardware.camera.any"/>
+  <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+  <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE"/>
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS"/>
+  <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+  <permission android:name="com.nurecausa.drtrustscaleconnect.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="0x00000002"/>
+  <uses-permission android:name="com.nurecausa.drtrustscaleconnect.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+  <application android:theme="@7F15038C" android:label="@7F140063" android:icon="@7F100009" android:name="com.nurecausa.drtrustscaleconnect.NurecaApplication" android:debuggable="false" android:allowBackup="false" android:largeHeap="true" android:supportsRtl="true" android:extractNativeLibs="false" android:usesCleartextTraffic="true" android:networkSecurityConfig="@7F170008" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:requestLegacyExternalStorage="true">
+    <activity android:theme="@7F15005F" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.aiAnalysisList.AiAnalysisActivity" android:exported="false"/>
+    <activity android:theme="@7F15005F" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.AssessmentFormActivity" android:exported="false" android:launchMode="1" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartKitchenDeviceDataActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.Tutorial527" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.onboarding.ui.activity.NewOnboardingActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.onboarding.ui.activity.OnboardingProfileActivity" android:exported="false" android:screenOrientation="1" android:windowSoftInputMode="0x00000020"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.Users.UnitSettingsActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.wellness.CalorieMeasurementActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.ecg.EcgFullGraphActivity" android:exported="false" android:screenOrientation="1"/>
+    <service android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.services.BluetoothEcgService" android:enabled="true" android:exported="true"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.ecg.EcgPairMeasureActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.ecg.EcgGraphShowDataActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.contents.PlayAudioControlActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.contents.PlayVideoContentActivity" android:exported="false" android:configChanges="0x000004A0"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.content.ShowContentActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.DrTrustStoreActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.CantFindDeviceActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.DeviceWarrantyDetailActivity" android:exported="true"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.AddDeviceActivity" android:exported="true"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.DeviceDetailActivity" android:exported="true"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.Nutrition.NutritionDataActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.sleep.SleepStagesInfoActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerUnitSettingsActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerContactsActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerCameraActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerFaceSettingsActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerFaceDownloadActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerAlarmActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerAddAlarmActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessAppNotificationsActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerDeviceSettingsActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.NewWatchDeviceSettingsActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.hrv.HrvShowDataActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.hrv.HrvDataListActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.fragments.water.BarGraphActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.exercise.ExerciseListActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.exercise.ExerciseShowDataActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.exercise.HeartRateShowDataActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.sleep.SleepDataListActivity" android:exported="true"/>
+    <activity android:name="com.nurecausa.drtrustscaleconnect.ui.activities.Nutrition.EditFoodActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.wellness.MyGoalsActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.Nutrition.SearchFoodActivity" android:exported="false" android:windowSoftInputMode="0x00000010"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.Nutrition.CaloriesTrackerActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.glucometer.GlucometerMeasureActivity" android:exported="true" android:launchMode="2" android:screenOrientation="1">
+      <intent-filter>
+        <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"/>
+      </intent-filter>
+      <meta-data android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" android:resource="@7F170002"/>
+    </activity>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.glucometer.GlucoShowDataActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.glucometer.GlucoHbInfoActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.glucometer.GlucometerManualActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.Bp.BpShowDataActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.Bp.BpCameraActivity" android:exported="true" android:screenOrientation="1" android:windowSoftInputMode="0x00000010"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.Users.EditFamilyUsersActivity" android:exported="false" android:screenOrientation="1"/>
+    <provider android:name="com.nurecausa.drtrustscaleconnect.utils.NurecaFileProvider" android:exported="false" android:authorities="com.nurecausa.drtrustscaleconnect.provider" android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@7F170009"/>
+    </provider>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.Users.ViewOtherUserActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.Users.EditUsersActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.Users.OtherUsersActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.Users.AddNewUserActivity" android:exported="false"/>
+    <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@7F08033A"/>
+    <meta-data android:name="com.google.firebase.messaging.default_notification_color" android:resource="@7F060082"/>
+    <meta-data android:name="preloaded_fonts" android:resource="@7F03000B"/>
+    <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="@7F140230"/>
+    <meta-data android:name="com.facebook.sdk.ClientToken" android:value="@7F140231"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.profile.ui.activity.UserPhoneNumberUpdateActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.ChangeEmailAddressActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.AccountsEnterOtpActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.ChangePasswordActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.LinkEmailAddressActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.LinkEmailActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.ChangeEmailActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.home.CustomChatActivity" android:exported="false" android:screenOrientation="1" android:windowSoftInputMode="0x00000002"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.drtrustmenu.PlanPassActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.profile.ui.activity.UserSettingActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartScalePairMeasureActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038E" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.SplashActivity" android:exported="true" android:screenOrientation="1">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN"/>
+        <category android:name="android.intent.category.LAUNCHER"/>
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="android.intent.category.BROWSABLE"/>
+        <data android:scheme="http" android:host="drtrust360.page.link" android:pathPattern="/*"/>
+        <data android:scheme="https" android:host="drtrust360.page.link" android:pathPattern="/*"/>
+      </intent-filter>
+    </activity>
+    <activity-alias android:theme="@7F1502B0" android:icon="@7F100006" android:name="com.nurecausa.drtrustscaleconnect.ProIcon" android:enabled="false" android:exported="true" android:targetActivity="com.nurecausa.drtrustscaleconnect.ui.activities.SplashActivity">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN"/>
+        <category android:name="android.intent.category.LAUNCHER"/>
+      </intent-filter>
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="android.intent.category.BROWSABLE"/>
+        <data android:scheme="http" android:host="drtrust360.page.link" android:pathPattern="/*"/>
+        <data android:scheme="https" android:host="drtrust360.page.link" android:pathPattern="/*"/>
+      </intent-filter>
+    </activity-alias>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartScalePairSunsenActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartScaleTrendActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartScaleDeviceDataActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartScaleMeasureActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.Bp.BpMeasureActivity" android:exported="false" android:screenOrientation="1"/>
+    <service android:name="com.nurecausa.drtrustscaleconnect.services.BluetoothBpService" android:enabled="true" android:exported="true"/>
+    <service android:name="com.nurecausa.drtrustscaleconnect.notification.service.MyFirebaseMessagingService" android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+      </intent-filter>
+    </service>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.HomeActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.GraphTest" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.UserDevicePairActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.registration.HealthGuardianRegistrationActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.registration.EnterNewPasswordActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.registration.ProfileDetailSelectActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.registration.UserRegistrationActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.registration.TermsConditionsActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.authentication.ui.activity.NewRegistrationActivity" android:exported="false" android:screenOrientation="1" android:windowSoftInputMode="0x00000010"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.PairFitnessTrackerActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.PairFatScaleActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.DeviceMgmtActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.DeviceInfoActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.drtrustmenu.HelpSupportActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.drtrustmenu.MenuWebviewActivity" android:exported="false" android:screenOrientation="1" android:parentActivityName="com.nurecausa.drtrustscaleconnect.ui.activities.HomeActivity">
+      <meta-data android:name="android.support.PARENT_ACTIVITY" android:value=".ui.activities.HomeActivity"/>
+    </activity>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.drtrustmenu.RequestSupportActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.fragments.home.GoogleFitRequestActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.healthGuardians.HealthGuardiansActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.healthGuardians.AddGuardiansActivity" android:exported="false" android:screenOrientation="1" android:windowSoftInputMode="0x00000020"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.healthGuardians.EditGuardiansActivity" android:exported="false" android:screenOrientation="1" android:windowSoftInputMode="0x00000020"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.ScaleCompareActivity" android:exported="false" android:screenOrientation="1"/>
+    <service android:name="com.nurecausa.drtrustscaleconnect.services.glucometer.UsbService" android:enabled="true" android:exported="true"/>
+    <service android:name="com.nurecausa.drtrustscaleconnect.services.BluetoothMultiService" android:enabled="true" android:exported="true"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.ScreenModeTest" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.HrvReadDataActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.NotifyActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.ActivityModeActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.CameraActivityOld" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.AlarmListActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.AlarmSetActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.HeartRateSetActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.SetGoalActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.ActivityAlarmSetActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.TotalDataActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.HeartRateInfoActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.DetailDataActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.DeviceInfoActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.BaseFitnessActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.BasicInfoActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.FitnessTrackerControlActivity" android:exported="false"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.activity.DeviceEcgControlActivity" android:exported="false"/>
+    <service android:name="com.nurecausa.drtrustscaleconnect.services.BluetoothLeService" android:enabled="true" android:exported="true"/>
+    <service android:name="com.nurecausa.drtrustscaleconnect.services.BleService"/>
+    <service android:name="com.nurecausa.drtrustscaleconnect.services.NotificationListener" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" android:enabled="true" android:exported="true">
+      <intent-filter>
+        <action android:name="android.service.notification.NotificationListenerService"/>
+      </intent-filter>
+    </service>
+    <service android:name="aicare.net.cn.iweightlibrary.wby.WBYService"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.ScaleActivity" android:exported="true" android:screenOrientation="1"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.dietplan.presentation.view.activity.DietPlanActivity" android:exported="true" android:parentActivityName="com.nurecausa.drtrustscaleconnect.ui.activities.HomeActivity"/>
+    <activity android:theme="@7F15038C" android:name="com.nurecausa.drtrustscaleconnect.authentication.ui.activity.NewLoginActivity" android:exported="false" android:screenOrientation="1" android:windowSoftInputMode="0x00000030"/>
+    <provider android:name="androidx.startup.InitializationProvider" android:exported="false" android:authorities="com.nurecausa.drtrustscaleconnect.androidx-startup">
+      <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+      <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+      <meta-data android:name="io.realm.kotlin.internal.RealmInitializer" android:value="androidx.startup"/>
+      <meta-data android:name="net.danlew.android.joda.JodaTimeInitializer" android:value="androidx.startup"/>
+      <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+    </provider>
+    <activity android:name="com.nureca.deviceDetectionLib.NewCameraActivity" android:screenOrientation="1"/>
+    <activity android:name="com.nureca.deviceDetectionLib.DetectorActivity"/>
+    <activity android:name="com.nurecausa.drtrustscaleconnect.home.ui.AiRiskAnalysisActivity" android:exported="false"/>
+    <activity android:name="com.nurecausa.drtrustscaleconnect.onboarding.ui.activity.NepalNewRegistrationActivity" android:exported="false"/>
+    <activity android:theme="@7F150138" android:label="" android:name="pub.devrel.easypermissions.AppSettingsDialogHolderActivity" android:exported="false"/>
+    <service android:name="com.google.firebase.components.ComponentDiscoveryService" android:exported="false" android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.inappmessaging.display.FirebaseInAppMessagingDisplayRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.dynamiclinks.ktx.FirebaseDynamicLinksKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.dynamiclinks.internal.FirebaseDynamicLinkRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.inappmessaging.FirebaseInAppMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+    </service>
+    <activity android:theme="@7F150600" android:name="com.facebook.FacebookActivity" android:configChanges="0x000005B0"/>
+    <activity android:name="com.facebook.CustomTabMainActivity"/>
+    <activity android:name="com.facebook.CustomTabActivity" android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="android.intent.category.BROWSABLE"/>
+        <data android:scheme="fbconnect" android:host="cct.com.nurecausa.drtrustscaleconnect"/>
+      </intent-filter>
+    </activity>
+    <meta-data android:name="com.google.android.play.billingclient.version" android:value="7.1.1"/>
+    <activity android:theme="@android:01030010" android:name="com.android.billingclient.api.ProxyBillingActivity" android:exported="false" android:configChanges="0x000005B0"/>
+    <activity android:theme="@android:01030010" android:name="com.android.billingclient.api.ProxyBillingActivityV2" android:exported="false" android:configChanges="0x000005B0"/>
+    <activity android:theme="@android:01030010" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:exported="false" android:excludeFromRecents="true"/>
+    <service android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:exported="true" android:visibleToInstantApps="true"/>
+    <meta-data android:name="com.google.gms.fitness.sdk.version" android:value="20.0.0"/>
+    <receiver android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND" android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+      </intent-filter>
+    </receiver>
+    <service android:name="com.google.firebase.messaging.FirebaseMessagingService" android:exported="false" android:directBootAware="true">
+      <intent-filter android:priority="-500">
+        <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+      </intent-filter>
+    </service>
+    <activity android:theme="@android:01030010" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:exported="false"/>
+    <provider android:name="com.google.firebase.provider.FirebaseInitProvider" android:exported="false" android:authorities="com.nurecausa.drtrustscaleconnect.firebaseinitprovider" android:initOrder="100" android:directBootAware="true"/>
+    <service android:name="androidx.work.impl.background.systemalarm.SystemAlarmService" android:enabled="@7F050002" android:exported="false" android:directBootAware="false"/>
+    <service android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE" android:enabled="@7F050004" android:exported="true" android:directBootAware="false"/>
+    <service android:name="androidx.work.impl.foreground.SystemForegroundService" android:enabled="@7F050003" android:exported="false" android:directBootAware="false"/>
+    <receiver android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver" android:enabled="true" android:exported="false" android:directBootAware="false"/>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+        <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BATTERY_OKAY"/>
+        <action android:name="android.intent.action.BATTERY_LOW"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+        <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED"/>
+        <action android:name="android.intent.action.TIME_SET"/>
+        <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver" android:enabled="@7F050002" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP" android:enabled="true" android:exported="true" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.room.MultiInstanceInvalidationService" android:exported="false" android:directBootAware="true"/>
+    <uses-library android:name="androidx.camera.extensions.impl" android:required="false"/>
+    <provider android:name="com.facebook.internal.FacebookInitProvider" android:exported="false" android:authorities="com.nurecausa.drtrustscaleconnect.FacebookInitProvider"/>
+    <receiver android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver" android:exported="false">
+      <intent-filter>
+        <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver" android:exported="false">
+      <intent-filter>
+        <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.google.android.gms.measurement.AppMeasurementReceiver" android:enabled="true" android:exported="false"/>
+    <service android:name="com.google.android.gms.measurement.AppMeasurementService" android:enabled="true" android:exported="false"/>
+    <service android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE" android:enabled="true" android:exported="false"/>
+    <uses-library android:name="androidx.window.extensions" android:required="false"/>
+    <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+    <meta-data android:name="com.google.android.gms.version" android:value="@7F0B000C"/>
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP" android:enabled="true" android:exported="true" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+      </intent-filter>
+    </receiver>
+    <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery" android:exported="false">
+      <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+    </service>
+    <service android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="false"/>
+    <receiver android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver" android:exported="false"/>
+    <activity android:theme="@7F1503DC" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:exported="false" android:stateNotNeeded="true"/>
+    <meta-data android:name="com.android.vending.splits.required" android:value="true"/>
+    <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+    <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+    <meta-data android:name="com.android.vending.splits" android:resource="@7F17000B"/>
+    <meta-data android:name="com.android.vending.derived.apk.id" android:value="3"/>
+  </application>
+</manifest>

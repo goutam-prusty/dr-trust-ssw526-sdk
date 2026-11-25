@@ -1,0 +1,864 @@
+{
+  "manifest_file": "analysis/manifest/AndroidManifest.xml",
+  "package": null,
+  "version_name": "7.4.9",
+  "version_code": "190",
+  "min_sdk": "23",
+  "target_sdk": "35",
+  "sha256": "2C9B5D85F7B682E161C7EE5571D9504EA741B29219E081F87685D0CF9E7BDEDC",
+  "size_bytes": 172193263,
+  "required_split_types": "base__abi,base__density",
+  "application": {
+    "name": "com.nurecausa.drtrustscaleconnect.NurecaApplication",
+    "allowBackup": "false",
+    "usesCleartextTraffic": "true",
+    "networkSecurityConfig": "@7F170008"
+  },
+  "permissions": [
+    {
+      "name": "com.android.vending.BILLING"
+    },
+    {
+      "name": "android.permission.VIBRATE"
+    },
+    {
+      "name": "android.permission.WAKE_LOCK"
+    },
+    {
+      "name": "android.permission.BLUETOOTH",
+      "maxSdkVersion": "30"
+    },
+    {
+      "name": "android.permission.BLUETOOTH_ADMIN",
+      "maxSdkVersion": "30"
+    },
+    {
+      "name": "android.permission.BLUETOOTH_SCAN",
+      "usesPermissionFlags": "0x00010000"
+    },
+    {
+      "name": "android.permission.BLUETOOTH_ADVERTISE"
+    },
+    {
+      "name": "android.permission.BLUETOOTH_CONNECT"
+    },
+    {
+      "name": "android.permission.ACCESS_COARSE_LOCATION"
+    },
+    {
+      "name": "android.permission.ACCESS_FINE_LOCATION"
+    },
+    {
+      "name": "android.permission.ACCESS_MEDIA_LOCATION"
+    },
+    {
+      "name": "android.permission.INTERNET"
+    },
+    {
+      "name": "android.permission.ACCESS_NETWORK_STATE"
+    },
+    {
+      "name": "android.permission.CAMERA"
+    },
+    {
+      "name": "android.permission.POST_NOTIFICATIONS"
+    },
+    {
+      "name": "android.permission.READ_EXTERNAL_STORAGE"
+    },
+    {
+      "name": "android.permission.WRITE_EXTERNAL_STORAGE"
+    },
+    {
+      "name": "android.permission.READ_PHONE_STATE"
+    },
+    {
+      "name": "android.permission.MODIFY_PHONE_STATE"
+    },
+    {
+      "name": "android.permission.CALL_PHONE"
+    },
+    {
+      "name": "android.permission.PROCESS_INCOMING_CALLS"
+    },
+    {
+      "name": "android.permission.ANSWER_PHONE_CALLS"
+    },
+    {
+      "name": "android.permission.ACTIVITY_RECOGNITION"
+    },
+    {
+      "name": "android.permission.READ_CONTACTS"
+    },
+    {
+      "name": "com.google.android.things.permission.USE_PERIPHERAL_IO"
+    },
+    {
+      "name": "android.permission.ACCESS_BACKGROUND_LOCATION"
+    },
+    {
+      "name": "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"
+    },
+    {
+      "name": "com.google.android.c2dm.permission.RECEIVE"
+    },
+    {
+      "name": "com.google.android.gms.permission.AD_ID"
+    },
+    {
+      "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+    },
+    {
+      "name": "android.permission.FOREGROUND_SERVICE"
+    },
+    {
+      "name": "android.permission.ACCESS_ADSERVICES_ATTRIBUTION"
+    },
+    {
+      "name": "android.permission.ACCESS_ADSERVICES_AD_ID"
+    },
+    {
+      "name": "android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE"
+    },
+    {
+      "name": "android.permission.ACCESS_ADSERVICES_TOPICS"
+    },
+    {
+      "name": "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    }
+  ],
+  "uses_features": [
+    {
+      "name": "android.hardware.bluetooth_le",
+      "required": "true"
+    },
+    {
+      "name": "android.hardware.camera",
+      "required": "false"
+    },
+    {
+      "name": "android.hardware.location.gps",
+      "required": null
+    },
+    {
+      "name": "android.hardware.telephony",
+      "required": "false"
+    },
+    {
+      "name": "android.hardware.bluetooth",
+      "required": "false"
+    },
+    {
+      "name": "android.hardware.camera.any",
+      "required": null
+    }
+  ],
+  "activities": [
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.aiAnalysisList.AiAnalysisActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.AssessmentFormActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartKitchenDeviceDataActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.Tutorial527",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.onboarding.ui.activity.NewOnboardingActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.onboarding.ui.activity.OnboardingProfileActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.Users.UnitSettingsActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.wellness.CalorieMeasurementActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.ecg.EcgFullGraphActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.ecg.EcgPairMeasureActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.ecg.EcgGraphShowDataActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.contents.PlayAudioControlActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.contents.PlayVideoContentActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.content.ShowContentActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.DrTrustStoreActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.CantFindDeviceActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.DeviceWarrantyDetailActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.AddDeviceActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.DeviceDetailActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.Nutrition.NutritionDataActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.sleep.SleepStagesInfoActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerUnitSettingsActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerContactsActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerCameraActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerFaceSettingsActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerFaceDownloadActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerAlarmActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerAddAlarmActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessAppNotificationsActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.FitnessTrackerDeviceSettingsActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.NewWatchDeviceSettingsActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.hrv.HrvShowDataActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.hrv.HrvDataListActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.fragments.water.BarGraphActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.exercise.ExerciseListActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.exercise.ExerciseShowDataActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.exercise.HeartRateShowDataActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.sleep.SleepDataListActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.Nutrition.EditFoodActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.wellness.MyGoalsActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.Nutrition.SearchFoodActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.Nutrition.CaloriesTrackerActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.glucometer.GlucometerMeasureActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.glucometer.GlucoShowDataActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.glucometer.GlucoHbInfoActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.glucometer.GlucometerManualActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.Bp.BpShowDataActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.Bp.BpCameraActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.Users.EditFamilyUsersActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.Users.ViewOtherUserActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.Users.EditUsersActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.Users.OtherUsersActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.Users.AddNewUserActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.profile.ui.activity.UserPhoneNumberUpdateActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.ChangeEmailAddressActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.AccountsEnterOtpActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.ChangePasswordActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.LinkEmailAddressActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.LinkEmailActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.accountSettings.ChangeEmailActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.home.CustomChatActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.drtrustmenu.PlanPassActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.profile.ui.activity.UserSettingActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartScalePairMeasureActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.SplashActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartScalePairSunsenActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartScaleTrendActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartScaleDeviceDataActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.SmartScaleMeasureActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.Bp.BpMeasureActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.HomeActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.GraphTest",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.UserDevicePairActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.registration.HealthGuardianRegistrationActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.registration.EnterNewPasswordActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.registration.ProfileDetailSelectActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.registration.UserRegistrationActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.registration.TermsConditionsActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.authentication.ui.activity.NewRegistrationActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.fitnessTracker.PairFitnessTrackerActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.PairFatScaleActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.DeviceMgmtActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.deviceManage.DeviceInfoActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.drtrustmenu.HelpSupportActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.drtrustmenu.MenuWebviewActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.drtrustmenu.RequestSupportActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.fragments.home.GoogleFitRequestActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.healthGuardians.HealthGuardiansActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.healthGuardians.AddGuardiansActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.healthGuardians.EditGuardiansActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.ScaleCompareActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.ScreenModeTest",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.HrvReadDataActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.NotifyActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.ActivityModeActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.CameraActivityOld",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.AlarmListActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.AlarmSetActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.HeartRateSetActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.SetGoalActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.ActivityAlarmSetActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.TotalDataActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.HeartRateInfoActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.DetailDataActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.DeviceInfoActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.BaseFitnessActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.fitnessactivities.BasicInfoActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.FitnessTrackerControlActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.activity.DeviceEcgControlActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.ui.activities.smartScale.ScaleActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.dietplan.presentation.view.activity.DietPlanActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.authentication.ui.activity.NewLoginActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nureca.deviceDetectionLib.NewCameraActivity",
+      "exported": null
+    },
+    {
+      "name": "com.nureca.deviceDetectionLib.DetectorActivity",
+      "exported": null
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.home.ui.AiRiskAnalysisActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.onboarding.ui.activity.NepalNewRegistrationActivity",
+      "exported": "false"
+    },
+    {
+      "name": "pub.devrel.easypermissions.AppSettingsDialogHolderActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.facebook.FacebookActivity",
+      "exported": null
+    },
+    {
+      "name": "com.facebook.CustomTabMainActivity",
+      "exported": null
+    },
+    {
+      "name": "com.facebook.CustomTabActivity",
+      "exported": "true"
+    },
+    {
+      "name": "com.android.billingclient.api.ProxyBillingActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.android.billingclient.api.ProxyBillingActivityV2",
+      "exported": "false"
+    },
+    {
+      "name": "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.google.android.gms.common.api.GoogleApiActivity",
+      "exported": "false"
+    },
+    {
+      "name": "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+      "exported": "false"
+    }
+  ],
+  "services": [
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.services.BluetoothEcgService",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.services.BluetoothBpService",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.notification.service.MyFirebaseMessagingService",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.services.glucometer.UsbService",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.services.BluetoothMultiService",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.services.BluetoothLeService",
+      "exported": "true"
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.services.BleService",
+      "exported": null
+    },
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.services.NotificationListener",
+      "exported": "true",
+      "permission": "android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+    },
+    {
+      "name": "aicare.net.cn.iweightlibrary.wby.WBYService",
+      "exported": null
+    },
+    {
+      "name": "com.google.firebase.components.ComponentDiscoveryService",
+      "exported": "false"
+    },
+    {
+      "name": "com.google.android.gms.auth.api.signin.RevocationBoundService",
+      "exported": "true",
+      "permission": "com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+    },
+    {
+      "name": "com.google.firebase.messaging.FirebaseMessagingService",
+      "exported": "false"
+    },
+    {
+      "name": "androidx.work.impl.background.systemalarm.SystemAlarmService",
+      "exported": "false"
+    },
+    {
+      "name": "androidx.work.impl.background.systemjob.SystemJobService",
+      "exported": "true",
+      "permission": "android.permission.BIND_JOB_SERVICE"
+    },
+    {
+      "name": "androidx.work.impl.foreground.SystemForegroundService",
+      "exported": "false"
+    },
+    {
+      "name": "androidx.room.MultiInstanceInvalidationService",
+      "exported": "false"
+    },
+    {
+      "name": "com.google.android.gms.measurement.AppMeasurementService",
+      "exported": "false"
+    },
+    {
+      "name": "com.google.android.gms.measurement.AppMeasurementJobService",
+      "exported": "false",
+      "permission": "android.permission.BIND_JOB_SERVICE"
+    },
+    {
+      "name": "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+      "exported": "false"
+    },
+    {
+      "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+      "exported": "false",
+      "permission": "android.permission.BIND_JOB_SERVICE"
+    }
+  ],
+  "receivers": [
+    {
+      "name": "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+      "exported": "true",
+      "permission": "com.google.android.c2dm.permission.SEND"
+    },
+    {
+      "name": "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+      "exported": "false"
+    },
+    {
+      "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy",
+      "exported": "false"
+    },
+    {
+      "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy",
+      "exported": "false"
+    },
+    {
+      "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
+      "exported": "false"
+    },
+    {
+      "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy",
+      "exported": "false"
+    },
+    {
+      "name": "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+      "exported": "false"
+    },
+    {
+      "name": "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+      "exported": "false"
+    },
+    {
+      "name": "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+      "exported": "true",
+      "permission": "android.permission.DUMP"
+    },
+    {
+      "name": "com.facebook.CurrentAccessTokenExpirationBroadcastReceiver",
+      "exported": "false"
+    },
+    {
+      "name": "com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver",
+      "exported": "false"
+    },
+    {
+      "name": "com.google.android.gms.measurement.AppMeasurementReceiver",
+      "exported": "false"
+    },
+    {
+      "name": "androidx.profileinstaller.ProfileInstallReceiver",
+      "exported": "true",
+      "permission": "android.permission.DUMP"
+    },
+    {
+      "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+      "exported": "false"
+    }
+  ],
+  "providers": [
+    {
+      "name": "com.nurecausa.drtrustscaleconnect.utils.NurecaFileProvider",
+      "exported": "false"
+    },
+    {
+      "name": "androidx.startup.InitializationProvider",
+      "exported": "false"
+    },
+    {
+      "name": "com.google.firebase.provider.FirebaseInitProvider",
+      "exported": "false"
+    },
+    {
+      "name": "com.facebook.internal.FacebookInitProvider",
+      "exported": "false"
+    }
+  ],
+  "network_security": {
+    "file": "analysis/apktool/res/xml/network_security_config.xml",
+    "raw_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<network-security-config>\n    <base-config cleartextTrafficPermitted=\"false\" />\n</network-security-config>"
+  },
+  "splits_required_meta": "true",
+  "ble_related_permissions": [
+    {
+      "name": "android.permission.BLUETOOTH",
+      "maxSdkVersion": "30"
+    },
+    {
+      "name": "android.permission.BLUETOOTH_ADMIN",
+      "maxSdkVersion": "30"
+    },
+    {
+      "name": "android.permission.BLUETOOTH_SCAN",
+      "usesPermissionFlags": "0x00010000"
+    },
+    {
+      "name": "android.permission.BLUETOOTH_ADVERTISE"
+    },
+    {
+      "name": "android.permission.BLUETOOTH_CONNECT"
+    },
+    {
+      "name": "android.permission.ACCESS_COARSE_LOCATION"
+    },
+    {
+      "name": "android.permission.ACCESS_FINE_LOCATION"
+    },
+    {
+      "name": "android.permission.ACCESS_MEDIA_LOCATION"
+    },
+    {
+      "name": "android.permission.ACCESS_BACKGROUND_LOCATION"
+    }
+  ]
+}

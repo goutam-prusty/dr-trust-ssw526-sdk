@@ -1,0 +1,1430 @@
+{
+  "generated_at_utc": "2026-11-25T03:18:16.357617+00:00",
+  "retrofit_instance_file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/RetrofitInstance.java",
+  "base_urls_in_network_pkg": [
+    {
+      "url": "https://www.blog.drtrust360.com/ghost/api/v3/",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/LearnRetrofitInstance.java",
+      "line": 54
+    },
+    {
+      "url": "https://api.drtrust360.com/",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/RetrofitInstance.java",
+      "line": 51
+    },
+    {
+      "url": "https://api.drtrust360.com/",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/RetrofitInstance.java",
+      "line": 54
+    },
+    {
+      "url": "https://api.drtrust360.com/",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/RetrofitInstance.java",
+      "line": 71
+    },
+    {
+      "url": "https://api.drtrust360.com/",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/RetrofitInstance.java",
+      "line": 74
+    }
+  ],
+  "drtrust_and_sdk_urls": [
+    "http://192.168.1.11:3000/V1.0.0/DEV/app/",
+    "http://192.168.1.11:3000/V1.0.0/DEV/app/upload",
+    "http://3.38.142.209/",
+    "http://3.38.142.209/start_scan",
+    "http://3.38.142.209/upload_new_v2",
+    "https://api-uae.drtrust360.com/",
+    "https://api.drtrust360.com/",
+    "https://drconsult-pwa.drtrust360.com",
+    "https://drconsult-pwa.drtrust360.com/ghost/",
+    "https://drconsult-pwa.drtrust360.com/riskAssessment",
+    "https://drtrust.in/collections/dr-trust-blood-pressure-testing?utm_source=app&utm_medium=banner&utm_campaign=esbp",
+    "https://drtrust.in/collections/dr-trust-weighing-scales?utm_source=app&utm_medium=banner&utm_campaign=esscale",
+    "https://drtrust.in/collections/glucometer-1?utm_source=app&utm_medium=banner&utm_campaign=esgluco",
+    "https://drtrust.in/pages/about-us",
+    "https://drtrust.in/products/dr-trust-usa-portable-smart-bluetooth-connect-digital-[%E2%80%A6]r-machine-electrocardiogram-medical-grade-electrotherapy-device?utm_source=app&utm_medium=banner&utm_campaign=esecg",
+    "https://drtrust360.com",
+    "https://drtrust360.page.link",
+    "https://drtrust360.page.link/NsMr",
+    "https://drtrust360.page.link/X7qX",
+    "https://drtrust360.page.link/YaFJ",
+    "https://drtrust360.page.link/zekX",
+    "https://link.drtrust360.com/2Zq9VaU",
+    "https://ocr.drtrust360.com/",
+    "https://ocr.drtrust360.com/file_invoke_new",
+    "https://ocr.drtrust360.com/start_scan",
+    "https://ocr.drtrust360.com/upload_new",
+    "https://play.google.com/store/apps/details?id=com.nurecausa.drtrustscaleconnect",
+    "https://privacy.drtrust360.com/",
+    "https://privacy.drtrust360.com/uae.html",
+    "https://s3.ap-south-1.amazonaws.com/admin-dev.drtrust360.com/static/media/Group+1116600732.png",
+    "https://s3.ap-south-1.amazonaws.com/admin-dev.drtrust360.com/static/media/Group+1116601223.png",
+    "https://s3.ap-south-1.amazonaws.com/admin-dev.drtrust360.com/static/media/paywall-footer.png",
+    "https://s3.ap-south-1.amazonaws.com/admin-dev.drtrust360.com/static/media/pdf_report_paywall.png",
+    "https://s3.ap-south-1.amazonaws.com/admin-dev.drtrust360.com/static/media/powered_by_dr_trust.png",
+    "https://survey.drtrust360.com/",
+    "https://survey.drtrust360.com/warrantyExtension.html?&registeredFrom=",
+    "https://terms.drtrust360.com/",
+    "https://terms.drtrust360.com/uae.html",
+    "https://www.blog.drtrust360.com/ghost/api/v3/",
+    "https://www.drtrust360.com"
+  ],
+  "scale_and_product_endpoints": [
+    {
+      "http_method": "GET",
+      "path": "/scale/reading/fatscale/aianalysis",
+      "interface_method": "aiAnalysisResponse",
+      "signature": "Object aiAnalysisResponse(@Query(\"userId\") String str, @Query(\"userDate\") String str2, Continuation<? super AiAnalysisResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 97
+    },
+    {
+      "http_method": "GET",
+      "path": "/scale/reading/fatscale/aianalysis/list",
+      "interface_method": "aiAnalysisResponseList",
+      "signature": "Object aiAnalysisResponseList(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"userId\") String str, Continuation<? super AiAnalysisListResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 100
+    },
+    {
+      "http_method": "GET",
+      "path": "product/category",
+      "interface_method": "getAllDevices",
+      "signature": "Object getAllDevices(Continuation<? super Response<List<Device>>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 145
+    },
+    {
+      "http_method": "GET",
+      "path": "visibleProducts",
+      "interface_method": "getVisibleProducts",
+      "signature": "Object getVisibleProducts(@Query(\"userId\") String str, Continuation<? super List<StoreProductsModel>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 185
+    },
+    {
+      "http_method": "POST",
+      "path": "product/report",
+      "interface_method": "reportDevice",
+      "signature": "Object reportDevice(@Part(\"missingProductDto\") RequestBody requestBody, @Part MultipartBody.Part part, Continuation<? super Response<SuccessResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 212
+    },
+    {
+      "http_method": "DELETE",
+      "path": "scale/reading/delete",
+      "interface_method": "deleteGlucoReading",
+      "signature": "Object deleteGlucoReading(@Query(\"readingId\") String str, @Query(\"type\") String str2, Continuation<? super Response<GlucometerDeleteItemResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 79
+    },
+    {
+      "http_method": "DELETE",
+      "path": "scale/reading/delete",
+      "interface_method": "deleteKScaleReading",
+      "signature": "Object deleteKScaleReading(@Query(\"readingId\") String str, @Query(\"type\") String str2, Continuation<? super Response<Unit>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 82
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getBpItemsReadings",
+      "signature": "Object getBpItemsReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<BpApiRespons",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 91
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getCaloriesReadings",
+      "signature": "Object getCaloriesReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<CaloriesLis",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 94
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getEcgItemsReadings",
+      "signature": "Object getEcgItemsReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<EcgDeviceDa",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 100
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getFatScaleItemsReadings",
+      "signature": "Object getFatScaleItemsReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<FatSca",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 103
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getFoodItemsReadings",
+      "signature": "Object getFoodItemsReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<KScaleApiR",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 115
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getGlucoItemsReadings",
+      "signature": "Object getGlucoItemsReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<Glucomete",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 118
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getHeartRateReadings",
+      "signature": "Object getHeartRateReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<HeartRateL",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 121
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getHrvRateReadings",
+      "signature": "Object getHrvRateReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<HrvListApiRe",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 124
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "getKScaleAddReading",
+      "signature": "Object getKScaleAddReading(@Body KScaleFoodItem kScaleFoodItem, Continuation<? super Response<AddFoodReading>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 127
+    },
+    {
+      "http_method": "GET",
+      "path": "kitchenScale/food/search",
+      "interface_method": "getKScaleFoodItems",
+      "signature": "Object getKScaleFoodItems(@Query(DrTrustSearchedFoodData.KEY_FOOD_NAME) String str, @Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, Continuation<? super Response<KScaleApiRe",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 130
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getOxygenReadings",
+      "signature": "Object getOxygenReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<OxygenListApi",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 136
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getPairedDevicesList",
+      "signature": "Object getPairedDevicesList(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<PairedDevi",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 139
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getStepsReadings",
+      "signature": "Object getStepsReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<StepsListApiRe",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 142
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getTemperatureRateReadings",
+      "signature": "Object getTemperatureRateReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<Temp",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 145
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getWaterReadings",
+      "signature": "Object getWaterReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<WaterApiRespon",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 148
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveBpData",
+      "signature": "Object saveBpData(@Body BpApiData bpApiData, Continuation<? super Response<BpApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 154
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveBpData",
+      "signature": "Object saveBpData(@Body BpDataRequest bpDataRequest, Continuation<? super Response<BpApiItem>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 157
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveCaloriesData",
+      "signature": "Object saveCaloriesData(@Body CalsApiData calsApiData, Continuation<? super Response<CalsApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 160
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveEcgData",
+      "signature": "Object saveEcgData(@Body EcgRequestData ecgRequestData, Continuation<? super Response<EcgRequestData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 163
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveExericseData",
+      "signature": "Object saveExericseData(@Body ExerciseApiData exerciseApiData, Continuation<? super Response<ExerciseApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 166
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveFatScaleData",
+      "signature": "Object saveFatScaleData(@Body FatScaleDataRequest fatScaleDataRequest, Continuation<? super Response<GlucoDataSaveReposne>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 169
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveFatSclaeData",
+      "signature": "Object saveFatSclaeData(@Body FatScaleDataRequest fatScaleDataRequest, Continuation<? super Response<FatScaleContent>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 172
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveGlucoData",
+      "signature": "Object saveGlucoData(@Body GlucometerDataRequest glucometerDataRequest, Continuation<? super Response<GlucoDataSaveReposne>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 175
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveHeartRateData",
+      "signature": "Object saveHeartRateData(@Body HeartRateApiData heartRateApiData, Continuation<? super Response<HeartRateApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 178
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveHrvData",
+      "signature": "Object saveHrvData(@Body HRVApiData hRVApiData, Continuation<? super Response<HRVApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 181
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveOxygenData",
+      "signature": "Object saveOxygenData(@Body OxygenApiData oxygenApiData, Continuation<? super Response<OxygenApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 184
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "savePairedDeviceGlucoMeter",
+      "signature": "Object savePairedDeviceGlucoMeter(@Body PairedDeviceApiRequest pairedDeviceApiRequest, Continuation<? super Response<PairedDeviceApiResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 187
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveSleepData",
+      "signature": "Object saveSleepData(@Body SleepApiData sleepApiData, Continuation<? super Response<SleepApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 190
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveStepsData",
+      "signature": "Object saveStepsData(@Body StepsApiData stepsApiData, Continuation<? super Response<StepsApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 193
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveTemperatureData",
+      "signature": "Object saveTemperatureData(@Body TemperatureApiData temperatureApiData, Continuation<? super Response<TemperatureApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 196
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveWaterData",
+      "signature": "Object saveWaterData(@Body WaterDataRequest waterDataRequest, Continuation<? super Response<WaterDataRequest>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 199
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateBpData",
+      "signature": "Object updateBpData(@Body BpApiData bpApiData, Continuation<? super Response<BpApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 202
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateCaloriesData",
+      "signature": "Object updateCaloriesData(@Body CalsApiData calsApiData, Continuation<? super Response<CalsApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 205
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateExericseData",
+      "signature": "Object updateExericseData(@Body ExerciseApiData exerciseApiData, Continuation<? super Response<ExerciseApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 208
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateHeartRateData",
+      "signature": "Object updateHeartRateData(@Body HeartRateApiData heartRateApiData, Continuation<? super Response<HeartRateApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 211
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateHrvData",
+      "signature": "Object updateHrvData(@Body HRVApiData hRVApiData, Continuation<? super Response<HRVApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 214
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateOxygenData",
+      "signature": "Object updateOxygenData(@Body OxygenApiData oxygenApiData, Continuation<? super Response<OxygenApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 224
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updatePairedDeviceGlucoMeter",
+      "signature": "Object updatePairedDeviceGlucoMeter(@Body PairedDeviceApiRequest pairedDeviceApiRequest, Continuation<? super Response<PairedDeviceApiResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 227
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateSleepData",
+      "signature": "Object updateSleepData(@Body SleepApiData sleepApiData, Continuation<? super Response<SleepApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 230
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateStepsData",
+      "signature": "Object updateStepsData(@Body StepsApiData stepsApiData, Continuation<? super Response<StepsApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 233
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateTemperatureData",
+      "signature": "Object updateTemperatureData(@Body TemperatureApiData temperatureApiData, Continuation<? super Response<TemperatureApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 236
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateWaterData",
+      "signature": "Object updateWaterData(@Body WaterDataRequest waterDataRequest, Continuation<? super Response<WaterDataRequest>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 239
+    }
+  ],
+  "all_retrofit_endpoints_count": 120,
+  "all_retrofit_endpoints": [
+    {
+      "http_method": "PUT",
+      "path": "user/link/email",
+      "interface_method": "addEmail",
+      "signature": "Object addEmail(@Body AddEmailRequest addEmailRequest, Continuation<? super Response<ChangePhoneNumberResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 85
+    },
+    {
+      "http_method": "GET",
+      "path": "generate/graph/{userId}?",
+      "interface_method": "addHomeScreenGraph",
+      "signature": "Call<ResponseBody> addHomeScreenGraph(@Path(\"userId\") String userIdRequest, @Query(\"date\") String tempDateRequest, @Query(\"graphType\") String deviceTypeRequest);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 88
+    },
+    {
+      "http_method": "PUT",
+      "path": "user/link-email",
+      "interface_method": "addNewEmail",
+      "signature": "Object addNewEmail(@Query(\"email\") String str, @Query(\"autoVerify\") boolean z, @Query(\"shortOtp\") boolean z2, Continuation<? super Response<ChangePhoneNumberResponse>> continuation",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 91
+    },
+    {
+      "http_method": "POST",
+      "path": "guardian",
+      "interface_method": "addOrUpdateGuardian",
+      "signature": "Object addOrUpdateGuardian(@Body AddGuardianRequest addGuardianRequest, Continuation<? super Response<GuardianListResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 94
+    },
+    {
+      "http_method": "GET",
+      "path": "/scale/reading/fatscale/aianalysis",
+      "interface_method": "aiAnalysisResponse",
+      "signature": "Object aiAnalysisResponse(@Query(\"userId\") String str, @Query(\"userDate\") String str2, Continuation<? super AiAnalysisResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 97
+    },
+    {
+      "http_method": "GET",
+      "path": "/scale/reading/fatscale/aianalysis/list",
+      "interface_method": "aiAnalysisResponseList",
+      "signature": "Object aiAnalysisResponseList(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"userId\") String str, Continuation<? super AiAnalysisListResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 100
+    },
+    {
+      "http_method": "POST",
+      "path": "guardian/alert",
+      "interface_method": "alertGuardian",
+      "signature": "Object alertGuardian(@Body AlertGuardianRequest alertGuardianRequest, Continuation<? super Response<String>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 103
+    },
+    {
+      "http_method": "PUT",
+      "path": "user/password/change",
+      "interface_method": "changePassword",
+      "signature": "Object changePassword(@Body ChangePasswordRequest changePasswordRequest, Continuation<? super Response<ChangePhoneNumberResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 106
+    },
+    {
+      "http_method": "POST",
+      "path": "user/number/change",
+      "interface_method": "changePhoneNumber",
+      "signature": "Object changePhoneNumber(@Body ChangePhoneNumberOtpRequest changePhoneNumberOtpRequest, Continuation<? super Response<ChangePhoneNumberResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 109
+    },
+    {
+      "http_method": "POST",
+      "path": "user/family/add",
+      "interface_method": "createFamilyMember",
+      "signature": "Object createFamilyMember(@Body CreateFamilyMemberRequest createFamilyMemberRequest, Continuation<? super Response<CreateFamilyMemberResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 112
+    },
+    {
+      "http_method": "POST",
+      "path": "review/create",
+      "interface_method": "createReview",
+      "signature": "Object createReview(@Body CreateReviewRequest createReviewRequest, Continuation<? super Response<CreateReviewResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 115
+    },
+    {
+      "http_method": "POST",
+      "path": "public/user",
+      "interface_method": "createUserApi",
+      "signature": "Object createUserApi(@Body CreateUserRequest createUserRequest, Continuation<? super Response<CreateUserResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 118
+    },
+    {
+      "http_method": "POST",
+      "path": "public/user",
+      "interface_method": "createUserApiAsync",
+      "signature": "Object createUserApiAsync(@Body CreateUserRequest createUserRequest, Continuation<? super CreateUserResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 121
+    },
+    {
+      "http_method": "POST",
+      "path": "user/personal-info",
+      "interface_method": "createUserPersonalInfo",
+      "signature": "Object createUserPersonalInfo(@Body CreateUserPersonalInfoRequest createUserPersonalInfoRequest, Continuation<? super Response<CreatePersonalInfoResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 124
+    },
+    {
+      "http_method": "GET",
+      "path": "/review/canUserReview",
+      "interface_method": "createUserReview",
+      "signature": "Object createUserReview(@Query(\"userId\") String str, Continuation<? super Response<CanUserReviewResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 127
+    },
+    {
+      "http_method": "DELETE",
+      "path": "user/family/{userId}",
+      "interface_method": "deleteFamilyMember",
+      "signature": "Object deleteFamilyMember(@Path(\"userId\") String str, Continuation<? super Response<GetUserDetailResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 130
+    },
+    {
+      "http_method": "DELETE",
+      "path": "user/family/{userId}",
+      "interface_method": "deleteFamilyMemberById",
+      "signature": "Object deleteFamilyMemberById(@Path(\"userId\") String str, Continuation<? super GetUserDetailResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 133
+    },
+    {
+      "http_method": "DELETE",
+      "path": "guardian/{guardianId}",
+      "interface_method": "deleteGuardian",
+      "signature": "Object deleteGuardian(@Path(\"guardianId\") String str, Continuation<? super Response<GuardianListResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 136
+    },
+    {
+      "http_method": "POST",
+      "path": "public/password/forgot",
+      "interface_method": "forgotPassword",
+      "signature": "Object forgotPassword(@Body ForgotPasswordRequest forgotPasswordRequest, Continuation<? super Response<ForgotPasswordOtpResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 139
+    },
+    {
+      "http_method": "POST",
+      "path": "public/password/forgot",
+      "interface_method": "forgotPasswordApi",
+      "signature": "Object forgotPasswordApi(@Body ForgotPasswordRequest forgotPasswordRequest, Continuation<? super ForgotPasswordOtpResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 142
+    },
+    {
+      "http_method": "GET",
+      "path": "product/category",
+      "interface_method": "getAllDevices",
+      "signature": "Object getAllDevices(Continuation<? super Response<List<Device>>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 145
+    },
+    {
+      "http_method": "GET",
+      "path": "content",
+      "interface_method": "getAudioVideoContents",
+      "signature": "Object getAudioVideoContents(@Query(\"mediaType\") String str, @Query(\"page\") int i, @Query(DeviceKey.Size) int i2, @Query(\"mediaCategory\") String str2, Continuation<? super Response",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 148
+    },
+    {
+      "http_method": "GET",
+      "path": "public/banner-image",
+      "interface_method": "getBanner",
+      "signature": "Object getBanner(Continuation<? super Response<String>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 151
+    },
+    {
+      "http_method": "GET",
+      "path": "v2/banners",
+      "interface_method": "getBannerImages",
+      "signature": "Object getBannerImages(@Query(RemoteConfigConstants.RequestFieldKey.APP_VERSION) String str, @Query(\"appVersionCode\") int i, @Query(\"osType\") String str2, @Query(\"userId\") String s",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 154
+    },
+    {
+      "http_method": "GET",
+      "path": "content/article",
+      "interface_method": "getContentArticle",
+      "signature": "Object getContentArticle(@Query(\"userId\") String str, @Query(\"page\") int i, @Query(DeviceKey.Size) int i2, @Query(\"tags\") String str2, Continuation<? super Response<ReadContentResp",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 157
+    },
+    {
+      "http_method": "GET",
+      "path": "content/tags",
+      "interface_method": "getDicoverTag",
+      "signature": "Object getDicoverTag(Continuation<? super Response<DiscoverTagResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 160
+    },
+    {
+      "http_method": "GET",
+      "path": "user/dietplan",
+      "interface_method": "getDietPlanStatus",
+      "signature": "Object getDietPlanStatus(@Query(\"userId\") String str, Continuation<? super GetDietPlanStatusResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 163
+    },
+    {
+      "http_method": "GET",
+      "path": "guardian",
+      "interface_method": "getGuardianList",
+      "signature": "Object getGuardianList(Continuation<? super Response<GuardianListResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 166
+    },
+    {
+      "http_method": "GET",
+      "path": "configs",
+      "interface_method": "getRemoteConfigWebUrls",
+      "signature": "Object getRemoteConfigWebUrls(@Query(\"userId\") String str, @Query(\"appVersionCode\") int i, @Query(\"osType\") String str2, Continuation<? super Response<WebUrlsResponseItem>> continu",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 169
+    },
+    {
+      "http_method": "GET",
+      "path": "device/pdf",
+      "interface_method": "getReport",
+      "signature": "Object getReport(@Query(\"userId\") String str, @Query(\"type\") String str2, Continuation<? super Response<ResponseBody>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 173
+    },
+    {
+      "http_method": "GET",
+      "path": "device/pdf",
+      "interface_method": "getReportAsync",
+      "signature": "Object getReportAsync(@Query(\"userId\") String str, @Query(\"type\") String str2, Continuation<? super ResponseBody> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 176
+    },
+    {
+      "http_method": "GET",
+      "path": "user",
+      "interface_method": "getUserDetails",
+      "signature": "Object getUserDetails(Continuation<? super Response<GetUserDetailResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 179
+    },
+    {
+      "http_method": "GET",
+      "path": "user",
+      "interface_method": "getUserInfo",
+      "signature": "Object getUserInfo(Continuation<? super GetUserDetailResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 182
+    },
+    {
+      "http_method": "GET",
+      "path": "visibleProducts",
+      "interface_method": "getVisibleProducts",
+      "signature": "Object getVisibleProducts(@Query(\"userId\") String str, Continuation<? super List<StoreProductsModel>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 185
+    },
+    {
+      "http_method": "POST",
+      "path": "android/subscription",
+      "interface_method": "hitSubscriptionRenewalAPI",
+      "signature": "Object hitSubscriptionRenewalAPI(@Body SubscriptionRenewalRequest subscriptionRenewalRequest, Continuation<? super Response<SubscriptionRenewalResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 188
+    },
+    {
+      "http_method": "PUT",
+      "path": "user/link/phone",
+      "interface_method": "linkPhoneNumber",
+      "signature": "Object linkPhoneNumber(@Body LinkPhoneNumberRequest linkPhoneNumberRequest, Continuation<? super Response<SuccessResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 191
+    },
+    {
+      "http_method": "PUT",
+      "path": "user/add/phone",
+      "interface_method": "linkPrimaryPhoneNumber",
+      "signature": "Object linkPrimaryPhoneNumber(@Body LinkPrimaryPhoneRequest linkPrimaryPhoneRequest, Continuation<? super Response<ChangePhoneNumberResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 194
+    },
+    {
+      "http_method": "POST",
+      "path": "public/login",
+      "interface_method": "loginUser",
+      "signature": "Object loginUser(@Body LoginUserRequest loginUserRequest, Continuation<? super Response<LoginUserResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 197
+    },
+    {
+      "http_method": "POST",
+      "path": "public/login",
+      "interface_method": "loginUserViaOtp",
+      "signature": "Object loginUserViaOtp(@Body LoginUserRequest loginUserRequest, Continuation<? super LoginUserResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 200
+    },
+    {
+      "http_method": "DELETE",
+      "path": "payment/cancel",
+      "interface_method": "onPaymentCancelled",
+      "signature": "Object onPaymentCancelled(@Query(\"orderId\") String str, Continuation<? super Response<SuccessResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 203
+    },
+    {
+      "http_method": "POST",
+      "path": "payment/subscription",
+      "interface_method": "onPaymentSuccess",
+      "signature": "Object onPaymentSuccess(@Body PaymentSuccessData paymentSuccessData, Continuation<? super Response<SuccessResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 206
+    },
+    {
+      "http_method": "POST",
+      "path": "public/refresh-token",
+      "interface_method": "refreshToken",
+      "signature": "Object refreshToken(@Body RefreshTokenRequest refreshTokenRequest, Continuation<? super Response<RefreshTokenResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 209
+    },
+    {
+      "http_method": "POST",
+      "path": "product/report",
+      "interface_method": "reportDevice",
+      "signature": "Object reportDevice(@Part(\"missingProductDto\") RequestBody requestBody, @Part MultipartBody.Part part, Continuation<? super Response<SuccessResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 212
+    },
+    {
+      "http_method": "POST",
+      "path": "public/generate/otp",
+      "interface_method": "sendOTP",
+      "signature": "Object sendOTP(@Body OtpRequest otpRequest, Continuation<? super Response<SuccessResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 216
+    },
+    {
+      "http_method": "POST",
+      "path": "public/generate/otp",
+      "interface_method": "sendRegistrationOTP",
+      "signature": "Object sendRegistrationOTP(@Body OtpRequest otpRequest, Continuation<? super SuccessResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 219
+    },
+    {
+      "http_method": "POST",
+      "path": "public/signup-email/otp/generate",
+      "interface_method": "sendRegistrationOTPInEmail",
+      "signature": "Object sendRegistrationOTPInEmail(@Body OtpRequestEmail otpRequestEmail, Continuation<? super SuccessResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 222
+    },
+    {
+      "http_method": "PUT",
+      "path": "user/family/personal-info",
+      "interface_method": "updateFamilyMemberApi",
+      "signature": "Object updateFamilyMemberApi(@Body UpdateFamilyRequest updateFamilyRequest, Continuation<? super Response<UpdateFamilyResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 225
+    },
+    {
+      "http_method": "POST",
+      "path": "guardian",
+      "interface_method": "updateGuardian",
+      "signature": "Object updateGuardian(@Body UpdateGuardianRequest updateGuardianRequest, Continuation<? super Response<GuardianListResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 228
+    },
+    {
+      "http_method": "PUT",
+      "path": "public/password/update",
+      "interface_method": "updatePassword",
+      "signature": "Object updatePassword(@Body UpdatePasswordRequest updatePasswordRequest, Continuation<? super Response<ForgotPasswordOtpResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 231
+    },
+    {
+      "http_method": "POST",
+      "path": "user/number/update",
+      "interface_method": "updatePhoneNumber",
+      "signature": "Object updatePhoneNumber(@Body UpdatePhoneNumberRequest updatePhoneNumberRequest, Continuation<? super Response<UpdatePhoneNumberResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 234
+    },
+    {
+      "http_method": "POST",
+      "path": "user/update/phone",
+      "interface_method": "updatePrimaryPhoneNumber",
+      "signature": "Object updatePrimaryPhoneNumber(@Body UpdatePrimaryPhoneRequest updatePrimaryPhoneRequest, Continuation<? super Response<UpdatePhoneNumberResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 237
+    },
+    {
+      "http_method": "PUT",
+      "path": "user/personal-info",
+      "interface_method": "updateUserPersonalInfo",
+      "signature": "Object updateUserPersonalInfo(@Body CreateUserPersonalInfoRequest createUserPersonalInfoRequest, Continuation<? super Response<CreatePersonalInfoResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 240
+    },
+    {
+      "http_method": "POST",
+      "path": "upload/ecg",
+      "interface_method": "upload_ecg_image",
+      "signature": "Object upload_ecg_image(@Part(\"ecgId\") String str, @Part MultipartBody.Part part, Continuation<? super Response<String>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 243
+    },
+    {
+      "http_method": "POST",
+      "path": "user/profile-pic/{userId}",
+      "interface_method": "upload_profile_pic",
+      "signature": "Object upload_profile_pic(@Path(\"userId\") String str, @Part MultipartBody.Part part, Continuation<? super Response<SuccessResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 247
+    },
+    {
+      "http_method": "POST",
+      "path": "user/support",
+      "interface_method": "upload_request_support",
+      "signature": "Object upload_request_support(@Part(\"drTrustUserSupportDTO\") RequestBody requestBody, @Part MultipartBody.Part part, Continuation<? super Response<SuccessResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 251
+    },
+    {
+      "http_method": "PUT",
+      "path": "public/validate/email",
+      "interface_method": "validateLinkingEmail",
+      "signature": "Object validateLinkingEmail(@Body ValidateLinkEmailRequest validateLinkEmailRequest, Continuation<? super Response<ValidateEmailResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 255
+    },
+    {
+      "http_method": "POST",
+      "path": "public/login/otp",
+      "interface_method": "validateLoginOTP",
+      "signature": "Object validateLoginOTP(@Body ValidateLoginOtpRequest validateLoginOtpRequest, Continuation<? super LoginUserResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 258
+    },
+    {
+      "http_method": "POST",
+      "path": "public/login/otp",
+      "interface_method": "validateLoginOtp",
+      "signature": "Object validateLoginOtp(@Body ValidateLoginOtpRequest validateLoginOtpRequest, Continuation<? super Response<LoginUserResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 261
+    },
+    {
+      "http_method": "POST",
+      "path": "public/validate/phone",
+      "interface_method": "validatePhoneOtp",
+      "signature": "Object validatePhoneOtp(@Body PhoneOtpVerifyRequest phoneOtpVerifyRequest, Continuation<? super Response<RegisterVerifyOtpResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 264
+    },
+    {
+      "http_method": "POST",
+      "path": "public/create/account",
+      "interface_method": "validateRegistrationAndCreateUser",
+      "signature": "Object validateRegistrationAndCreateUser(@Body PhoneOtpVerifyRequest phoneOtpVerifyRequest, Continuation<? super ValidateRegistrationAndCreateUserResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 267
+    },
+    {
+      "http_method": "POST",
+      "path": "public/create/account/email",
+      "interface_method": "validateRegistrationAndCreateUserViaEmail",
+      "signature": "Object validateRegistrationAndCreateUserViaEmail(@Body EmailOtpVerifyRequest emailOtpVerifyRequest, Continuation<? super ValidateRegistrationAndCreateUserResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 270
+    },
+    {
+      "http_method": "POST",
+      "path": "public/validate/phone",
+      "interface_method": "validateRegistrationOtp",
+      "signature": "Object validateRegistrationOtp(@Body PhoneOtpVerifyRequest phoneOtpVerifyRequest, Continuation<? super SuccessResponse> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/ApiInterface.java",
+      "line": 273
+    },
+    {
+      "http_method": "POST",
+      "path": "user/goal/nutrition",
+      "interface_method": "createNutritionGoal",
+      "signature": "Object createNutritionGoal(@Body NutritionRequest nutritionRequest, Continuation<? super Response<NutritionData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 72
+    },
+    {
+      "http_method": "POST",
+      "path": "user/nutrient",
+      "interface_method": "createNutritionLog",
+      "signature": "Object createNutritionLog(@Part(\"nutritionData\") RequestBody requestBody, @Part MultipartBody.Part part, Continuation<? super Response<AllNutrientsLogDataItem>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 75
+    },
+    {
+      "http_method": "DELETE",
+      "path": "scale/reading/delete",
+      "interface_method": "deleteGlucoReading",
+      "signature": "Object deleteGlucoReading(@Query(\"readingId\") String str, @Query(\"type\") String str2, Continuation<? super Response<GlucometerDeleteItemResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 79
+    },
+    {
+      "http_method": "DELETE",
+      "path": "scale/reading/delete",
+      "interface_method": "deleteKScaleReading",
+      "signature": "Object deleteKScaleReading(@Query(\"readingId\") String str, @Query(\"type\") String str2, Continuation<? super Response<Unit>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 82
+    },
+    {
+      "http_method": "DELETE",
+      "path": "user/nutrient/{Id}",
+      "interface_method": "deleteNutritionLog",
+      "signature": "Object deleteNutritionLog(@Path(\"Id\") String str, Continuation<? super Response<String>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 85
+    },
+    {
+      "http_method": "GET",
+      "path": "v3/user/nutrients",
+      "interface_method": "getAllNutrientsLog",
+      "signature": "Object getAllNutrientsLog(@Query(\"userId\") String str, @Query(\"groupId\") String str2, @Query(\"date\") String str3, Continuation<? super Response<AllNutrientsLogData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 88
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getBpItemsReadings",
+      "signature": "Object getBpItemsReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<BpApiRespons",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 91
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getCaloriesReadings",
+      "signature": "Object getCaloriesReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<CaloriesLis",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 94
+    },
+    {
+      "http_method": "POST",
+      "path": "user/goal/nutrition-recommended",
+      "interface_method": "getCaloriesRequired",
+      "signature": "Object getCaloriesRequired(@Body CaloriesRequest caloriesRequest, Continuation<? super Response<CaloriesDataResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 97
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getEcgItemsReadings",
+      "signature": "Object getEcgItemsReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<EcgDeviceDa",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 100
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getFatScaleItemsReadings",
+      "signature": "Object getFatScaleItemsReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<FatSca",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 103
+    },
+    {
+      "http_method": "GET",
+      "path": "user/nutrients",
+      "interface_method": "getFilteredNutrientsLog",
+      "signature": "Object getFilteredNutrientsLog(@Query(\"userId\") String str, @Query(\"groupId\") String str2, @Query(\"from\") String str3, @Query(\"to\") String str4, Continuation<? super Response<AllNu",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 106
+    },
+    {
+      "http_method": "GET",
+      "path": "food/nutrition",
+      "interface_method": "getFoodItemDetail",
+      "signature": "Object getFoodItemDetail(@Query(FirebaseAnalytics.Param.QUANTITY) String str, @Query(AnalyticsPropertyValue.UNIT) String str2, @Query(DrTrustSearchedFoodData.KEY_FOOD_NAME) String ",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 109
+    },
+    {
+      "http_method": "GET",
+      "path": "food/search",
+      "interface_method": "getFoodItems",
+      "signature": "Object getFoodItems(@Query(DrTrustSearchedFoodData.KEY_FOOD_NAME) String str, Continuation<? super Response<List<FoodItem>>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 112
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getFoodItemsReadings",
+      "signature": "Object getFoodItemsReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<KScaleApiR",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 115
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getGlucoItemsReadings",
+      "signature": "Object getGlucoItemsReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<Glucomete",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 118
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getHeartRateReadings",
+      "signature": "Object getHeartRateReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<HeartRateL",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 121
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getHrvRateReadings",
+      "signature": "Object getHrvRateReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<HrvListApiRe",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 124
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "getKScaleAddReading",
+      "signature": "Object getKScaleAddReading(@Body KScaleFoodItem kScaleFoodItem, Continuation<? super Response<AddFoodReading>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 127
+    },
+    {
+      "http_method": "GET",
+      "path": "kitchenScale/food/search",
+      "interface_method": "getKScaleFoodItems",
+      "signature": "Object getKScaleFoodItems(@Query(DrTrustSearchedFoodData.KEY_FOOD_NAME) String str, @Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, Continuation<? super Response<KScaleApiRe",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 130
+    },
+    {
+      "http_method": "GET",
+      "path": "user/goal/nutrition",
+      "interface_method": "getNutritionGoal",
+      "signature": "Object getNutritionGoal(@Query(\"userId\") String str, @Query(\"date\") String str2, Continuation<? super Response<NutritionData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 133
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getOxygenReadings",
+      "signature": "Object getOxygenReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<OxygenListApi",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 136
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getPairedDevicesList",
+      "signature": "Object getPairedDevicesList(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<PairedDevi",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 139
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getStepsReadings",
+      "signature": "Object getStepsReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<StepsListApiRe",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 142
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getTemperatureRateReadings",
+      "signature": "Object getTemperatureRateReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<Temp",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 145
+    },
+    {
+      "http_method": "GET",
+      "path": "scale/reading/list",
+      "interface_method": "getWaterReadings",
+      "signature": "Object getWaterReadings(@Query(\"pageNumber\") int i, @Query(\"pageSize\") int i2, @Query(\"type\") String str, @Query(\"userId\") String str2, Continuation<? super Response<WaterApiRespon",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 148
+    },
+    {
+      "http_method": "POST",
+      "path": "food/report",
+      "interface_method": "reportFood",
+      "signature": "Object reportFood(@Body FoodReportData foodReportData, Continuation<? super Response<FoodReportData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 151
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveBpData",
+      "signature": "Object saveBpData(@Body BpApiData bpApiData, Continuation<? super Response<BpApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 154
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveBpData",
+      "signature": "Object saveBpData(@Body BpDataRequest bpDataRequest, Continuation<? super Response<BpApiItem>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 157
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveCaloriesData",
+      "signature": "Object saveCaloriesData(@Body CalsApiData calsApiData, Continuation<? super Response<CalsApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 160
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveEcgData",
+      "signature": "Object saveEcgData(@Body EcgRequestData ecgRequestData, Continuation<? super Response<EcgRequestData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 163
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveExericseData",
+      "signature": "Object saveExericseData(@Body ExerciseApiData exerciseApiData, Continuation<? super Response<ExerciseApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 166
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveFatScaleData",
+      "signature": "Object saveFatScaleData(@Body FatScaleDataRequest fatScaleDataRequest, Continuation<? super Response<GlucoDataSaveReposne>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 169
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveFatSclaeData",
+      "signature": "Object saveFatSclaeData(@Body FatScaleDataRequest fatScaleDataRequest, Continuation<? super Response<FatScaleContent>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 172
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveGlucoData",
+      "signature": "Object saveGlucoData(@Body GlucometerDataRequest glucometerDataRequest, Continuation<? super Response<GlucoDataSaveReposne>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 175
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveHeartRateData",
+      "signature": "Object saveHeartRateData(@Body HeartRateApiData heartRateApiData, Continuation<? super Response<HeartRateApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 178
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveHrvData",
+      "signature": "Object saveHrvData(@Body HRVApiData hRVApiData, Continuation<? super Response<HRVApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 181
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveOxygenData",
+      "signature": "Object saveOxygenData(@Body OxygenApiData oxygenApiData, Continuation<? super Response<OxygenApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 184
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "savePairedDeviceGlucoMeter",
+      "signature": "Object savePairedDeviceGlucoMeter(@Body PairedDeviceApiRequest pairedDeviceApiRequest, Continuation<? super Response<PairedDeviceApiResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 187
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveSleepData",
+      "signature": "Object saveSleepData(@Body SleepApiData sleepApiData, Continuation<? super Response<SleepApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 190
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveStepsData",
+      "signature": "Object saveStepsData(@Body StepsApiData stepsApiData, Continuation<? super Response<StepsApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 193
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveTemperatureData",
+      "signature": "Object saveTemperatureData(@Body TemperatureApiData temperatureApiData, Continuation<? super Response<TemperatureApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 196
+    },
+    {
+      "http_method": "POST",
+      "path": "scale/reading/add",
+      "interface_method": "saveWaterData",
+      "signature": "Object saveWaterData(@Body WaterDataRequest waterDataRequest, Continuation<? super Response<WaterDataRequest>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 199
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateBpData",
+      "signature": "Object updateBpData(@Body BpApiData bpApiData, Continuation<? super Response<BpApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 202
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateCaloriesData",
+      "signature": "Object updateCaloriesData(@Body CalsApiData calsApiData, Continuation<? super Response<CalsApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 205
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateExericseData",
+      "signature": "Object updateExericseData(@Body ExerciseApiData exerciseApiData, Continuation<? super Response<ExerciseApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 208
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateHeartRateData",
+      "signature": "Object updateHeartRateData(@Body HeartRateApiData heartRateApiData, Continuation<? super Response<HeartRateApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 211
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateHrvData",
+      "signature": "Object updateHrvData(@Body HRVApiData hRVApiData, Continuation<? super Response<HRVApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 214
+    },
+    {
+      "http_method": "PUT",
+      "path": "user/goal/nutrition/{Id}",
+      "interface_method": "updateNutritionGoal",
+      "signature": "Object updateNutritionGoal(@Path(\"Id\") String str, @Body NutritionRequest nutritionRequest, Continuation<? super Response<NutritionData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 217
+    },
+    {
+      "http_method": "PUT",
+      "path": "user/nutrient/{Id}",
+      "interface_method": "updateNutritionLog",
+      "signature": "Object updateNutritionLog(@Path(\"Id\") String str, @Part(\"nutritionData\") RequestBody requestBody, @Part MultipartBody.Part part, Continuation<? super Response<AllNutrientsLogDataIt",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 220
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateOxygenData",
+      "signature": "Object updateOxygenData(@Body OxygenApiData oxygenApiData, Continuation<? super Response<OxygenApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 224
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updatePairedDeviceGlucoMeter",
+      "signature": "Object updatePairedDeviceGlucoMeter(@Body PairedDeviceApiRequest pairedDeviceApiRequest, Continuation<? super Response<PairedDeviceApiResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 227
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateSleepData",
+      "signature": "Object updateSleepData(@Body SleepApiData sleepApiData, Continuation<? super Response<SleepApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 230
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateStepsData",
+      "signature": "Object updateStepsData(@Body StepsApiData stepsApiData, Continuation<? super Response<StepsApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 233
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateTemperatureData",
+      "signature": "Object updateTemperatureData(@Body TemperatureApiData temperatureApiData, Continuation<? super Response<TemperatureApiData>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 236
+    },
+    {
+      "http_method": "PUT",
+      "path": "scale/reading/update",
+      "interface_method": "updateWaterData",
+      "signature": "Object updateWaterData(@Body WaterDataRequest waterDataRequest, Continuation<? super Response<WaterDataRequest>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/CaloriesTrackerApiInterface.java",
+      "line": 239
+    },
+    {
+      "http_method": "GET",
+      "path": "/ghost/api/v3/content/posts",
+      "interface_method": "getReadContents",
+      "signature": "Object getReadContents(@Query(\"key\") String str, @Query(\"page\") int i, @Query(\"limit\") int i2, Continuation<? super Response<ReadContentResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/LearnApiInterface.java",
+      "line": 14
+    },
+    {
+      "http_method": "POST",
+      "path": "public/refresh-token",
+      "interface_method": "refreshToken",
+      "signature": "Object refreshToken(@Body RefreshTokenRequest refreshTokenRequest, Continuation<? super Response<RefreshTokenResponse>> continuation);",
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/network/NonInterceptApiInterface.java",
+      "line": 15
+    }
+  ]
+}

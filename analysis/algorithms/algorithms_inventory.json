@@ -1,0 +1,2089 @@
+{
+  "generated_at_utc": "2026-11-25T03:18:16.360103+00:00",
+  "calculation_architecture": {
+    "primary_bia_engine": "Native JNI library libICBodyFatAlgorithms.so (com.icomon.icbodyfatalgorithms.ICBodyFatAlgorithms)",
+    "secondary_postprocessing": [
+      "cn.icomon.icdevicemanager.common.ICAlgorithmManager (BMI via ICCommon.ceil truncated to 1 decimal, invokes ICBodyFatAlgorithms.calc / calc_other)",
+      "com.nurecausa.drtrustscaleconnect.repository.scale.IcomonRepositoryImp (defaults imp<=0 to 552.0 for reCalcBodyFatWithWeightData; computes muscleMass, fatFreeMass; formats via ConvertUtils.formatDouble)",
+      "com.nurecausa.drtrustscaleconnect.utils.ScaleCalculateUtils (Watson water formula, standard weight, obesity level helpers)"
+    ],
+    "remote_server_calculations": "None observed. FatScaleDataRequest uploads already-calculated body composition fields to POST scale/reading/add (CaloriesTrackerApiInterface.saveFatSclaeData).",
+    "native_libraries_in_base_apk": "Absent from input/apk/DrTrust 360.apk due to Play App Bundle ABI split (android:requiredSplitTypes=\"base__abi,base__density\"); must be pulled from ABI split APK on device."
+  },
+  "ic_body_fat_algorithms_jni": {
+    "file": "analysis/jadx/sources/com/icomon/icbodyfatalgorithms/ICBodyFatAlgorithms.java",
+    "loaded_native_libraries": [
+      {
+        "library": "libICBodyFatAlgorithms.so",
+        "line": 44
+      }
+    ],
+    "native_methods": [
+      {
+        "name": "native_calc",
+        "return_type": "HashMap<String, Object>",
+        "params": "HashMap<String, Object> map",
+        "line": 15
+      },
+      {
+        "name": "native_calc_other",
+        "return_type": "HashMap<String, Object>",
+        "params": "HashMap<String, Object> map",
+        "line": 17
+      },
+      {
+        "name": "native_getBMI",
+        "return_type": "double",
+        "params": "double d, int i, int i2, int i3",
+        "line": 19
+      },
+      {
+        "name": "native_getBMR",
+        "return_type": "int",
+        "params": "double d, int i, int i2, double d2, double d3, int i3, int i4, int i5",
+        "line": 21
+      },
+      {
+        "name": "native_getBodyFatPercent",
+        "return_type": "double",
+        "params": "double d, int i, int i2, double d2, double d3, int i3, int i4, int i5",
+        "line": 23
+      },
+      {
+        "name": "native_getBoneMass",
+        "return_type": "double",
+        "params": "double d, int i, int i2, double d2, double d3, int i3, int i4, int i5",
+        "line": 25
+      },
+      {
+        "name": "native_getMoisturePercent",
+        "return_type": "double",
+        "params": "double d, int i, int i2, double d2, double d3, int i3, int i4, int i5",
+        "line": 27
+      },
+      {
+        "name": "native_getMusclePercent",
+        "return_type": "double",
+        "params": "double d, int i, int i2, double d2, double d3, int i3, int i4, int i5",
+        "line": 29
+      },
+      {
+        "name": "native_getPhysicalAge",
+        "return_type": "int",
+        "params": "double d, int i, int i2, double d2, double d3, int i3, int i4, int i5",
+        "line": 31
+      },
+      {
+        "name": "native_getProtein",
+        "return_type": "double",
+        "params": "double d, int i, int i2, double d2, double d3, int i3, int i4, int i5",
+        "line": 33
+      },
+      {
+        "name": "native_getSkeletalMuscle",
+        "return_type": "double",
+        "params": "double d, int i, int i2, double d2, double d3, int i3, int i4, int i5",
+        "line": 35
+      },
+      {
+        "name": "native_getSubcutaneousFatPercent",
+        "return_type": "double",
+        "params": "double d, int i, int i2, double d2, double d3, int i3, int i4, int i5",
+        "line": 37
+      },
+      {
+        "name": "native_getVisceralFat",
+        "return_type": "double",
+        "params": "double d, int i, int i2, double d2, double d3, int i3, int i4, int i5",
+        "line": 39
+      }
+    ],
+    "java_methods": [
+      {
+        "line": 41,
+        "signature": "private static void load() {"
+      },
+      {
+        "line": 50,
+        "signature": "public static double getBMI(double d, int i, ICBodyFatAlgorithmsType iCBodyFatAlgorithmsType, ICBodyFatAlgorithmsPeopleType iCBodyFatAlgorit"
+      },
+      {
+        "line": 55,
+        "signature": "public static double getBodyFatPercent(double d, int i, int i2, double d2, double d3, ICBodyFatAlgorithmsSex iCBodyFatAlgorithmsSex, ICBodyF"
+      },
+      {
+        "line": 60,
+        "signature": "public static double getSubcutaneousFatPercent(double d, int i, int i2, double d2, double d3, ICBodyFatAlgorithmsSex iCBodyFatAlgorithmsSex,"
+      },
+      {
+        "line": 65,
+        "signature": "public static double getVisceralFat(double d, int i, int i2, double d2, double d3, ICBodyFatAlgorithmsSex iCBodyFatAlgorithmsSex, ICBodyFatA"
+      },
+      {
+        "line": 70,
+        "signature": "public static double getMusclePercent(double d, int i, int i2, double d2, double d3, ICBodyFatAlgorithmsSex iCBodyFatAlgorithmsSex, ICBodyFa"
+      },
+      {
+        "line": 75,
+        "signature": "public static int getBMR(double d, int i, int i2, double d2, double d3, ICBodyFatAlgorithmsSex iCBodyFatAlgorithmsSex, ICBodyFatAlgorithmsTy"
+      },
+      {
+        "line": 80,
+        "signature": "public static double getBoneMass(double d, int i, int i2, double d2, double d3, ICBodyFatAlgorithmsSex iCBodyFatAlgorithmsSex, ICBodyFatAlgo"
+      },
+      {
+        "line": 85,
+        "signature": "public static double getMoisturePercent(double d, int i, int i2, double d2, double d3, ICBodyFatAlgorithmsSex iCBodyFatAlgorithmsSex, ICBody"
+      },
+      {
+        "line": 90,
+        "signature": "public static int getPhysicalAge(double d, int i, int i2, double d2, double d3, ICBodyFatAlgorithmsSex iCBodyFatAlgorithmsSex, ICBodyFatAlgo"
+      },
+      {
+        "line": 95,
+        "signature": "public static double getProtein(double d, int i, int i2, double d2, double d3, ICBodyFatAlgorithmsSex iCBodyFatAlgorithmsSex, ICBodyFatAlgor"
+      },
+      {
+        "line": 100,
+        "signature": "public static double getSkeletalMuscle(double d, int i, int i2, double d2, double d3, ICBodyFatAlgorithmsSex iCBodyFatAlgorithmsSex, ICBodyF"
+      },
+      {
+        "line": 105,
+        "signature": "public static ICBodyFatAlgorithmsResult calc(ICBodyFatAlgorithmsParams iCBodyFatAlgorithmsParams) {"
+      },
+      {
+        "line": 231,
+        "signature": "public static ICBodyFatAlgorithmsResult calc_other(double d, int i, ICBodyFatAlgorithmsSex iCBodyFatAlgorithmsSex, int i2, ICBodyFatAlgorith"
+      },
+      {
+        "line": 322,
+        "signature": "public static String version() {"
+      },
+      {
+        "line": 326,
+        "signature": "public static List<String> getKeysFromMap(Map<String, Object> map) {"
+      },
+      {
+        "line": 335,
+        "signature": "public static int getObjectType(Object obj) {"
+      }
+    ],
+    "params_class_file": "analysis/jadx/sources/com/icomon/icbodyfatalgorithms/ICBodyFatAlgorithmsParams.java",
+    "params_fields": [
+      {
+        "name": "age",
+        "type": "int",
+        "line": 7
+      },
+      {
+        "name": "algType",
+        "type": "ICBodyFatAlgorithmsType",
+        "line": 8
+      },
+      {
+        "name": "height",
+        "type": "int",
+        "line": 9
+      },
+      {
+        "name": "imp1",
+        "type": "double",
+        "line": 10
+      },
+      {
+        "name": "imp2",
+        "type": "double",
+        "line": 11
+      },
+      {
+        "name": "imp3",
+        "type": "double",
+        "line": 12
+      },
+      {
+        "name": "imp4",
+        "type": "double",
+        "line": 13
+      },
+      {
+        "name": "imp5",
+        "type": "double",
+        "line": 14
+      },
+      {
+        "name": "imps",
+        "type": "List<Double>",
+        "line": 15
+      },
+      {
+        "name": "weight",
+        "type": "double",
+        "line": 16
+      },
+      {
+        "name": "sex",
+        "type": "ICBodyFatAlgorithmsSex",
+        "line": 17
+      },
+      {
+        "name": "standard",
+        "type": "ICBodyFatAlgorithmsStandard",
+        "line": 18
+      },
+      {
+        "name": "enableGirth",
+        "type": "boolean",
+        "line": 19
+      },
+      {
+        "name": "peopleType",
+        "type": "ICBodyFatAlgorithmsPeopleType",
+        "line": 20
+      }
+    ],
+    "result_class_file": "analysis/jadx/sources/com/icomon/icbodyfatalgorithms/ICBodyFatAlgorithmsResult.java",
+    "result_fields": [
+      {
+        "name": "age",
+        "type": "int",
+        "line": 5
+      },
+      {
+        "name": "arm",
+        "type": "double",
+        "line": 6
+      },
+      {
+        "name": "armAndLegBalance",
+        "type": "int",
+        "line": 7
+      },
+      {
+        "name": "armBalance",
+        "type": "int",
+        "line": 8
+      },
+      {
+        "name": "bfmControl",
+        "type": "double",
+        "line": 9
+      },
+      {
+        "name": "bfmMax",
+        "type": "double",
+        "line": 10
+      },
+      {
+        "name": "bfmMin",
+        "type": "double",
+        "line": 11
+      },
+      {
+        "name": "bfmStandard",
+        "type": "double",
+        "line": 12
+      },
+      {
+        "name": "bfpMax",
+        "type": "double",
+        "line": 13
+      },
+      {
+        "name": "bfpMin",
+        "type": "double",
+        "line": 14
+      },
+      {
+        "name": "bfpStandard",
+        "type": "double",
+        "line": 15
+      },
+      {
+        "name": "bfr",
+        "type": "double",
+        "line": 16
+      },
+      {
+        "name": "bmi",
+        "type": "double",
+        "line": 17
+      },
+      {
+        "name": "bmiMax",
+        "type": "double",
+        "line": 18
+      },
+      {
+        "name": "bmiMin",
+        "type": "double",
+        "line": 19
+      },
+      {
+        "name": "bmiStandard",
+        "type": "double",
+        "line": 20
+      },
+      {
+        "name": "bmr",
+        "type": "int",
+        "line": 21
+      },
+      {
+        "name": "bmrMax",
+        "type": "int",
+        "line": 22
+      },
+      {
+        "name": "bmrMin",
+        "type": "int",
+        "line": 23
+      },
+      {
+        "name": "bmrStandard",
+        "type": "int",
+        "line": 24
+      },
+      {
+        "name": "bodyScore",
+        "type": "double",
+        "line": 25
+      },
+      {
+        "name": "bodyType",
+        "type": "int",
+        "line": 26
+      },
+      {
+        "name": "bone",
+        "type": "double",
+        "line": 27
+      },
+      {
+        "name": "boneMax",
+        "type": "double",
+        "line": 28
+      },
+      {
+        "name": "boneMin",
+        "type": "double",
+        "line": 29
+      },
+      {
+        "name": "chest",
+        "type": "double",
+        "line": 30
+      },
+      {
+        "name": "ffmControl",
+        "type": "double",
+        "line": 31
+      },
+      {
+        "name": "ffmStandard",
+        "type": "double",
+        "line": 32
+      },
+      {
+        "name": "hip",
+        "type": "double",
+        "line": 33
+      },
+      {
+        "name": "leftArmBodyfatMass",
+        "type": "double",
+        "line": 34
+      },
+      {
+        "name": "leftArmBodyfatPercentage",
+        "type": "double",
+        "line": 35
+      },
+      {
+        "name": "leftArmMuscle",
+        "type": "double",
+        "line": 36
+      },
+      {
+        "name": "leftArmMuscleMass",
+        "type": "double",
+        "line": 37
+      },
+      {
+        "name": "leftLegBodyfatMass",
+        "type": "double",
+        "line": 38
+      },
+      {
+        "name": "leftLegBodyfatPercentage",
+        "type": "double",
+        "line": 39
+      },
+      {
+        "name": "leftLegMuscle",
+        "type": "double",
+        "line": 40
+      },
+      {
+        "name": "leftLegMuscleMass",
+        "type": "double",
+        "line": 41
+      },
+      {
+        "name": "legBalance",
+        "type": "int",
+        "line": 42
+      },
+      {
+        "name": "muscle",
+        "type": "double",
+        "line": 43
+      },
+      {
+        "name": "muscleMassMax",
+        "type": "double",
+        "line": 44
+      },
+      {
+        "name": "muscleMassMin",
+        "type": "double",
+        "line": 45
+      },
+      {
+        "name": "neck",
+        "type": "double",
+        "line": 46
+      },
+      {
+        "name": "obesityDegree",
+        "type": "int",
+        "line": 47
+      },
+      {
+        "name": "protein",
+        "type": "double",
+        "line": 48
+      },
+      {
+        "name": "proteinMassMax",
+        "type": "double",
+        "line": 49
+      },
+      {
+        "name": "proteinMassMin",
+        "type": "double",
+        "line": 50
+      },
+      {
+        "name": "rightArmBodyfatMass",
+        "type": "double",
+        "line": 51
+      },
+      {
+        "name": "rightArmBodyfatPercentage",
+        "type": "double",
+        "line": 52
+      },
+      {
+        "name": "rightArmMuscle",
+        "type": "double",
+        "line": 53
+      },
+      {
+        "name": "rightArmMuscleMass",
+        "type": "double",
+        "line": 54
+      },
+      {
+        "name": "rightLegBodyfatMass",
+        "type": "double",
+        "line": 55
+      },
+      {
+        "name": "rightLegBodyfatPercentage",
+        "type": "double",
+        "line": 56
+      },
+      {
+        "name": "rightLegMuscle",
+        "type": "double",
+        "line": 57
+      },
+      {
+        "name": "rightLegMuscleMass",
+        "type": "double",
+        "line": 58
+      },
+      {
+        "name": "f2747sm",
+        "type": "double",
+        "line": 61
+      },
+      {
+        "name": "smi",
+        "type": "double",
+        "line": 62
+      },
+      {
+        "name": "smmMax",
+        "type": "double",
+        "line": 63
+      },
+      {
+        "name": "smmMin",
+        "type": "double",
+        "line": 64
+      },
+      {
+        "name": "smmStandard",
+        "type": "double",
+        "line": 65
+      },
+      {
+        "name": "subcutfat",
+        "type": "double",
+        "line": 66
+      },
+      {
+        "name": "thigh",
+        "type": "double",
+        "line": 67
+      },
+      {
+        "name": "trunkBodyfatMass",
+        "type": "double",
+        "line": 68
+      },
+      {
+        "name": "trunkBodyfatPercentage",
+        "type": "double",
+        "line": 69
+      },
+      {
+        "name": "trunkMuscle",
+        "type": "double",
+        "line": 70
+      },
+      {
+        "name": "trunkMuscleMass",
+        "type": "double",
+        "line": 71
+      },
+      {
+        "name": "vfal",
+        "type": "double",
+        "line": 72
+      },
+      {
+        "name": "waist",
+        "type": "double",
+        "line": 73
+      },
+      {
+        "name": "water",
+        "type": "double",
+        "line": 74
+      },
+      {
+        "name": "waterMassMax",
+        "type": "double",
+        "line": 75
+      },
+      {
+        "name": "waterMassMin",
+        "type": "double",
+        "line": 76
+      },
+      {
+        "name": "weightControl",
+        "type": "double",
+        "line": 77
+      },
+      {
+        "name": "weightMax",
+        "type": "double",
+        "line": 78
+      },
+      {
+        "name": "weightMin",
+        "type": "double",
+        "line": 79
+      },
+      {
+        "name": "weightStandard",
+        "type": "double",
+        "line": 80
+      },
+      {
+        "name": "weightTarget",
+        "type": "double",
+        "line": 81
+      },
+      {
+        "name": "whr",
+        "type": "double",
+        "line": 82
+      }
+    ],
+    "bfa_types": [
+      {
+        "name": "ICBFATypeWLA02",
+        "value": 1,
+        "line": 454
+      },
+      {
+        "name": "ICBFATypeWLA03",
+        "value": 2,
+        "line": 455
+      },
+      {
+        "name": "ICBFATypeWLA04",
+        "value": 3,
+        "line": 456
+      },
+      {
+        "name": "ICBFATypeWLA07",
+        "value": 6,
+        "line": 457
+      },
+      {
+        "name": "ICBFATypeWLA25",
+        "value": 24,
+        "line": 458
+      },
+      {
+        "name": "ICBFATypeWLA34",
+        "value": 33,
+        "line": 459
+      },
+      {
+        "name": "ICBFATypeWLA35",
+        "value": 34,
+        "line": 460
+      },
+      {
+        "name": "ICBFATypeWLA36",
+        "value": 35,
+        "line": 461
+      },
+      {
+        "name": "ICBFATypeWLA37",
+        "value": 36,
+        "line": 462
+      },
+      {
+        "name": "ICBFATypeWLA43",
+        "value": 42,
+        "line": 463
+      },
+      {
+        "name": "ICBFATypeUnknown",
+        "value": 100,
+        "line": 464
+      },
+      {
+        "name": "ICBFATypeRev",
+        "value": 101,
+        "line": 465
+      }
+    ]
+  },
+  "ic_ble_protocol_jni": {
+    "file": "analysis/jadx/sources/cn/icomon/icbleprotocol/ICBleProtocol.java",
+    "loaded_native_libraries": [
+      {
+        "library": "libICBleProtocol.so",
+        "line": 82
+      }
+    ],
+    "native_methods": [
+      {
+        "name": "decode",
+        "return_type": "List<Map<String, Object>>",
+        "params": "byte[] bArr, int i, int i2, Object obj",
+        "line": 22
+      },
+      {
+        "name": "encode",
+        "return_type": "List<byte[]>",
+        "params": "Map<String, Object> map, int i, int i2",
+        "line": 24
+      },
+      {
+        "name": "getProtocolData",
+        "return_type": "Map<String, Object>",
+        "params": "List<byte[]> list, byte[] bArr, Object obj, int i",
+        "line": 26
+      },
+      {
+        "name": "procotolVersion",
+        "return_type": "String",
+        "params": "",
+        "line": 28
+      }
+    ],
+    "java_methods": [
+      {
+        "line": 64,
+        "signature": "public int getValue() {"
+      },
+      {
+        "line": 69,
+        "signature": "public static ICBleProtocol create(ICBleProtocolVer iCBleProtocolVer) {"
+      },
+      {
+        "line": 75,
+        "signature": "private void initWithProtocolVer(ICBleProtocolVer iCBleProtocolVer) {"
+      },
+      {
+        "line": 88,
+        "signature": "public ICBleProtocolPacketData addData(byte[] bArr) {"
+      },
+      {
+        "line": 92,
+        "signature": "public void addParam(String str, Object obj) {"
+      },
+      {
+        "line": 96,
+        "signature": "public ICBleProtocolPacketData addData(byte[] bArr, Map<String, Object> map) {"
+      },
+      {
+        "line": 143,
+        "signature": "public List<Map<String, Object>> decodeData(byte[] bArr, Integer num) {"
+      },
+      {
+        "line": 150,
+        "signature": "public List<Map<String, Object>> decodeData(byte[] bArr, Integer num, Map<String, Object> map) {"
+      },
+      {
+        "line": 171,
+        "signature": "public List<byte[]> encodeData(Map<String, Object> map, Integer num) {"
+      },
+      {
+        "line": 189,
+        "signature": "public void setMtu(int i) {"
+      },
+      {
+        "line": 193,
+        "signature": "public int getMtu() {"
+      },
+      {
+        "line": 197,
+        "signature": "public String version() {"
+      }
+    ],
+    "protocol_versions": [
+      {
+        "name": "ICBleProtocolVerNone",
+        "code": 0,
+        "line": 31
+      },
+      {
+        "name": "ICBleProtocolVerScale",
+        "code": 100,
+        "line": 32
+      },
+      {
+        "name": "ICBleProtocolVerBroadcastScale",
+        "code": 101,
+        "line": 33
+      },
+      {
+        "name": "ICBleProtocolVerBroadcastScaleBM15",
+        "code": 102,
+        "line": 34
+      },
+      {
+        "name": "ICBleProtocolVerScaleAE",
+        "code": 103,
+        "line": 35
+      },
+      {
+        "name": "ICBleProtocolVerScaleA4",
+        "code": 104,
+        "line": 36
+      },
+      {
+        "name": "ICBleProtocolVerScaleNew",
+        "code": 105,
+        "line": 37
+      },
+      {
+        "name": "ICBleProtocolVerScaleNew2",
+        "code": 106,
+        "line": 38
+      },
+      {
+        "name": "ICBleProtocolVerWeightGeneral",
+        "code": 107,
+        "line": 39
+      },
+      {
+        "name": "ICBleProtocolVerWeightGeneralV2",
+        "code": 108,
+        "line": 40
+      },
+      {
+        "name": "ICBleProtocolVerBalanceScale",
+        "code": 109,
+        "line": 41
+      },
+      {
+        "name": "ICBleProtocolVerKitchenScale",
+        "code": 110,
+        "line": 42
+      },
+      {
+        "name": "ICBleProtocolVerKitchenScaleGeneral",
+        "code": 111,
+        "line": 43
+      },
+      {
+        "name": "ICBleProtocolVerWeightWyze",
+        "code": 112,
+        "line": 44
+      },
+      {
+        "name": "ICBleProtocolVerKitchenScaleGeneralV2",
+        "code": 113,
+        "line": 45
+      },
+      {
+        "name": "ICBleProtocolVerRuler",
+        "code": 200,
+        "line": 46
+      },
+      {
+        "name": "ICBleProtocolVerRulerGem",
+        "code": 201,
+        "line": 47
+      },
+      {
+        "name": "ICBleProtocolVerRulerGeneral",
+        "code": 202,
+        "line": 48
+      },
+      {
+        "name": "ICBleProtocolVerJumpRope",
+        "code": 300,
+        "line": 49
+      },
+      {
+        "name": "ICBleProtocolVerJumpRopeSt",
+        "code": 301,
+        "line": 50
+      },
+      {
+        "name": "ICBleProtocolVerJumpRopeS2",
+        "code": 302,
+        "line": 51
+      },
+      {
+        "name": "ICBleProtocolVerJumpRopeStHW",
+        "code": 303,
+        "line": 52
+      },
+      {
+        "name": "ICBleProtocolVerAppBoradcast",
+        "code": null,
+        "line": 53
+      },
+      {
+        "name": "ICBleProtocolVerWeightScaleOTA",
+        "code": 500,
+        "line": 54
+      },
+      {
+        "name": "ICBleProtocolVerJumpRopeOTA",
+        "code": null,
+        "line": 55
+      },
+      {
+        "name": "ICBleProtocolVerBaseSTOTA",
+        "code": null,
+        "line": 56
+      }
+    ]
+  },
+  "sdk_models": {
+    "ICWeightData": {
+      "file": "analysis/jadx/sources/cn/icomon/icdevicemanager/model/data/ICWeightData.java",
+      "fields": [
+        {
+          "name": "arm",
+          "type": "double",
+          "line": 9
+        },
+        {
+          "name": "bfa_type",
+          "type": "ICConstant.ICBFAType",
+          "line": 10
+        },
+        {
+          "name": "bfmControl",
+          "type": "double",
+          "line": 11
+        },
+        {
+          "name": "bfmMax",
+          "type": "double",
+          "line": 12
+        },
+        {
+          "name": "bfmMin",
+          "type": "double",
+          "line": 13
+        },
+        {
+          "name": "bfmStandard",
+          "type": "double",
+          "line": 14
+        },
+        {
+          "name": "bfpMax",
+          "type": "double",
+          "line": 15
+        },
+        {
+          "name": "bfpMin",
+          "type": "double",
+          "line": 16
+        },
+        {
+          "name": "bfpStandard",
+          "type": "double",
+          "line": 17
+        },
+        {
+          "name": "bmi",
+          "type": "double",
+          "line": 18
+        },
+        {
+          "name": "bmiMax",
+          "type": "double",
+          "line": 19
+        },
+        {
+          "name": "bmiMin",
+          "type": "double",
+          "line": 20
+        },
+        {
+          "name": "bmiStandard",
+          "type": "double",
+          "line": 21
+        },
+        {
+          "name": "bmr",
+          "type": "int",
+          "line": 22
+        },
+        {
+          "name": "bmrMax",
+          "type": "int",
+          "line": 23
+        },
+        {
+          "name": "bmrMin",
+          "type": "int",
+          "line": 24
+        },
+        {
+          "name": "bmrStandard",
+          "type": "int",
+          "line": 25
+        },
+        {
+          "name": "bodyFatPercent",
+          "type": "double",
+          "line": 26
+        },
+        {
+          "name": "bodyScore",
+          "type": "double",
+          "line": 27
+        },
+        {
+          "name": "bodyType",
+          "type": "int",
+          "line": 28
+        },
+        {
+          "name": "boneMass",
+          "type": "double",
+          "line": 29
+        },
+        {
+          "name": "boneMax",
+          "type": "double",
+          "line": 30
+        },
+        {
+          "name": "boneMin",
+          "type": "double",
+          "line": 31
+        },
+        {
+          "name": "chest",
+          "type": "double",
+          "line": 32
+        },
+        {
+          "name": "data_calc_type",
+          "type": "int",
+          "line": 33
+        },
+        {
+          "name": "ecgs",
+          "type": "List<Integer>",
+          "line": 34
+        },
+        {
+          "name": "extData",
+          "type": "ICWeightExtData",
+          "line": 35
+        },
+        {
+          "name": "ffmControl",
+          "type": "double",
+          "line": 36
+        },
+        {
+          "name": "ffmStandard",
+          "type": "double",
+          "line": 37
+        },
+        {
+          "name": "hip",
+          "type": "double",
+          "line": 38
+        },
+        {
+          "name": "f1495hr",
+          "type": "int",
+          "line": 41
+        },
+        {
+          "name": "imp",
+          "type": "double",
+          "line": 42
+        },
+        {
+          "name": "imp2",
+          "type": "double",
+          "line": 43
+        },
+        {
+          "name": "imp3",
+          "type": "double",
+          "line": 44
+        },
+        {
+          "name": "imp4",
+          "type": "double",
+          "line": 45
+        },
+        {
+          "name": "imp5",
+          "type": "double",
+          "line": 46
+        },
+        {
+          "name": "impendenceProperty",
+          "type": "int",
+          "line": 47
+        },
+        {
+          "name": "impendenceType",
+          "type": "int",
+          "line": 48
+        },
+        {
+          "name": "impendences",
+          "type": "List<Double>",
+          "line": 49
+        },
+        {
+          "name": "isStabilized",
+          "type": "boolean",
+          "line": 50
+        },
+        {
+          "name": "isSupportHR",
+          "type": "boolean",
+          "line": 51
+        },
+        {
+          "name": "kg_scale_division",
+          "type": "int",
+          "line": 52
+        },
+        {
+          "name": "lb_scale_division",
+          "type": "int",
+          "line": 53
+        },
+        {
+          "name": "measureMode",
+          "type": "ICConstant.ICScaleMeasureMode",
+          "line": 54
+        },
+        {
+          "name": "moisturePercent",
+          "type": "double",
+          "line": 55
+        },
+        {
+          "name": "muscleMassMax",
+          "type": "double",
+          "line": 56
+        },
+        {
+          "name": "muscleMassMin",
+          "type": "double",
+          "line": 57
+        },
+        {
+          "name": "musclePercent",
+          "type": "double",
+          "line": 58
+        },
+        {
+          "name": "neck",
+          "type": "double",
+          "line": 59
+        },
+        {
+          "name": "obesityDegree",
+          "type": "int",
+          "line": 60
+        },
+        {
+          "name": "physicalAge",
+          "type": "double",
+          "line": 61
+        },
+        {
+          "name": "precision_kg",
+          "type": "int",
+          "line": 62
+        },
+        {
+          "name": "precision_lb",
+          "type": "int",
+          "line": 63
+        },
+        {
+          "name": "precision_st_lb",
+          "type": "int",
+          "line": 64
+        },
+        {
+          "name": "proteinMassMax",
+          "type": "double",
+          "line": 65
+        },
+        {
+          "name": "proteinMassMin",
+          "type": "double",
+          "line": 66
+        },
+        {
+          "name": "proteinPercent",
+          "type": "double",
+          "line": 67
+        },
+        {
+          "name": "smPercent",
+          "type": "double",
+          "line": 68
+        },
+        {
+          "name": "smi",
+          "type": "double",
+          "line": 69
+        },
+        {
+          "name": "smmMax",
+          "type": "double",
+          "line": 70
+        },
+        {
+          "name": "smmMin",
+          "type": "double",
+          "line": 71
+        },
+        {
+          "name": "smmStandard",
+          "type": "double",
+          "line": 72
+        },
+        {
+          "name": "state",
+          "type": "int",
+          "line": 73
+        },
+        {
+          "name": "subcutaneousFatPercent",
+          "type": "double",
+          "line": 74
+        },
+        {
+          "name": "targetWeight",
+          "type": "double",
+          "line": 75
+        },
+        {
+          "name": "temperature",
+          "type": "double",
+          "line": 76
+        },
+        {
+          "name": "thigh",
+          "type": "double",
+          "line": 77
+        },
+        {
+          "name": "time",
+          "type": "long",
+          "line": 78
+        },
+        {
+          "name": "userId",
+          "type": "Long",
+          "line": 79
+        },
+        {
+          "name": "visceralFat",
+          "type": "double",
+          "line": 80
+        },
+        {
+          "name": "waist",
+          "type": "double",
+          "line": 81
+        },
+        {
+          "name": "waterMassMax",
+          "type": "double",
+          "line": 82
+        },
+        {
+          "name": "waterMassMin",
+          "type": "double",
+          "line": 83
+        },
+        {
+          "name": "weightControl",
+          "type": "double",
+          "line": 84
+        },
+        {
+          "name": "weightMax",
+          "type": "double",
+          "line": 85
+        },
+        {
+          "name": "weightMin",
+          "type": "double",
+          "line": 86
+        },
+        {
+          "name": "weightStandard",
+          "type": "double",
+          "line": 87
+        },
+        {
+          "name": "weight_g",
+          "type": "int",
+          "line": 88
+        },
+        {
+          "name": "weight_kg",
+          "type": "double",
+          "line": 89
+        },
+        {
+          "name": "weight_lb",
+          "type": "double",
+          "line": 90
+        },
+        {
+          "name": "weight_st",
+          "type": "int",
+          "line": 91
+        },
+        {
+          "name": "weight_st_lb",
+          "type": "double",
+          "line": 92
+        },
+        {
+          "name": "whr",
+          "type": "double",
+          "line": 93
+        },
+        {
+          "name": "electrode",
+          "type": "int",
+          "line": 94
+        },
+        {
+          "name": "armBalance",
+          "type": "ICConstant.ICBodyBalanceEvaluation",
+          "line": 95
+        },
+        {
+          "name": "legBalance",
+          "type": "ICConstant.ICBodyBalanceEvaluation",
+          "line": 96
+        },
+        {
+          "name": "armAndLegBalance",
+          "type": "ICConstant.ICBodyBalanceEvaluation",
+          "line": 97
+        }
+      ]
+    },
+    "ICUserInfo": {
+      "file": "analysis/jadx/sources/cn/icomon/icdevicemanager/model/device/ICUserInfo.java",
+      "fields": [
+        {
+          "name": "bfaType",
+          "type": "ICConstant.ICBFAType",
+          "line": 14
+        },
+        {
+          "name": "enableBabyMode",
+          "type": "boolean",
+          "line": 15
+        },
+        {
+          "name": "enableMeasureBalance",
+          "type": "boolean",
+          "line": 16
+        },
+        {
+          "name": "enableMeasureGravity",
+          "type": "boolean",
+          "line": 17
+        },
+        {
+          "name": "enableMeasureHr",
+          "type": "boolean",
+          "line": 18
+        },
+        {
+          "name": "enableMeasureImpendence",
+          "type": "boolean",
+          "line": 19
+        },
+        {
+          "name": "enableSmallThing",
+          "type": "boolean",
+          "line": 20
+        },
+        {
+          "name": "grade",
+          "type": "int",
+          "line": 21
+        },
+        {
+          "name": "headType",
+          "type": "int",
+          "line": 22
+        },
+        {
+          "name": "headTypeSequence",
+          "type": "int",
+          "line": 23
+        },
+        {
+          "name": "kitchenUnit",
+          "type": "ICConstant.ICKitchenScaleUnit",
+          "line": 24
+        },
+        {
+          "name": "lang",
+          "type": "int",
+          "line": 25
+        },
+        {
+          "name": "lastImpedance",
+          "type": "double",
+          "line": 26
+        },
+        {
+          "name": "lockBfaType",
+          "type": "ICConstant.ICBFAType",
+          "line": 27
+        },
+        {
+          "name": "nickName",
+          "type": "String",
+          "line": 28
+        },
+        {
+          "name": "nickNameCS",
+          "type": "int",
+          "line": 29
+        },
+        {
+          "name": "nodeId",
+          "type": "int",
+          "line": 30
+        },
+        {
+          "name": "peopleType",
+          "type": "ICConstant.ICPeopleType",
+          "line": 31
+        },
+        {
+          "name": "rniList",
+          "type": "List<ICRNIData>",
+          "line": 32
+        },
+        {
+          "name": "rulerMode",
+          "type": "ICConstant.ICRulerMeasureMode",
+          "line": 33
+        },
+        {
+          "name": "rulerUnit",
+          "type": "ICConstant.ICRulerUnit",
+          "line": 34
+        },
+        {
+          "name": "sclass",
+          "type": "int",
+          "line": 35
+        },
+        {
+          "name": "sex",
+          "type": "ICConstant.ICSexType",
+          "line": 36
+        },
+        {
+          "name": "stanard",
+          "type": "ICConstant.ICBMIStandard",
+          "line": 37
+        },
+        {
+          "name": "startWeight",
+          "type": "double",
+          "line": 38
+        },
+        {
+          "name": "studentNo",
+          "type": "int",
+          "line": 39
+        },
+        {
+          "name": "targetType",
+          "type": "int",
+          "line": 40
+        },
+        {
+          "name": "targetWeight",
+          "type": "double",
+          "line": 41
+        },
+        {
+          "name": "userId",
+          "type": "long",
+          "line": 42
+        },
+        {
+          "name": "weightDirection",
+          "type": "int",
+          "line": 43
+        },
+        {
+          "name": "weightUnit",
+          "type": "ICConstant.ICWeightUnit",
+          "line": 44
+        },
+        {
+          "name": "height",
+          "type": "int",
+          "line": 45
+        },
+        {
+          "name": "weight",
+          "type": "double",
+          "line": 46
+        },
+        {
+          "name": "age",
+          "type": "int",
+          "line": 47
+        },
+        {
+          "name": "userIndex",
+          "type": "int",
+          "line": 48
+        },
+        {
+          "name": "enableGirth",
+          "type": "boolean",
+          "line": 49
+        }
+      ]
+    }
+  },
+  "java_calculation_components": {
+    "ICAlgorithmManager": {
+      "file": "analysis/jadx/sources/cn/icomon/icdevicemanager/common/ICAlgorithmManager.java",
+      "loaded_native_libraries": [],
+      "native_methods": [],
+      "java_methods": [
+        {
+          "line": 17,
+          "signature": "public static double getBMI(float f, int i) {"
+        },
+        {
+          "line": 21,
+          "signature": "public static ICWeightData calc(ICUserInfo iCUserInfo, ICWeightData iCWeightData) {"
+        },
+        {
+          "line": 137,
+          "signature": "public static ICWeightData calcOther(ICUserInfo iCUserInfo, ICWeightData iCWeightData) {"
+        }
+      ]
+    },
+    "ICBodyFatAlgorithmsImpl": {
+      "file": "analysis/jadx/sources/cn/icomon/icdevicemanager/manager/algorithms/ICBodyFatAlgorithmsImpl.java"
+    },
+    "ICCommon": {
+      "file": "analysis/jadx/sources/cn/icomon/icdevicemanager/common/ICCommon.java",
+      "loaded_native_libraries": [],
+      "native_methods": [],
+      "java_methods": [
+        {
+          "line": 26,
+          "signature": "public static int ConvertShortEndian(int i) {"
+        },
+        {
+          "line": 30,
+          "signature": "public static double ceil(double d) {"
+        },
+        {
+          "line": 34,
+          "signature": "public static int convertHTADC(int i) {"
+        },
+        {
+          "line": 39,
+          "signature": "public static boolean isEqualMac(String str, String str2) {"
+        },
+        {
+          "line": 58,
+          "signature": "public static int ConvertIntEndian(int i) {"
+        },
+        {
+          "line": 62,
+          "signature": "public static String convertArrayToString(List list) {"
+        },
+        {
+          "line": 89,
+          "signature": "public static String convertDictToString(Map map) {"
+        },
+        {
+          "line": 117,
+          "signature": "public static String prettyMacAddr(String str) {"
+        },
+        {
+          "line": 132,
+          "signature": "public static String generateUUID() {"
+        },
+        {
+          "line": 136,
+          "signature": "public static String byte2hex(byte[] bArr) {"
+        },
+        {
+          "line": 152,
+          "signature": "public static byte[] hex2byte(String str) {"
+        },
+        {
+          "line": 166,
+          "signature": "public static Map<String, Object> json2map(JSONObject jSONObject) {"
+        },
+        {
+          "line": 192,
+          "signature": "public static List<Object> json2list(JSONArray jSONArray) {"
+        },
+        {
+          "line": 214,
+          "signature": "public static Integer GetBit(Integer num, Integer num2) {"
+        },
+        {
+          "line": 222,
+          "signature": "public static Integer SetBit(Integer num, Integer num2) {"
+        },
+        {
+          "line": 226,
+          "signature": "public static Integer ClearBit(Integer num, Integer num2) {"
+        },
+        {
+          "line": 230,
+          "signature": "public static double prettyFloatPrecision(double d, int i) {"
+        },
+        {
+          "line": 240,
+          "signature": "public static String randomString(int i) {"
+        },
+        {
+          "line": 249,
+          "signature": "public static double kg2lb(double d, int i) {"
+        },
+        {
+          "line": 253,
+          "signature": "public static ICConstant.ICBFAType getDefaultBFAType() {"
+        },
+        {
+          "line": 257,
+          "signature": "public static ICConstant.ICBFAType getBFAType(int i) {"
+        },
+        {
+          "line": 290,
+          "signature": "public static boolean mkdirs(String str) {"
+        },
+        {
+          "line": 298,
+          "signature": "public static long getTimestamp() {"
+        },
+        {
+          "line": 302,
+          "signature": "public static boolean unzip(String str, String str2) {"
+        },
+        {
+          "line": 341,
+          "signature": "public static boolean delete(String str) {"
+        },
+        {
+          "line": 352,
+          "signature": "public static boolean deleteFile(String str) {"
+        },
+        {
+          "line": 360,
+          "signature": "public static boolean deleteDirectory(String str) {"
+        },
+        {
+          "line": 390,
+          "signature": "public static String byteToString(byte[] bArr) {"
+        },
+        {
+          "line": 407,
+          "signature": "public static int convertInt(String str) {"
+        },
+        {
+          "line": 415,
+          "signature": "public static byte[] md5(byte[] bArr) {"
+        }
+      ]
+    },
+    "IcomonRepositoryImp": {
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/repository/scale/IcomonRepositoryImp.java",
+      "loaded_native_libraries": [],
+      "native_methods": [],
+      "java_methods": [
+        {
+          "line": 205,
+          "signature": "public void onNodeConnectionChanged(ICDevice p0, int p1, ICConstant.ICDeviceConnectState p2) {"
+        },
+        {
+          "line": 209,
+          "signature": "public void onReceiveBattery(ICDevice p0, int p1, Object p2) {"
+        },
+        {
+          "line": 213,
+          "signature": "public void onReceiveBindState_W(ICDevice p0, Integer p1) {"
+        },
+        {
+          "line": 217,
+          "signature": "public void onReceiveCurrentPage(ICDevice p0, Integer p1) {"
+        },
+        {
+          "line": 221,
+          "signature": "public void onReceiveCurrentWifiInfo_W(ICDevice p0, Integer p1, String p2, String p3, Integer p4) {"
+        },
+        {
+          "line": 225,
+          "signature": "public void onReceiveDeviceLightSetting(ICDevice p0, Object p1) {"
+        },
+        {
+          "line": 229,
+          "signature": "public void onReceiveHR(ICDevice p0, int p1) {"
+        },
+        {
+          "line": 233,
+          "signature": "public void onReceiveRSSI(ICDevice p0, int p1) {"
+        },
+        {
+          "line": 237,
+          "signature": "public void onReceiveScanWifiInfo_W(ICDevice p0, String p1, Integer p2, Integer p3) {"
+        },
+        {
+          "line": 241,
+          "signature": "public void onReceiveUserInfo(ICDevice p0, ICUserInfo p1) {"
+        },
+        {
+          "line": 245,
+          "signature": "public void onReceiveUserInfoList(ICDevice p0, List<ICUserInfo> p1) {"
+        },
+        {
+          "line": 283,
+          "signature": "public StateFlow<List<ICScanDeviceInfo>> getIcomonDeviceList() {"
+        },
+        {
+          "line": 288,
+          "signature": "public StateFlow<IcomonDataModel> getWeightInformation() {"
+        },
+        {
+          "line": 293,
+          "signature": "public StateFlow<IcomonDataModel> getKitchenWeightInformation() {"
+        },
+        {
+          "line": 298,
+          "signature": "public Flow<IComonFatDataModel> getOnFatDataCalculated() {"
+        },
+        {
+          "line": 303,
+          "signature": "public Flow<IComonKitchenDataModel> getOnKitchenScaleCalculated() {"
+        },
+        {
+          "line": 307,
+          "signature": "public final StateFlow<Boolean> isInitSuccessFull() {"
+        },
+        {
+          "line": 312,
+          "signature": "public void setup() {"
+        },
+        {
+          "line": 386,
+          "signature": "public void tearDown() {"
+        },
+        {
+          "line": 403,
+          "signature": "public final void onCallBack(ICDevice iCDevice2, ICConstant.ICRemoveDeviceCallBackCode iCRemoveDeviceCallBackCode) {"
+        },
+        {
+          "line": 438,
+          "signature": "private final ICUserInfo getICUserInfo(UserPersonalInfo userPersonalInfo) {"
+        },
+        {
+          "line": 453,
+          "signature": "public void setUser(UserPersonalInfo user) {"
+        },
+        {
+          "line": 476,
+          "signature": "public final void onCallBack(ICConstant.ICSettingCallBackCode iCSettingCallBackCode) {"
+        },
+        {
+          "line": 491,
+          "signature": "public void startScan() {"
+        },
+        {
+          "line": 506,
+          "signature": "public void stopScan() {"
+        },
+        {
+          "line": 514,
+          "signature": "public void setKitchenScaleUnit(ICConstant.ICKitchenScaleUnit unit) {"
+        },
+        {
+          "line": 517,
+          "signature": "public final void onCallBack(ICConstant.ICSettingCallBackCode iCSettingCallBackCode) {"
+        },
+        {
+          "line": 524,
+          "signature": "public void setDeleteTareWeight() {"
+        },
+        {
+          "line": 527,
+          "signature": "public final void onCallBack(ICConstant.ICSettingCallBackCode iCSettingCallBackCode) {"
+        },
+        {
+          "line": 539,
+          "signature": "public void connectToDevice(BluetoothModel device) {"
+        },
+        {
+          "line": 574,
+          "signature": "public final void onCallBack(ICDevice iCDevice2, ICConstant.ICAddDeviceCallBackCode iCAddDeviceCallBackCode) {"
+        },
+        {
+          "line": 588,
+          "signature": "public void calculateKitchenScale(UserPersonalInfo user, BluetoothAdapter adapter, ScanCallback scanCallback, BluetoothScaleDeviceType devic"
+        },
+        {
+          "line": 674,
+          "signature": "public void calculateUserFat(UserPersonalInfo user, BluetoothAdapter adapter, ScanCallback scanCallback, BluetoothScaleDeviceType deviceType"
+        },
+        {
+          "line": 1404,
+          "signature": "private final ICConstant.ICWeightUnit getWeightUnit(UserPersonalInfo userPersonalInfo) {"
+        },
+        {
+          "line": 1420,
+          "signature": "private final ICConstant.ICRulerUnit getRulerUnit(UserPersonalInfo userPersonalInfo) {"
+        },
+        {
+          "line": 1436,
+          "signature": "public final ICConstant.ICSexType getGender(UserPersonalInfo userPersonalInfo) {"
+        },
+        {
+          "line": 1451,
+          "signature": "public void onInitFinish(boolean bSuccess) {"
+        },
+        {
+          "line": 1458,
+          "signature": "public void onBleState(ICConstant.ICBleState state) {"
+        },
+        {
+          "line": 1464,
+          "signature": "public void onDeviceConnectionChanged(ICDevice device, ICConstant.ICDeviceConnectState state) {"
+        },
+        {
+          "line": 1496,
+          "signature": "public final void onCallBack(ICConstant.ICSettingCallBackCode iCSettingCallBackCode) {"
+        },
+        {
+          "line": 1502,
+          "signature": "public final void onCallBack(ICConstant.ICSettingCallBackCode iCSettingCallBackCode) {"
+        },
+        {
+          "line": 1511,
+          "signature": "public final void onCallBack(ICConstant.ICSettingCallBackCode iCSettingCallBackCode) {"
+        },
+        {
+          "line": 1547,
+          "signature": "public void onReceiveKitchenScaleData(ICDevice device, ICKitchenScaleData data) {"
+        },
+        {
+          "line": 1604,
+          "signature": "public void onReceiveKitchenScaleHistoryData(ICDevice p0, List<ICKitchenScaleData> p1) {"
+        },
+        {
+          "line": 1609,
+          "signature": "public void onReceiveKitchenScaleUnitChanged(ICDevice device, ICConstant.ICKitchenScaleUnit unit) {"
+        },
+        {
+          "line": 1616,
+          "signature": "public void onReceiveKitchenScaleCommonFoods(ICDevice p0, List<ICFoodInfo> p1) {"
+        },
+        {
+          "line": 1621,
+          "signature": "public void onReceiveWeightData(ICDevice device, ICWeightData data) {"
+        },
+        {
+          "line": 1654,
+          "signature": "private final String getDebugInfo(ICWeightData iCWeightData) {"
+        },
+        {
+          "line": 1664,
+          "signature": "private final void printWeightData(ICWeightData iCWeightData) {"
+        },
+        {
+          "line": 1669,
+          "signature": "public void onReceiveCoordData(ICDevice device, ICCoordData data) {"
+        },
+        {
+          "line": 1675,
+          "signature": "public void onReceiveRulerData(ICDevice device, ICRulerData data) {"
+        },
+        {
+          "line": 1681,
+          "signature": "public void onReceiveRulerHistoryData(ICDevice device, ICRulerData data) {"
+        },
+        {
+          "line": 1687,
+          "signature": "public void onReceiveWeightCenterData(ICDevice device, ICWeightCenterData data) {"
+        },
+        {
+          "line": 1693,
+          "signature": "public void onReceiveWeightUnitChanged(ICDevice device, ICConstant.ICWeightUnit unit) {"
+        },
+        {
+          "line": 1699,
+          "signature": "public void onReceiveRulerUnitChanged(ICDevice device, ICConstant.ICRulerUnit unit) {"
+        },
+        {
+          "line": 1705,
+          "signature": "public void onReceiveRulerMeasureModeChanged(ICDevice device, ICConstant.ICRulerMeasureMode mode) {"
+        },
+        {
+          "line": 1711,
+          "signature": "public void onReceiveMeasureStepData(ICDevice device, ICConstant.ICMeasureStep step, Object data2) {"
+        },
+        {
+          "line": 1735,
+          "signature": "public void onReceiveWeightHistoryData(ICDevice device, ICWeightHistoryData data) {"
+        },
+        {
+          "line": 1741,
+          "signature": "public void onReceiveSkipData(ICDevice device, ICSkipData data) {"
+        },
+        {
+          "line": 1747,
+          "signature": "public void onReceiveHistorySkipData(ICDevice device, ICSkipData data) {"
+        },
+        {
+          "line": 1753,
+          "signature": "public void onReceiveUpgradePercent(ICDevice device, ICConstant.ICUpgradeStatus status, int percentage) {"
+        },
+        {
+          "line": 1759,
+          "signature": "public void onReceiveDeviceInfo(ICDevice device, ICDeviceInfo icDeviceInfo) {"
+        },
+        {
+          "line": 1765,
+          "signature": "public void onReceiveDebugData(ICDevice device, int i, Object o) {"
+        },
+        {
+          "line": 1771,
+          "signature": "public void onReceiveConfigWifiResult(ICDevice p0, ICConstant.ICConfigWifiResultType p1, Object p2) {"
+        },
+        {
+          "line": 1776,
+          "signature": "public void onScanResult(ICScanDeviceInfo onScanResult) {"
+        }
+      ]
+    },
+    "ScaleCalculateUtils": {
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/utils/ScaleCalculateUtils.java",
+      "loaded_native_libraries": [],
+      "native_methods": [],
+      "java_methods": [
+        {
+          "line": 20,
+          "signature": "public final double CalculateWater(int Gender, int Height, double Weight, int Age) {"
+        },
+        {
+          "line": 42,
+          "signature": "public final float ConvertWeightToKG(float weight) {"
+        },
+        {
+          "line": 46,
+          "signature": "public final float ConvertWeightToLB(float weight) {"
+        },
+        {
+          "line": 53,
+          "signature": "public final int feetToCentimeter(String feetin) {"
+        },
+        {
+          "line": 123,
+          "signature": "public final String centimeterToFeet(String centemeter) {"
+        },
+        {
+          "line": 139,
+          "signature": "public final String CalculateObesityLevel(double BMI) {"
+        },
+        {
+          "line": 155,
+          "signature": "public final String CalculateStandardWeight(int Height, int Gender) {"
+        }
+      ]
+    },
+    "ConvertUtils": {
+      "file": "analysis/jadx/sources/com/nurecausa/drtrustscaleconnect/ConvertUtils.java",
+      "loaded_native_libraries": [],
+      "native_methods": [],
+      "java_methods": [
+        {
+          "line": 32,
+          "signature": "public final String getPRESSED() {"
+        },
+        {
+          "line": 36,
+          "signature": "public final void setPRESSED(String str) {"
+        },
+        {
+          "line": 41,
+          "signature": "public final boolean getSCALE_BACK() {"
+        },
+        {
+          "line": 45,
+          "signature": "public final void setSCALE_BACK(boolean z) {"
+        },
+        {
+          "line": 49,
+          "signature": "public final int getDecimal(String hex) {"
+        },
+        {
+          "line": 61,
+          "signature": "public final byte[] hexToByteData(String hex) {"
+        },
+        {
+          "line": 77,
+          "signature": "public final String bytesToHex(byte[] bytes) {"
+        },
+        {
+          "line": 92,
+          "signature": "public final double kgToLbConverter(double kg) {"
+        },
+        {
+          "line": 96,
+          "signature": "public final double lbToKgConverter(double kg) {"
+        },
+        {
+          "line": 100,
+          "signature": "private final double format(double value) {"
+        },
+        {
+          "line": 109,
+          "signature": "public final int getDayFromTimeStamp(long timeMillis) {"
+        },
+        {
+          "line": 116,
+          "signature": "public final String getDayOfWeekFromDate(Date yourDate) {"
+        },
+        {
+          "line": 141,
+          "signature": "public final int getMonthFromTimeStamp(long timeMillis) {"
+        },
+        {
+          "line": 148,
+          "signature": "public final String getFormattedDateFromMillis(long timeMillis, String dateFormat) {"
+        },
+        {
+          "line": 158,
+          "signature": "public final String getFormattedDateFromDate(Date date, String dateFormat) {"
+        },
+        {
+          "line": 169,
+          "signature": "public final long getTimestampFromDate(Date date) {"
+        },
+        {
+          "line": 176,
+          "signature": "public final Date getDateFromString(String date, String dateFormat) {"
+        },
+        {
+          "line": 184,
+          "signature": "public final boolean checkDatesAreEqual(String startDate, String endDate) {"
+        },
+        {
+          "line": 195,
+          "signature": "public final String getAge(int year, int month, int day) {"
+        },
+        {
+          "line": 214,
+          "signature": "public final int getAgeInt(int year, int month, int day) {"
+        },
+        {
+          "line": 232,
+          "signature": "public final double formatDouble(double value) {"
+        },
+        {
+          "line": 239,
+          "signature": "public final boolean checkIfDatesAreInRange(Date currentDate, Date startCompareDate, Date endCompareDate) {"
+        },
+        {
+          "line": 246,
+          "signature": "public final String getCurrentTime() {"
+        }
+      ]
+    }
+  },
+  "reference_assets": {
+    "welland_8_electrode_spreadsheet": "analysis/algorithms/Welland_Eight-electrode_algorithm_standard.json"
+  }
+}

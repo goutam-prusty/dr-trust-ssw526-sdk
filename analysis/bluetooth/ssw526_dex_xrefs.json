@@ -1,0 +1,129 @@
+{
+  "SSW526": [
+    {
+      "dex": "classes6.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/models/scale/BluetoothScaleDeviceType;",
+      "method": "<clinit>()V",
+      "const_string": "v4, \"SSW526\""
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/repository/scale/IcomonRepositoryImp;",
+      "method": "calculateUserFat(Lcom/nurecausa/drtrustscaleconnect/common/domain/model/response/userdata/UserPersonalInfo; Landroid/bluetooth/BluetoothAdapter; Landroid/bluetooth/le/ScanCallback; Lcom/nurecausa/drtrustscaleconnect/models/scale/BluetoothScaleDeviceType;)V",
+      "const_string": "v5, \"SSW526\""
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/ui/activities/smartScale/SmartScaleMainViewModel;",
+      "method": "scan(Z Lcom/nurecausa/drtrustscaleconnect/models/scale/DeviceDiscoverabilityState; Z Lcom/nurecausa/drtrustscaleconnect/models/scale/DeviceDiscoverabilityState;)V",
+      "const_string": "v8, \"SSW526\""
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/ui/fragments/smartscale/measure/ScaleAutoConnectComponentKt$ScaleAutoConnectComponent$9;",
+      "method": "invoke(Lcom/nurecausa/drtrustscaleconnect/common/domain/model/response/userdata/UserPersonalInfo;)V",
+      "const_string": "v1, \"SSW526\""
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/ui/activities/smartScale/SmartScaleMainViewModel$connectionSubtitleState$1;",
+      "method": "invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;",
+      "const_string": "v3, \"SSW526\""
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/ui/activities/smartScale/SmartScaleMainViewModel$connectionTitleState$1;",
+      "method": "invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;",
+      "const_string": "v3, \"SSW526\""
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/ui/activities/smartScale/SmartScaleMainViewModel$showBottomSheetDialog$1;",
+      "method": "invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;",
+      "const_string": "v6, \"SSW526\""
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/ui/activities/smartScale/SmartScaleMainViewModel$statusIconState$1;",
+      "method": "invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;",
+      "const_string": "v0, \"SSW526\""
+    }
+  ],
+  "SCALE526": [
+    {
+      "dex": "classes6.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/models/scale/BluetoothScaleDeviceType;",
+      "method": "<clinit>()V",
+      "const_string": "v2, \"SCALE526\""
+    }
+  ],
+  "scale_526": [
+    {
+      "dex": "classes6.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/models/scale/BluetoothScaleDeviceType$Companion;",
+      "method": "getDeviceTypeFromDeviceSubtype(Ljava/lang/String;)Lcom/nurecausa/drtrustscaleconnect/models/scale/BluetoothScaleDeviceType;",
+      "const_string": "v0, \"body_composition_scale_526\""
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/ui/activities/deviceManage/DeviceManagementAdapter;",
+      "method": "onBindViewHolder(Lcom/nurecausa/drtrustscaleconnect/ui/activities/deviceManage/DeviceManagementAdapter$Viewholder; I)V",
+      "const_string": "v4, \"body_composition_scale_526\""
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/repository/scale/IcomonRepositoryImp;",
+      "method": "calculateUserFat(Lcom/nurecausa/drtrustscaleconnect/common/domain/model/response/userdata/UserPersonalInfo; Landroid/bluetooth/BluetoothAdapter; Landroid/bluetooth/le/ScanCallback; Lcom/nurecausa/drtrustscaleconnect/models/scale/BluetoothScaleDeviceType;)V",
+      "const_string": "v5, \"body_composition_scale_526\""
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/ui/activities/smartScale/SmartScaleMainViewModel;",
+      "method": "uploadPairedDevice(Lcom/nurecausa/drtrustscaleconnect/models/scale/BluetoothModel; Lcom/nurecausa/drtrustscaleconnect/common/domain/model/response/userdata/UserPersonalInfo;)Lkotlinx/coroutines/flow/Flow;",
+      "const_string": "v0, \"body_composition_scale_526\""
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/utils/BottomSheetEditDeviceDialog;",
+      "method": "onViewCreated(Landroid/view/View; Landroid/os/Bundle;)V",
+      "const_string": "v6, \"body_composition_scale_526\""
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/ui/activities/DeviceWarrantyDetailActivity;",
+      "method": "setUpUi(Lcom/nurecausa/drtrustscaleconnect/models/realm/drTrustWarrantyData;)V",
+      "const_string": "v1, \"body_composition_scale_526\""
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/ui/activities/deviceManage/DeviceDetailActivity;",
+      "method": "setUpUi()V",
+      "const_string": "v3, \"body_composition_scale_526\""
+    }
+  ],
+  "Smart Scale 526": [
+    {
+      "dex": "classes6.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/models/scale/BluetoothScaleDeviceType;",
+      "method": "<clinit>()V",
+      "const_string": "v5, \"DrTrust - Smart Scale 526\""
+    }
+  ],
+  "2f5261f9-14d0-4a09-8793-bb5d477b73a8": [
+    {
+      "dex": "classes6.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/network/ApiInterface$-CC;",
+      "method": "getVisibleProducts$default(Lcom/nurecausa/drtrustscaleconnect/network/ApiInterface; Ljava/lang/String; Lkotlin/coroutines/Continuation; I Ljava/lang/Object;)Ljava/lang/Object;",
+      "const_string": "v1, \"2f5261f9-14d0-4a09-8793-bb5d477b73a8\""
+    }
+  ],
+  "CountGetVisceralFat": [],
+  "STABLE_AND_STARTED_MEASURING_IMPEDANCE": [
+    {
+      "dex": "classes6.dex",
+      "class": "Lcom/nurecausa/drtrustscaleconnect/models/scale/AiFitScaleCommandType;",
+      "method": "<clinit>()V",
+      "const_string": "v1, \"STABLE_AND_STARTED_MEASURING_IMPEDANCE\""
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "http://192.168.1.11:3000/V1.0.0/DEV/app/": [
+    "classes8.dex"
+  ],
+  "http://192.168.1.11:3000/V1.0.0/DEV/app/upload": [
+    "classes8.dex"
+  ],
+  "http://3.38.142.209/": [
+    "classes8.dex"
+  ],
+  "http://3.38.142.209/start_scan": [
+    "classes8.dex"
+  ],
+  "http://3.38.142.209/upload_new_v2": [
+    "classes8.dex"
+  ],
+  "http://api2.crrepa.com/face-detail": [
+    "classes4.dex"
+  ],
+  "http://api2.crrepa.com/faces": [
+    "classes4.dex"
+  ],
+  "http://api2.crrepa.com/v2/upgrade/beta": [
+    "classes4.dex"
+  ],
+  "http://api2.crrepa.com/v2/upgrade/factory": [
+    "classes4.dex"
+  ],
+  "http://dashif.org/guidelines/last-segment-number": [
+    "classes9.dex"
+  ],
+  "http://dashif.org/guidelines/trickmode": [
+    "classes9.dex"
+  ],
+  "http://localhost/": [
+    "classes2.dex"
+  ],
+  "http://ns.adobe.com/xap/1.0/": [
+    "classes9.dex"
+  ],
+  "http://ns.adobe.com/xap/1.0/\u0000": [
+    "classes.dex"
+  ],
+  "http://play.google.com/store/apps/details?id=com.facebook.orca": [
+    "classes4.dex"
+  ],
+  "http://schemas.android.com/apk/res-auto": [
+    "classes9.dex"
+  ],
+  "http://schemas.android.com/apk/res/android": [
+    "classes5.dex",
+    "classes9.dex"
+  ],
+  "http://schemas.microsoft.com/DRM/2007/03/protocols/AcquireLicense": [
+    "classes9.dex"
+  ],
+  "http://www.w3.org/ns/ttml#parameter": [
+    "classes9.dex"
+  ],
+  "https://%s/%s/%s": [
+    "classes8.dex"
+  ],
+  "https://.facebook.com": [
+    "classes4.dex"
+  ],
+  "https://accounts.google.com": [
+    "classes7.dex",
+    "classes8.dex",
+    "classes9.dex"
+  ],
+  "https://accounts.google.com/o/oauth2/revoke?token=": [
+    "classes9.dex"
+  ],
+  "https://aomedia.org/emsg/ID3": [
+    "classes9.dex"
+  ],
+  "https://api-uae.drtrust360.com/": [
+    "classes6.dex",
+    "classes8.dex"
+  ],
+  "https://api.drtrust360.com/": [
+    "classes6.dex",
+    "classes7.dex",
+    "classes8.dex"
+  ],
+  "https://api.openweathermap.org/data/2.5/onecall?lat=": [
+    "classes7.dex"
+  ],
+  "https://app-measurement.com/a": [
+    "classes9.dex"
+  ],
+  "https://cdn.vectorstock.com/i/1000x1000/53/40/user-member-social-net-avatar-profile-icon-vector-22965340.w": [
+    "classes7.dex"
+  ],
+  "https://cyber-society-265.notion.site/Help-Center-cc101619aae64b74a2b7f2ad00215d94": [
+    "classes7.dex"
+  ],
+  "https://cyber-society-265.notion.site/How-does-it-work-680a1889ccb94aeb8fa0a7507eddfa56": [
+    "classes7.dex"
+  ],
+  "https://cyber-society-265.notion.site/Trouble-Shooting-00a3ae3fe51f4d589ec819a84657005e": [
+    "classes7.dex"
+  ],
+  "https://cyber-society-265.notion.site/Trouble-Shooting-1645bf52cdf148a8abe6e123a80596e7": [
+    "classes7.dex"
+  ],
+  "https://developer.android.com/reference/com/google/android/play/core/install/model/InstallErrorCode#": [
+    "classes9.dex"
+  ],
+  "https://developer.android.com/reference/com/google/android/play/core/review/model/ReviewErrorCode.html#": [
+    "classes9.dex"
+  ],
+  "https://developer.apple.com/streaming/emsg-id3": [
+    "classes9.dex"
+  ],
+  "https://developers.facebook.com/docs/android/getting-started": [
+    "classes4.dex"
+  ],
+  "https://developers.facebook.com/docs/android/getting-started#add-app_id": [
+    "classes4.dex"
+  ],
+  "https://developers.facebook.com/docs/android/getting-started#client-token": [
+    "classes4.dex"
+  ],
+  "https://developers.facebook.com/docs/android/getting-started/#client-access-token": [
+    "classes4.dex"
+  ],
+  "https://developers.facebook.com/docs/android/troubleshooting/#faq_267321845055988": [
+    "classes4.dex"
+  ],
+  "https://developers.facebook.com/docs/sharing/android": [
+    "classes4.dex"
+  ],
+  "https://docs.google.com/forms/d/e/1FAIpQLSe8iZ5CIjNSX-47g4I2PEiF7iEahqsyR2ZbmzRvhaMrMpZOjg/viewform?usp=pp_url&entry.1833418624=": [
+    "classes7.dex"
+  ],
+  "https://docs.mongodb.com/realm/sdk/android/install/#customize-dependecies-defined-by-the-realm-gradle-plugin": [
+    "classes3.dex"
+  ],
+  "https://dr-trust-products.s3.ap-south-1.amazonaws.com/dr-trust-usa-healthpal-smart-watch-fitness-tracker-28784677421102.png": [
+    "classes7.dex"
+  ],
+  "https://dr-trust-products.s3.ap-south-1.amazonaws.com/dr_trust_usa+_519_smart_body_fat_and_composition_scale.png": [
+    "classes7.dex"
+  ],
+  "https://dr-trust-products.s3.ap-south-1.amazonaws.com/dr_trust_usa_glucosmart_glucose_meter-9004.png": [
+    "classes7.dex"
+  ],
+  "https://drconsult-pwa.drtrust360.com": [
+    "classes6.dex",
+    "classes7.dex",
+    "classes8.dex"
+  ],
+  "https://drconsult-pwa.drtrust360.com/ghost/": [
+    "classes7.dex"
+  ],
+  "https://drconsult-pwa.drtrust360.com/riskAssessment": [
+    "classes6.dex",
+    "classes7.dex",
+    "classes8.dex"
+  ],
+  "https://drtrust.in/collections/dr-trust-blood-pressure-testing?utm_source=app&utm_medium=banner&utm_campaign=esbp": [
+    "classes7.dex"
+  ],
+  "https://drtrust.in/collections/dr-trust-weighing-scales?utm_source=app&utm_medium=banner&utm_campaign=esscale": [
+    "classes7.dex"
+  ],
+  "https://drtrust.in/collections/glucometer-1?utm_source=app&utm_medium=banner&utm_campaign=esgluco": [
+    "classes7.dex"
+  ],
+  "https://drtrust.in/pages/about-us": [
+    "classes7.dex"
+  ],
+  "https://drtrust.in/products/dr-trust-usa-portable-smart-bluetooth-connect-digital-[%E2%80%A6]r-machine-electrocardiogram-medical-grade-electrotherapy-device?utm_source=app&utm_medium=banner&utm_campaign=esecg": [
+    "classes7.dex"
+  ],
+  "https://drtrust360.com": [
+    "classes6.dex",
+    "classes8.dex"
+  ],
+  "https://drtrust360.page.link": [
+    "classes6.dex"
+  ],
+  "https://drtrust360.page.link/NsMr": [
+    "classes7.dex"
+  ],
+  "https://drtrust360.page.link/X7qX": [
+    "classes7.dex"
+  ],
+  "https://drtrust360.page.link/YaFJ": [
+    "classes7.dex"
+  ],
+  "https://drtrust360.page.link/zekX": [
+    "classes7.dex"
+  ],
+  "https://exoplayer.dev/issues/cleartext-not-permitted": [
+    "classes9.dex"
+  ],
+  "https://exoplayer.dev/issues/player-accessed-on-wrong-thread": [
+    "classes9.dex"
+  ],
+  "https://facebook.com": [
+    "classes4.dex"
+  ],
+  "https://facebook.com/device?user_code=%1$s&qr=1": [
+    "classes4.dex"
+  ],
+  "https://fb.gg/me/community/": [
+    "classes4.dex"
+  ],
+  "https://fb.gg/me/friendfinder/": [
+    "classes4.dex"
+  ],
+  "https://fb.gg/me/media_asset/": [
+    "classes4.dex"
+  ],
+  "https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/%s/settings": [
+    "classes8.dex"
+  ],
+  "https://firebase.google.com/support/guides/disable-analytics": [
+    "classes9.dex"
+  ],
+  "https://firebase.google.com/support/privacy/init-options.": [
+    "classes8.dex"
+  ],
+  "https://firebaseremoteconfig.googleapis.com/v1/projects/%s/namespaces/%s:fetch": [
+    "classes8.dex"
+  ],
+  "https://github.com/Kotlin/kotlinx.coroutines#android": [
+    "classes3.dex"
+  ],
+  "https://github.com/ReactiveX/RxJava/wiki/Error-Handling": [
+    "classes3.dex",
+    "classes7.dex"
+  ],
+  "https://github.com/ReactiveX/RxJava/wiki/Plugins": [
+    "classes3.dex",
+    "classes7.dex"
+  ],
+  "https://github.com/ReactiveX/RxJava/wiki/What": [
+    "classes3.dex",
+    "classes7.dex"
+  ],
+  "https://github.com/realm/realm-core/issues/4111": [
+    "classes3.dex"
+  ],
+  "https://github.com/realm/realm-java/tree/master/examples/rxJavaExample": [
+    "classes3.dex"
+  ],
+  "https://goo.gl/J1sWQy": [
+    "classes9.dex"
+  ],
+  "https://goo.gl/NAOOOI": [
+    "classes9.dex"
+  ],
+  "https://goo.gl/NAOOOI.": [
+    "classes9.dex"
+  ],
+  "https://goo.gle/compose-feedback": [
+    "classes5.dex"
+  ],
+  "https://google.com/search?": [
+    "classes9.dex"
+  ],
+  "https://graph-video.%s": [
+    "classes4.dex"
+  ],
+  "https://graph.%s": [
+    "classes4.dex"
+  ],
+  "https://issuetracker.google.com/issues/116541301": [
+    "classes5.dex"
+  ],
+  "https://issuetracker.google.com/issues/297974033": [
+    "classes.dex"
+  ],
+  "https://issuetracker.google.com/issues/300280216": [
+    "classes.dex"
+  ],
+  "https://issuetracker.google.com/issues/36918154": [
+    "classes3.dex"
+  ],
+  "https://issuetracker.google.com/issues/new?component=413106": [
+    "classes4.dex"
+  ],
+  "https://issuetracker.google.com/issues/new?component=413107&template=1096568": [
+    "classes4.dex"
+  ],
+  "https://issuetracker.google.com/issues/new?component=907884&template=1466542": [
+    "classes5.dex"
+  ],
+  "https://link.drtrust360.com/2Zq9VaU": [
+    "classes7.dex"
+  ],
+  "https://login.live.com": [
+    "classes9.dex"
+  ],
+  "https://login.yahoo.com": [
+    "classes9.dex"
+  ],
+  "https://ocr.drtrust360.com/": [
+    "classes8.dex"
+  ],
+  "https://ocr.drtrust360.com/file_invoke_new": [
+    "classes8.dex"
+  ],
+  "https://ocr.drtrust360.com/start_scan": [
+    "classes8.dex"
+  ],
+  "https://ocr.drtrust360.com/upload_new": [
+    "classes8.dex"
+  ],
+  "https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps": [
+    "classes9.dex"
+  ],
+  "https://play.google.com/store/apps/details?id=com.nurecausa.drtrustscaleconnect": [
+    "classes6.dex",
+    "classes8.dex"
+  ],
+  "https://plus.google.com/": [
+    "classes9.dex"
+  ],
+  "https://privacy.drtrust360.com/": [
+    "classes7.dex"
+  ],
+  "https://privacy.drtrust360.com/uae.html": [
+    "classes7.dex"
+  ],
+  "https://realm.io/docs/java/latest/#rxjava": [
+    "classes3.dex"
+  ],
+  "https://realm.mongodb.com": [
+    "classes3.dex"
+  ],
+  "https://s3.ap-south-1.amazonaws.com/admin-dev.drtrust360.com/static/media/Group+1116600732.png": [
+    "classes7.dex"
+  ],
+  "https://s3.ap-south-1.amazonaws.com/admin-dev.drtrust360.com/static/media/Group+1116601223.png": [
+    "classes7.dex"
+  ],
+  "https://s3.ap-south-1.amazonaws.com/admin-dev.drtrust360.com/static/media/paywall-footer.png": [
+    "classes7.dex"
+  ],
+  "https://s3.ap-south-1.amazonaws.com/admin-dev.drtrust360.com/static/media/pdf_report_paywall.png": [
+    "classes7.dex"
+  ],
+  "https://s3.ap-south-1.amazonaws.com/admin-dev.drtrust360.com/static/media/powered_by_dr_trust.png": [
+    "classes7.dex"
+  ],
+  "https://survey.drtrust360.com/": [
+    "classes6.dex",
+    "classes8.dex"
+  ],
+  "https://survey.drtrust360.com/warrantyExtension.html?&registeredFrom=": [
+    "classes7.dex"
+  ],
+  "https://terms.drtrust360.com/": [
+    "classes7.dex"
+  ],
+  "https://terms.drtrust360.com/uae.html": [
+    "classes7.dex"
+  ],
+  "https://twitter.com": [
+    "classes9.dex"
+  ],
+  "https://www.": [
+    "classes4.dex"
+  ],
+  "https://www.blog.drtrust360.com/ghost/api/v3/": [
+    "classes6.dex",
+    "classes7.dex",
+    "classes8.dex"
+  ],
+  "https://www.drtrust360.com": [
+    "classes7.dex"
+  ],
+  "https://www.example.com": [
+    "classes.dex",
+    "classes7.dex"
+  ],
+  "https://www.facebook.com": [
+    "classes9.dex"
+  ],
+  "https://www.google.com": [
+    "classes9.dex"
+  ],
+  "https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=%s&rdid=%s&bundleid=%s&retry=%s": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/appstate": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/datastoremobile": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/drive": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/drive.appdata": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/drive.apps": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/drive.file": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.activity.read": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.activity.write": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.blood_glucose.read": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.blood_glucose.write": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.blood_pressure.read": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.blood_pressure.write": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.body.read": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.body.write": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.body_temperature.read": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.body_temperature.write": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.heart_rate.read": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.heart_rate.write": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.location.read": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.location.write": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.nutrition.read": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.nutrition.write": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.oxygen_saturation.read": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.oxygen_saturation.write": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.reproductive_health.read": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.reproductive_health.write": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.respiratory_rate.read": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.respiratory_rate.write": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.sleep.read": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/fitness.sleep.write": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/games": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/games.firstparty": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/games_lite": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/plus.login": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/plus.me": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/userinfo.email": [
+    "classes9.dex"
+  ],
+  "https://www.googleapis.com/auth/userinfo.profile": [
+    "classes9.dex"
+  ],
+  "https://www.linkedin.com": [
+    "classes9.dex"
+  ],
+  "https://www.paypal.com": [
+    "classes9.dex"
+  ],
+  "https://x": [
+    "classes9.dex"
+  ],
+  "https://youtrack.jetbrains.com/issue/KT-46465": [
+    "classes3.dex"
+  ],
+  "https://youtrack.jetbrains.com/issue/KT-55980": [
+    "classes3.dex"
+  ]
+}

@@ -53,9 +53,11 @@ try {
         Write-Host "`n[4/6] Skipping JADX/Apktool decompilation (-SkipDecompile)." -ForegroundColor Yellow
     }
 
-    Write-Host "`n[5/6] Running DEX cross-reference analysis..." -ForegroundColor Yellow
+    Write-Host "`n[5/6] Running DEX cross-reference analysis & structured inventories..." -ForegroundColor Yellow
     python (Join-Path $RepoRoot 'tools\apk-analysis\analyze_dex_details.py')
     if ($LASTEXITCODE -ne 0) { throw "analyze_dex_details.py failed" }
+    python (Join-Path $RepoRoot 'tools\apk-analysis\generate_inventories.py')
+    if ($LASTEXITCODE -ne 0) { throw "generate_inventories.py failed" }
 
     Write-Host "`n[6/6] Checking attached Android device (non-blocking)..." -ForegroundColor Yellow
     $ErrorActionPreference = 'Continue'

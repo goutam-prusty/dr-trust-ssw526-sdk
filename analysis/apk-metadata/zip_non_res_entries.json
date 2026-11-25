@@ -1,0 +1,3992 @@
+[
+  {
+    "name": "AndroidManifest.xml",
+    "size": 77464,
+    "compressed_size": 11772
+  },
+  {
+    "name": "DebugProbesKt.bin",
+    "size": 1738,
+    "compressed_size": 782
+  },
+  {
+    "name": "META-INF/androidx/constraintlayout/constraintlayout-core/LICENSE.txt",
+    "size": 10175,
+    "compressed_size": 3563
+  },
+  {
+    "name": "META-INF/androidx.activity_activity-compose.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.activity_activity-ktx.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.activity_activity.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.annotation_annotation-experimental.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.appcompat_appcompat-resources.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.appcompat_appcompat.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.arch.core_core-runtime.version",
+    "size": 67,
+    "compressed_size": 61
+  },
+  {
+    "name": "META-INF/androidx.asynclayoutinflater_asynclayoutinflater.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.autofill_autofill.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.browser_browser.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.camera_camera-camera2.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.camera_camera-core.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.camera_camera-extensions.version",
+    "size": 14,
+    "compressed_size": 14
+  },
+  {
+    "name": "META-INF/androidx.camera_camera-lifecycle.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.camera_camera-view.version",
+    "size": 14,
+    "compressed_size": 14
+  },
+  {
+    "name": "META-INF/androidx.cardview_cardview.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.animation_animation-core.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.animation_animation.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.foundation_foundation-layout.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.foundation_foundation.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.material3_material3.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.material_material-icons-core.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.material_material-icons-extended.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.material_material-ripple.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.material_material.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.runtime_runtime-livedata.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.runtime_runtime-saveable.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.runtime_runtime.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.ui_ui-geometry.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.ui_ui-graphics.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.ui_ui-text.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.ui_ui-tooling-preview.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.ui_ui-unit.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.ui_ui-util.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.compose.ui_ui.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.constraintlayout_constraintlayout.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.coordinatorlayout_coordinatorlayout.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.core_core-ktx.version",
+    "size": 7,
+    "compressed_size": 7
+  },
+  {
+    "name": "META-INF/androidx.core_core.version",
+    "size": 7,
+    "compressed_size": 7
+  },
+  {
+    "name": "META-INF/androidx.cursoradapter_cursoradapter.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.customview_customview-poolingcontainer.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.customview_customview.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.databinding_baseAdapters.version",
+    "size": 5,
+    "compressed_size": 5
+  },
+  {
+    "name": "META-INF/androidx.databinding_databindingKtx.version",
+    "size": 5,
+    "compressed_size": 5
+  },
+  {
+    "name": "META-INF/androidx.databinding_library.version",
+    "size": 5,
+    "compressed_size": 5
+  },
+  {
+    "name": "META-INF/androidx.databinding_viewbinding.version",
+    "size": 5,
+    "compressed_size": 5
+  },
+  {
+    "name": "META-INF/androidx.datastore_datastore-preferences.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.datastore_datastore.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.documentfile_documentfile.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.drawerlayout_drawerlayout.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.dynamicanimation_dynamicanimation.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.emoji2_emoji2-views-helper.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.emoji2_emoji2.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.exifinterface_exifinterface.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.fragment_fragment-ktx.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.fragment_fragment.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.graphics_graphics-shapes.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.hilt_hilt-navigation-compose.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.hilt_hilt-navigation-fragment.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.hilt_hilt-navigation.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.hilt_hilt-work.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.interpolator_interpolator.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.legacy_legacy-support-core-ui.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.legacy_legacy-support-core-utils.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.legacy_legacy-support-v4.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.lifecycle_lifecycle-extensions.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.lifecycle_lifecycle-livedata-core-ktx.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.lifecycle_lifecycle-livedata-core.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.lifecycle_lifecycle-livedata-ktx.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.lifecycle_lifecycle-livedata.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.lifecycle_lifecycle-process.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.lifecycle_lifecycle-runtime-ktx.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.lifecycle_lifecycle-runtime.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.lifecycle_lifecycle-service.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.lifecycle_lifecycle-viewmodel-compose.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.lifecycle_lifecycle-viewmodel-ktx.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.lifecycle_lifecycle-viewmodel.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.loader_loader.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.localbroadcastmanager_localbroadcastmanager.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.media_media.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.navigation_navigation-common-ktx.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.navigation_navigation-common.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.navigation_navigation-compose.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.navigation_navigation-fragment-ktx.version",
+    "size": 13,
+    "compressed_size": 13
+  },
+  {
+    "name": "META-INF/androidx.navigation_navigation-fragment.version",
+    "size": 13,
+    "compressed_size": 13
+  },
+  {
+    "name": "META-INF/androidx.navigation_navigation-runtime-ktx.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.navigation_navigation-runtime.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.navigation_navigation-ui-ktx.version",
+    "size": 13,
+    "compressed_size": 13
+  },
+  {
+    "name": "META-INF/androidx.navigation_navigation-ui.version",
+    "size": 13,
+    "compressed_size": 13
+  },
+  {
+    "name": "META-INF/androidx.paging_paging-common.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.paging_paging-compose.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.paging_paging-runtime.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.print_print.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.profileinstaller_profileinstaller.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.recyclerview_recyclerview.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.room_room-ktx.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.room_room-runtime.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.room_room-rxjava2.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.savedstate_savedstate-ktx.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.savedstate_savedstate.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.slidingpanelayout_slidingpanelayout.version",
+    "size": 13,
+    "compressed_size": 13
+  },
+  {
+    "name": "META-INF/androidx.sqlite_sqlite-framework.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.sqlite_sqlite.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.startup_startup-runtime.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.swiperefreshlayout_swiperefreshlayout.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.tracing_tracing.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.transition_transition.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.vectordrawable_vectordrawable-animated.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.vectordrawable_vectordrawable.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.versionedparcelable_versionedparcelable.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.viewpager2_viewpager2.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.viewpager_viewpager.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.window.extensions.core_core.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.window_window.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.work_work-runtime-ktx.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/androidx.work_work-runtime.version",
+    "size": 6,
+    "compressed_size": 6
+  },
+  {
+    "name": "META-INF/com/android/build/gradle/app-metadata.properties",
+    "size": 56,
+    "compressed_size": 51
+  },
+  {
+    "name": "META-INF/com.google.android.material_material.version",
+    "size": 7,
+    "compressed_size": 7
+  },
+  {
+    "name": "META-INF/com.google.dagger_dagger-lint-aar.version",
+    "size": 7,
+    "compressed_size": 7
+  },
+  {
+    "name": "META-INF/com.google.dagger_dagger.version",
+    "size": 7,
+    "compressed_size": 7
+  },
+  {
+    "name": "META-INF/com.google.dagger_hilt-android.version",
+    "size": 7,
+    "compressed_size": 7
+  },
+  {
+    "name": "META-INF/com.google.dagger_hilt-core.version",
+    "size": 7,
+    "compressed_size": 7
+  },
+  {
+    "name": "META-INF/kotlinx_coroutines_android.version",
+    "size": 5,
+    "compressed_size": 5
+  },
+  {
+    "name": "META-INF/kotlinx_coroutines_core.version",
+    "size": 5,
+    "compressed_size": 5
+  },
+  {
+    "name": "META-INF/kotlinx_coroutines_play_services.version",
+    "size": 5,
+    "compressed_size": 5
+  },
+  {
+    "name": "META-INF/services/io.grpc.LoadBalancerProvider",
+    "size": 106,
+    "compressed_size": 77
+  },
+  {
+    "name": "META-INF/services/io.grpc.ManagedChannelProvider",
+    "size": 37,
+    "compressed_size": 37
+  },
+  {
+    "name": "META-INF/services/io.grpc.NameResolverProvider",
+    "size": 41,
+    "compressed_size": 41
+  },
+  {
+    "name": "META-INF/services/kotlin.reflect.jvm.internal.impl.builtins.BuiltInsLoader",
+    "size": 90,
+    "compressed_size": 72
+  },
+  {
+    "name": "META-INF/services/kotlin.reflect.jvm.internal.impl.resolve.ExternalOverridabilityCondition",
+    "size": 235,
+    "compressed_size": 99
+  },
+  {
+    "name": "META-INF/services/kotlinx.coroutines.CoroutineExceptionHandler",
+    "size": 54,
+    "compressed_size": 50
+  },
+  {
+    "name": "META-INF/services/kotlinx.coroutines.internal.MainDispatcherFactory",
+    "size": 52,
+    "compressed_size": 49
+  },
+  {
+    "name": "META-INF/version-control-info.textproto",
+    "size": 120,
+    "compressed_size": 117
+  },
+  {
+    "name": "META-INF/versions/9/OSGI-INF/MANIFEST.MF",
+    "size": 145,
+    "compressed_size": 129
+  },
+  {
+    "name": "androidsupportmultidexversion.txt",
+    "size": 53,
+    "compressed_size": 53
+  },
+  {
+    "name": "app-update-ktx.properties",
+    "size": 64,
+    "compressed_size": 45
+  },
+  {
+    "name": "app-update.properties",
+    "size": 56,
+    "compressed_size": 40
+  },
+  {
+    "name": "assets/10class_ocr_3.tflite",
+    "size": 14207328,
+    "compressed_size": 14207328
+  },
+  {
+    "name": "assets/Welland Eight-electrode algorithm standard.xlsx",
+    "size": 20929,
+    "compressed_size": 17974
+  },
+  {
+    "name": "assets/dexopt/baseline.prof",
+    "size": 13466,
+    "compressed_size": 13466
+  },
+  {
+    "name": "assets/dexopt/baseline.profm",
+    "size": 831,
+    "compressed_size": 831
+  },
+  {
+    "name": "assets/scanner_8class_with_metadata.tflite",
+    "size": 3610827,
+    "compressed_size": 3610827
+  },
+  {
+    "name": "assets/shaders/blit_vertex_shader.glsl",
+    "size": 808,
+    "compressed_size": 472
+  },
+  {
+    "name": "assets/shaders/copy_external_fragment_shader.glsl",
+    "size": 815,
+    "compressed_size": 498
+  },
+  {
+    "name": "assets/store_lottie.json",
+    "size": 182677,
+    "compressed_size": 122749
+  },
+  {
+    "name": "assets/tflite_label_map.txt",
+    "size": 41,
+    "compressed_size": 40
+  },
+  {
+    "name": "billing-ktx.properties",
+    "size": 58,
+    "compressed_size": 41
+  },
+  {
+    "name": "billing.properties",
+    "size": 50,
+    "compressed_size": 37
+  },
+  {
+    "name": "classes.dex",
+    "size": 25942580,
+    "compressed_size": 25942580
+  },
+  {
+    "name": "classes10.dex",
+    "size": 736388,
+    "compressed_size": 736388
+  },
+  {
+    "name": "classes11.dex",
+    "size": 3492,
+    "compressed_size": 3492
+  },
+  {
+    "name": "classes2.dex",
+    "size": 1681796,
+    "compressed_size": 1681796
+  },
+  {
+    "name": "classes3.dex",
+    "size": 9630236,
+    "compressed_size": 9630236
+  },
+  {
+    "name": "classes4.dex",
+    "size": 10291536,
+    "compressed_size": 10291536
+  },
+  {
+    "name": "classes5.dex",
+    "size": 15959580,
+    "compressed_size": 15959580
+  },
+  {
+    "name": "classes6.dex",
+    "size": 5285364,
+    "compressed_size": 5285364
+  },
+  {
+    "name": "classes7.dex",
+    "size": 11657528,
+    "compressed_size": 11657528
+  },
+  {
+    "name": "classes8.dex",
+    "size": 7704576,
+    "compressed_size": 7704576
+  },
+  {
+    "name": "classes9.dex",
+    "size": 8123148,
+    "compressed_size": 8123148
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_255",
+    "size": 145,
+    "compressed_size": 63
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_27",
+    "size": 102,
+    "compressed_size": 51
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_30",
+    "size": 97,
+    "compressed_size": 49
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_31",
+    "size": 238,
+    "compressed_size": 139
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_34",
+    "size": 193,
+    "compressed_size": 104
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_350",
+    "size": 86,
+    "compressed_size": 42
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_351",
+    "size": 202,
+    "compressed_size": 86
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_352",
+    "size": 113,
+    "compressed_size": 65
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_358",
+    "size": 273,
+    "compressed_size": 122
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_359",
+    "size": 205,
+    "compressed_size": 81
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_36",
+    "size": 133,
+    "compressed_size": 59
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_372",
+    "size": 189,
+    "compressed_size": 73
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_373",
+    "size": 159,
+    "compressed_size": 74
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_375",
+    "size": 113,
+    "compressed_size": 59
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_380",
+    "size": 328,
+    "compressed_size": 141
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_381",
+    "size": 280,
+    "compressed_size": 117
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_385",
+    "size": 234,
+    "compressed_size": 86
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_39",
+    "size": 207,
+    "compressed_size": 92
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_43",
+    "size": 934,
+    "compressed_size": 270
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_44",
+    "size": 364,
+    "compressed_size": 154
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_49",
+    "size": 12125,
+    "compressed_size": 1172
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_505",
+    "size": 93,
+    "compressed_size": 50
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_506",
+    "size": 93,
+    "compressed_size": 44
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_52",
+    "size": 215,
+    "compressed_size": 113
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_54",
+    "size": 435,
+    "compressed_size": 228
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_55",
+    "size": 119,
+    "compressed_size": 77
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_58",
+    "size": 93,
+    "compressed_size": 44
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_595",
+    "size": 312,
+    "compressed_size": 167
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_61",
+    "size": 215,
+    "compressed_size": 87
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_62",
+    "size": 379,
+    "compressed_size": 128
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_63",
+    "size": 86,
+    "compressed_size": 42
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_64",
+    "size": 152,
+    "compressed_size": 78
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_66",
+    "size": 86,
+    "compressed_size": 42
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_675",
+    "size": 96,
+    "compressed_size": 51
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_676",
+    "size": 90,
+    "compressed_size": 50
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_679",
+    "size": 96,
+    "compressed_size": 51
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_7",
+    "size": 645,
+    "compressed_size": 248
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_81",
+    "size": 228,
+    "compressed_size": 86
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_84",
+    "size": 199,
+    "compressed_size": 82
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_855",
+    "size": 105,
+    "compressed_size": 50
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_856",
+    "size": 163,
+    "compressed_size": 63
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_90",
+    "size": 179,
+    "compressed_size": 98
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_91",
+    "size": 1768,
+    "compressed_size": 412
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_94",
+    "size": 181,
+    "compressed_size": 80
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_95",
+    "size": 94,
+    "compressed_size": 51
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_971",
+    "size": 96,
+    "compressed_size": 52
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_972",
+    "size": 109,
+    "compressed_size": 60
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsProto_995",
+    "size": 353,
+    "compressed_size": 117
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_800",
+    "size": 315,
+    "compressed_size": 111
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_808",
+    "size": 294,
+    "compressed_size": 96
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_870",
+    "size": 343,
+    "compressed_size": 144
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_878",
+    "size": 300,
+    "compressed_size": 103
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_881",
+    "size": 311,
+    "compressed_size": 110
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_882",
+    "size": 897,
+    "compressed_size": 363
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_883",
+    "size": 522,
+    "compressed_size": 193
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_888",
+    "size": 292,
+    "compressed_size": 96
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_979",
+    "size": 313,
+    "compressed_size": 113
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AC",
+    "size": 328,
+    "compressed_size": 148
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AD",
+    "size": 486,
+    "compressed_size": 210
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AE",
+    "size": 668,
+    "compressed_size": 294
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AF",
+    "size": 463,
+    "compressed_size": 189
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AG",
+    "size": 774,
+    "compressed_size": 343
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AI",
+    "size": 743,
+    "compressed_size": 338
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AL",
+    "size": 790,
+    "compressed_size": 343
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AM",
+    "size": 715,
+    "compressed_size": 333
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AO",
+    "size": 348,
+    "compressed_size": 148
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AR",
+    "size": 8246,
+    "compressed_size": 1606
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AS",
+    "size": 712,
+    "compressed_size": 321
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AT",
+    "size": 1902,
+    "compressed_size": 625
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AU",
+    "size": 1956,
+    "compressed_size": 713
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AW",
+    "size": 464,
+    "compressed_size": 219
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AX",
+    "size": 701,
+    "compressed_size": 331
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AZ",
+    "size": 1017,
+    "compressed_size": 340
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BA",
+    "size": 995,
+    "compressed_size": 373
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BB",
+    "size": 916,
+    "compressed_size": 409
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BD",
+    "size": 2118,
+    "compressed_size": 953
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BE",
+    "size": 863,
+    "compressed_size": 379
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BF",
+    "size": 443,
+    "compressed_size": 202
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BG",
+    "size": 1456,
+    "compressed_size": 386
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BH",
+    "size": 558,
+    "compressed_size": 268
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BI",
+    "size": 367,
+    "compressed_size": 150
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BJ",
+    "size": 411,
+    "compressed_size": 197
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BL",
+    "size": 386,
+    "compressed_size": 177
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BM",
+    "size": 692,
+    "compressed_size": 311
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BN",
+    "size": 383,
+    "compressed_size": 180
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BO",
+    "size": 696,
+    "compressed_size": 331
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BQ",
+    "size": 396,
+    "compressed_size": 178
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BR",
+    "size": 1610,
+    "compressed_size": 541
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BS",
+    "size": 963,
+    "compressed_size": 441
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BT",
+    "size": 615,
+    "compressed_size": 233
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BW",
+    "size": 816,
+    "compressed_size": 367
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BY",
+    "size": 1246,
+    "compressed_size": 531
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BZ",
+    "size": 475,
+    "compressed_size": 212
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CA",
+    "size": 976,
+    "compressed_size": 361
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CC",
+    "size": 839,
+    "compressed_size": 410
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CD",
+    "size": 519,
+    "compressed_size": 210
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CF",
+    "size": 366,
+    "compressed_size": 158
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CG",
+    "size": 471,
+    "compressed_size": 219
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CH",
+    "size": 703,
+    "compressed_size": 295
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CI",
+    "size": 501,
+    "compressed_size": 218
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CK",
+    "size": 328,
+    "compressed_size": 138
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CL",
+    "size": 2052,
+    "compressed_size": 520
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CM",
+    "size": 455,
+    "compressed_size": 196
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CN",
+    "size": 7821,
+    "compressed_size": 1440
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CO",
+    "size": 965,
+    "compressed_size": 358
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CR",
+    "size": 631,
+    "compressed_size": 309
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CU",
+    "size": 622,
+    "compressed_size": 271
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CV",
+    "size": 438,
+    "compressed_size": 207
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CW",
+    "size": 561,
+    "compressed_size": 278
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CX",
+    "size": 857,
+    "compressed_size": 425
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CY",
+    "size": 423,
+    "compressed_size": 201
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CZ",
+    "size": 782,
+    "compressed_size": 320
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_DE",
+    "size": 3130,
+    "compressed_size": 1152
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_DJ",
+    "size": 346,
+    "compressed_size": 149
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_DK",
+    "size": 413,
+    "compressed_size": 154
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_DM",
+    "size": 737,
+    "compressed_size": 334
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_DO",
+    "size": 991,
+    "compressed_size": 427
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_DZ",
+    "size": 678,
+    "compressed_size": 280
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_EC",
+    "size": 760,
+    "compressed_size": 296
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_EE",
+    "size": 1041,
+    "compressed_size": 446
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_EG",
+    "size": 628,
+    "compressed_size": 292
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_EH",
+    "size": 402,
+    "compressed_size": 189
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ER",
+    "size": 383,
+    "compressed_size": 179
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ES",
+    "size": 853,
+    "compressed_size": 331
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ET",
+    "size": 1018,
+    "compressed_size": 458
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_FI",
+    "size": 1351,
+    "compressed_size": 520
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_FJ",
+    "size": 483,
+    "compressed_size": 229
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_FK",
+    "size": 270,
+    "compressed_size": 86
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_FM",
+    "size": 466,
+    "compressed_size": 185
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_FO",
+    "size": 443,
+    "compressed_size": 229
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_FR",
+    "size": 842,
+    "compressed_size": 328
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GA",
+    "size": 588,
+    "compressed_size": 229
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GB",
+    "size": 2882,
+    "compressed_size": 1183
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GD",
+    "size": 799,
+    "compressed_size": 366
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GE",
+    "size": 897,
+    "compressed_size": 377
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GF",
+    "size": 522,
+    "compressed_size": 227
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GG",
+    "size": 675,
+    "compressed_size": 330
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GH",
+    "size": 792,
+    "compressed_size": 306
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GI",
+    "size": 370,
+    "compressed_size": 167
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GL",
+    "size": 398,
+    "compressed_size": 185
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GM",
+    "size": 426,
+    "compressed_size": 201
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GN",
+    "size": 491,
+    "compressed_size": 217
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GP",
+    "size": 570,
+    "compressed_size": 250
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GQ",
+    "size": 469,
+    "compressed_size": 215
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GR",
+    "size": 1059,
+    "compressed_size": 461
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GT",
+    "size": 432,
+    "compressed_size": 194
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GU",
+    "size": 1071,
+    "compressed_size": 384
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GW",
+    "size": 405,
+    "compressed_size": 182
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GY",
+    "size": 486,
+    "compressed_size": 234
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_HK",
+    "size": 1423,
+    "compressed_size": 618
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_HN",
+    "size": 735,
+    "compressed_size": 333
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_HR",
+    "size": 938,
+    "compressed_size": 358
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_HT",
+    "size": 401,
+    "compressed_size": 194
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_HU",
+    "size": 723,
+    "compressed_size": 301
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ID",
+    "size": 2057,
+    "compressed_size": 652
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IE",
+    "size": 1308,
+    "compressed_size": 510
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IL",
+    "size": 1163,
+    "compressed_size": 513
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IM",
+    "size": 620,
+    "compressed_size": 311
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IN",
+    "size": 8838,
+    "compressed_size": 1856
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IO",
+    "size": 297,
+    "compressed_size": 110
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IQ",
+    "size": 531,
+    "compressed_size": 234
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IR",
+    "size": 1077,
+    "compressed_size": 456
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IS",
+    "size": 868,
+    "compressed_size": 417
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IT",
+    "size": 2376,
+    "compressed_size": 737
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_JE",
+    "size": 781,
+    "compressed_size": 361
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_JM",
+    "size": 991,
+    "compressed_size": 443
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_JO",
+    "size": 1113,
+    "compressed_size": 508
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_JP",
+    "size": 7970,
+    "compressed_size": 1387
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KE",
+    "size": 653,
+    "compressed_size": 306
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KG",
+    "size": 834,
+    "compressed_size": 378
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KH",
+    "size": 759,
+    "compressed_size": 339
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KI",
+    "size": 524,
+    "compressed_size": 238
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KM",
+    "size": 344,
+    "compressed_size": 142
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KN",
+    "size": 716,
+    "compressed_size": 330
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KP",
+    "size": 564,
+    "compressed_size": 254
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KR",
+    "size": 2022,
+    "compressed_size": 650
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KW",
+    "size": 724,
+    "compressed_size": 345
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KY",
+    "size": 882,
+    "compressed_size": 402
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KZ",
+    "size": 937,
+    "compressed_size": 373
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LA",
+    "size": 616,
+    "compressed_size": 275
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LB",
+    "size": 621,
+    "compressed_size": 274
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LC",
+    "size": 774,
+    "compressed_size": 354
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LI",
+    "size": 854,
+    "compressed_size": 387
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LK",
+    "size": 523,
+    "compressed_size": 243
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LR",
+    "size": 566,
+    "compressed_size": 238
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LS",
+    "size": 342,
+    "compressed_size": 142
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LT",
+    "size": 646,
+    "compressed_size": 296
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LU",
+    "size": 1384,
+    "compressed_size": 484
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LV",
+    "size": 375,
+    "compressed_size": 163
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LY",
+    "size": 533,
+    "compressed_size": 244
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MA",
+    "size": 880,
+    "compressed_size": 395
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MC",
+    "size": 768,
+    "compressed_size": 256
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MD",
+    "size": 580,
+    "compressed_size": 267
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ME",
+    "size": 597,
+    "compressed_size": 290
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MF",
+    "size": 407,
+    "compressed_size": 191
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MG",
+    "size": 451,
+    "compressed_size": 223
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MH",
+    "size": 381,
+    "compressed_size": 175
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MK",
+    "size": 806,
+    "compressed_size": 380
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ML",
+    "size": 603,
+    "compressed_size": 263
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MM",
+    "size": 2157,
+    "compressed_size": 849
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MN",
+    "size": 824,
+    "compressed_size": 345
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MO",
+    "size": 504,
+    "compressed_size": 232
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MP",
+    "size": 841,
+    "compressed_size": 332
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MQ",
+    "size": 547,
+    "compressed_size": 244
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MR",
+    "size": 388,
+    "compressed_size": 173
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MS",
+    "size": 684,
+    "compressed_size": 311
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MT",
+    "size": 576,
+    "compressed_size": 278
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MU",
+    "size": 690,
+    "compressed_size": 329
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MV",
+    "size": 559,
+    "compressed_size": 270
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MW",
+    "size": 511,
+    "compressed_size": 213
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MX",
+    "size": 2233,
+    "compressed_size": 544
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MY",
+    "size": 1411,
+    "compressed_size": 609
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MZ",
+    "size": 439,
+    "compressed_size": 199
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NA",
+    "size": 909,
+    "compressed_size": 390
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NC",
+    "size": 459,
+    "compressed_size": 194
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NE",
+    "size": 519,
+    "compressed_size": 235
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NF",
+    "size": 407,
+    "compressed_size": 187
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NG",
+    "size": 1029,
+    "compressed_size": 405
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NI",
+    "size": 422,
+    "compressed_size": 197
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NL",
+    "size": 1574,
+    "compressed_size": 532
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NO",
+    "size": 680,
+    "compressed_size": 308
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NP",
+    "size": 817,
+    "compressed_size": 328
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NR",
+    "size": 345,
+    "compressed_size": 146
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NU",
+    "size": 327,
+    "compressed_size": 132
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NZ",
+    "size": 1095,
+    "compressed_size": 492
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_OM",
+    "size": 539,
+    "compressed_size": 253
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PA",
+    "size": 999,
+    "compressed_size": 455
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PE",
+    "size": 736,
+    "compressed_size": 340
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PF",
+    "size": 552,
+    "compressed_size": 226
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PG",
+    "size": 548,
+    "compressed_size": 264
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PH",
+    "size": 1194,
+    "compressed_size": 517
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PK",
+    "size": 1840,
+    "compressed_size": 632
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PL",
+    "size": 1204,
+    "compressed_size": 457
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PM",
+    "size": 455,
+    "compressed_size": 206
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PR",
+    "size": 651,
+    "compressed_size": 266
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PS",
+    "size": 547,
+    "compressed_size": 245
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PT",
+    "size": 721,
+    "compressed_size": 347
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PW",
+    "size": 441,
+    "compressed_size": 206
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PY",
+    "size": 1234,
+    "compressed_size": 514
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_QA",
+    "size": 488,
+    "compressed_size": 228
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_RE",
+    "size": 568,
+    "compressed_size": 282
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_RO",
+    "size": 711,
+    "compressed_size": 321
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_RS",
+    "size": 738,
+    "compressed_size": 343
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_RU",
+    "size": 2062,
+    "compressed_size": 590
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_RW",
+    "size": 513,
+    "compressed_size": 205
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SA",
+    "size": 705,
+    "compressed_size": 289
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SB",
+    "size": 522,
+    "compressed_size": 251
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SC",
+    "size": 408,
+    "compressed_size": 198
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SD",
+    "size": 360,
+    "compressed_size": 169
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SE",
+    "size": 2957,
+    "compressed_size": 822
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SG",
+    "size": 983,
+    "compressed_size": 348
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SH",
+    "size": 324,
+    "compressed_size": 150
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SI",
+    "size": 784,
+    "compressed_size": 366
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SJ",
+    "size": 521,
+    "compressed_size": 235
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SK",
+    "size": 1319,
+    "compressed_size": 439
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SL",
+    "size": 384,
+    "compressed_size": 184
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SM",
+    "size": 599,
+    "compressed_size": 245
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SN",
+    "size": 594,
+    "compressed_size": 276
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SO",
+    "size": 789,
+    "compressed_size": 341
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SR",
+    "size": 477,
+    "compressed_size": 217
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SS",
+    "size": 345,
+    "compressed_size": 147
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ST",
+    "size": 339,
+    "compressed_size": 146
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SV",
+    "size": 582,
+    "compressed_size": 248
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SX",
+    "size": 705,
+    "compressed_size": 322
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SY",
+    "size": 496,
+    "compressed_size": 228
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SZ",
+    "size": 456,
+    "compressed_size": 194
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TA",
+    "size": 246,
+    "compressed_size": 72
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TC",
+    "size": 746,
+    "compressed_size": 334
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TD",
+    "size": 388,
+    "compressed_size": 180
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TG",
+    "size": 377,
+    "compressed_size": 172
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TH",
+    "size": 633,
+    "compressed_size": 293
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TJ",
+    "size": 629,
+    "compressed_size": 283
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TK",
+    "size": 300,
+    "compressed_size": 113
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TL",
+    "size": 456,
+    "compressed_size": 201
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TM",
+    "size": 547,
+    "compressed_size": 239
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TN",
+    "size": 464,
+    "compressed_size": 228
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TO",
+    "size": 593,
+    "compressed_size": 268
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TR",
+    "size": 1353,
+    "compressed_size": 466
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TT",
+    "size": 838,
+    "compressed_size": 365
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TV",
+    "size": 411,
+    "compressed_size": 163
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TW",
+    "size": 1376,
+    "compressed_size": 580
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TZ",
+    "size": 590,
+    "compressed_size": 258
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_UA",
+    "size": 952,
+    "compressed_size": 388
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_UG",
+    "size": 667,
+    "compressed_size": 308
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_US",
+    "size": 2276,
+    "compressed_size": 621
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_UY",
+    "size": 632,
+    "compressed_size": 291
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_UZ",
+    "size": 1897,
+    "compressed_size": 813
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_VA",
+    "size": 712,
+    "compressed_size": 334
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_VC",
+    "size": 780,
+    "compressed_size": 342
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_VE",
+    "size": 492,
+    "compressed_size": 238
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_VG",
+    "size": 795,
+    "compressed_size": 347
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_VI",
+    "size": 927,
+    "compressed_size": 350
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_VN",
+    "size": 1337,
+    "compressed_size": 439
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_VU",
+    "size": 474,
+    "compressed_size": 237
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_WF",
+    "size": 454,
+    "compressed_size": 203
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_WS",
+    "size": 498,
+    "compressed_size": 232
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_XK",
+    "size": 520,
+    "compressed_size": 222
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_YE",
+    "size": 504,
+    "compressed_size": 234
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_YT",
+    "size": 395,
+    "compressed_size": 183
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ZA",
+    "size": 1129,
+    "compressed_size": 490
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ZM",
+    "size": 580,
+    "compressed_size": 225
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ZW",
+    "size": 1985,
+    "compressed_size": 834
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AC",
+    "size": 213,
+    "compressed_size": 71
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AD",
+    "size": 207,
+    "compressed_size": 69
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AE",
+    "size": 256,
+    "compressed_size": 113
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AF",
+    "size": 288,
+    "compressed_size": 120
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AG",
+    "size": 238,
+    "compressed_size": 98
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AI",
+    "size": 225,
+    "compressed_size": 93
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AL",
+    "size": 391,
+    "compressed_size": 200
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AM",
+    "size": 277,
+    "compressed_size": 124
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AO",
+    "size": 204,
+    "compressed_size": 68
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AR",
+    "size": 386,
+    "compressed_size": 187
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AS",
+    "size": 253,
+    "compressed_size": 117
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AT",
+    "size": 286,
+    "compressed_size": 127
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AU",
+    "size": 552,
+    "compressed_size": 273
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AW",
+    "size": 232,
+    "compressed_size": 100
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AX",
+    "size": 228,
+    "compressed_size": 93
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_AZ",
+    "size": 302,
+    "compressed_size": 124
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BA",
+    "size": 333,
+    "compressed_size": 167
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BB",
+    "size": 232,
+    "compressed_size": 98
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BD",
+    "size": 437,
+    "compressed_size": 226
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BE",
+    "size": 543,
+    "compressed_size": 286
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BF",
+    "size": 193,
+    "compressed_size": 62
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BG",
+    "size": 280,
+    "compressed_size": 121
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BH",
+    "size": 387,
+    "compressed_size": 199
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BI",
+    "size": 324,
+    "compressed_size": 166
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BJ",
+    "size": 270,
+    "compressed_size": 128
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BL",
+    "size": 184,
+    "compressed_size": 57
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BM",
+    "size": 225,
+    "compressed_size": 93
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BN",
+    "size": 204,
+    "compressed_size": 68
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BO",
+    "size": 251,
+    "compressed_size": 112
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BQ",
+    "size": 226,
+    "compressed_size": 91
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BR",
+    "size": 762,
+    "compressed_size": 390
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BS",
+    "size": 215,
+    "compressed_size": 80
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BT",
+    "size": 251,
+    "compressed_size": 115
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BW",
+    "size": 307,
+    "compressed_size": 148
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BY",
+    "size": 270,
+    "compressed_size": 122
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_BZ",
+    "size": 212,
+    "compressed_size": 70
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CA",
+    "size": 363,
+    "compressed_size": 171
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CC",
+    "size": 207,
+    "compressed_size": 70
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CD",
+    "size": 303,
+    "compressed_size": 128
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CF",
+    "size": 234,
+    "compressed_size": 94
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CG",
+    "size": 205,
+    "compressed_size": 82
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CH",
+    "size": 520,
+    "compressed_size": 258
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CI",
+    "size": 283,
+    "compressed_size": 118
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CK",
+    "size": 204,
+    "compressed_size": 68
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CL",
+    "size": 1069,
+    "compressed_size": 460
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CM",
+    "size": 289,
+    "compressed_size": 116
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CN",
+    "size": 301,
+    "compressed_size": 131
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CO",
+    "size": 359,
+    "compressed_size": 173
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CR",
+    "size": 450,
+    "compressed_size": 234
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CU",
+    "size": 280,
+    "compressed_size": 142
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CV",
+    "size": 204,
+    "compressed_size": 68
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CW",
+    "size": 226,
+    "compressed_size": 91
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CX",
+    "size": 207,
+    "compressed_size": 70
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CY",
+    "size": 259,
+    "compressed_size": 113
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_CZ",
+    "size": 328,
+    "compressed_size": 156
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_DE",
+    "size": 293,
+    "compressed_size": 147
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_DJ",
+    "size": 193,
+    "compressed_size": 62
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_DK",
+    "size": 309,
+    "compressed_size": 158
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_DM",
+    "size": 234,
+    "compressed_size": 85
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_DO",
+    "size": 221,
+    "compressed_size": 84
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_DZ",
+    "size": 278,
+    "compressed_size": 125
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_EC",
+    "size": 237,
+    "compressed_size": 81
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_EE",
+    "size": 1775,
+    "compressed_size": 766
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_EG",
+    "size": 298,
+    "compressed_size": 131
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_EH",
+    "size": 221,
+    "compressed_size": 73
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_ER",
+    "size": 349,
+    "compressed_size": 155
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_ES",
+    "size": 705,
+    "compressed_size": 329
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_ET",
+    "size": 254,
+    "compressed_size": 97
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_FI",
+    "size": 275,
+    "compressed_size": 133
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_FJ",
+    "size": 318,
+    "compressed_size": 166
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_FK",
+    "size": 201,
+    "compressed_size": 75
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_FM",
+    "size": 238,
+    "compressed_size": 99
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_FO",
+    "size": 241,
+    "compressed_size": 106
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_FR",
+    "size": 650,
+    "compressed_size": 313
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GA",
+    "size": 240,
+    "compressed_size": 95
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GB",
+    "size": 661,
+    "compressed_size": 332
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GD",
+    "size": 225,
+    "compressed_size": 93
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GE",
+    "size": 325,
+    "compressed_size": 133
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GF",
+    "size": 196,
+    "compressed_size": 63
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GG",
+    "size": 285,
+    "compressed_size": 141
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GH",
+    "size": 326,
+    "compressed_size": 136
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GI",
+    "size": 531,
+    "compressed_size": 246
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GL",
+    "size": 192,
+    "compressed_size": 60
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GM",
+    "size": 236,
+    "compressed_size": 75
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GN",
+    "size": 236,
+    "compressed_size": 99
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GP",
+    "size": 196,
+    "compressed_size": 63
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GR",
+    "size": 340,
+    "compressed_size": 172
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GT",
+    "size": 291,
+    "compressed_size": 130
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GU",
+    "size": 206,
+    "compressed_size": 74
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GW",
+    "size": 204,
+    "compressed_size": 68
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_GY",
+    "size": 322,
+    "compressed_size": 164
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_HK",
+    "size": 561,
+    "compressed_size": 272
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_HN",
+    "size": 255,
+    "compressed_size": 106
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_HR",
+    "size": 402,
+    "compressed_size": 191
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_HT",
+    "size": 267,
+    "compressed_size": 113
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_HU",
+    "size": 397,
+    "compressed_size": 206
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_ID",
+    "size": 314,
+    "compressed_size": 152
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_IE",
+    "size": 391,
+    "compressed_size": 194
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_IL",
+    "size": 324,
+    "compressed_size": 150
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_IM",
+    "size": 281,
+    "compressed_size": 136
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_IN",
+    "size": 1605,
+    "compressed_size": 736
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_IQ",
+    "size": 336,
+    "compressed_size": 142
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_IR",
+    "size": 584,
+    "compressed_size": 283
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_IS",
+    "size": 376,
+    "compressed_size": 195
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_IT",
+    "size": 604,
+    "compressed_size": 279
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_JE",
+    "size": 327,
+    "compressed_size": 164
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_JM",
+    "size": 252,
+    "compressed_size": 109
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_JO",
+    "size": 341,
+    "compressed_size": 164
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_JP",
+    "size": 219,
+    "compressed_size": 99
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_KE",
+    "size": 728,
+    "compressed_size": 337
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_KG",
+    "size": 253,
+    "compressed_size": 105
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_KH",
+    "size": 283,
+    "compressed_size": 120
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_KI",
+    "size": 289,
+    "compressed_size": 136
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_KM",
+    "size": 193,
+    "compressed_size": 62
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_KN",
+    "size": 234,
+    "compressed_size": 85
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_KP",
+    "size": 216,
+    "compressed_size": 74
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_KR",
+    "size": 403,
+    "compressed_size": 215
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_KW",
+    "size": 244,
+    "compressed_size": 116
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_KY",
+    "size": 206,
+    "compressed_size": 74
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_KZ",
+    "size": 319,
+    "compressed_size": 133
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_LA",
+    "size": 204,
+    "compressed_size": 68
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_LB",
+    "size": 237,
+    "compressed_size": 81
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_LC",
+    "size": 219,
+    "compressed_size": 79
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_LI",
+    "size": 268,
+    "compressed_size": 118
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_LK",
+    "size": 389,
+    "compressed_size": 189
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_LR",
+    "size": 301,
+    "compressed_size": 128
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_LS",
+    "size": 204,
+    "compressed_size": 68
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_LT",
+    "size": 367,
+    "compressed_size": 157
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_LU",
+    "size": 280,
+    "compressed_size": 139
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_LV",
+    "size": 380,
+    "compressed_size": 197
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_LY",
+    "size": 204,
+    "compressed_size": 68
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MA",
+    "size": 221,
+    "compressed_size": 73
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MC",
+    "size": 227,
+    "compressed_size": 81
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MD",
+    "size": 356,
+    "compressed_size": 175
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_ME",
+    "size": 342,
+    "compressed_size": 170
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MF",
+    "size": 196,
+    "compressed_size": 63
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MG",
+    "size": 230,
+    "compressed_size": 74
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MH",
+    "size": 192,
+    "compressed_size": 60
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MK",
+    "size": 305,
+    "compressed_size": 141
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_ML",
+    "size": 595,
+    "compressed_size": 298
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MM",
+    "size": 192,
+    "compressed_size": 60
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MN",
+    "size": 207,
+    "compressed_size": 69
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MO",
+    "size": 192,
+    "compressed_size": 60
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MP",
+    "size": 206,
+    "compressed_size": 74
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MQ",
+    "size": 224,
+    "compressed_size": 74
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MR",
+    "size": 193,
+    "compressed_size": 62
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MS",
+    "size": 226,
+    "compressed_size": 91
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MT",
+    "size": 245,
+    "compressed_size": 109
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MU",
+    "size": 255,
+    "compressed_size": 113
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MV",
+    "size": 278,
+    "compressed_size": 134
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MW",
+    "size": 283,
+    "compressed_size": 120
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MX",
+    "size": 325,
+    "compressed_size": 163
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MY",
+    "size": 512,
+    "compressed_size": 269
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_MZ",
+    "size": 257,
+    "compressed_size": 104
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_NA",
+    "size": 245,
+    "compressed_size": 106
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_NC",
+    "size": 341,
+    "compressed_size": 180
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_NE",
+    "size": 386,
+    "compressed_size": 175
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_NF",
+    "size": 222,
+    "compressed_size": 74
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_NG",
+    "size": 255,
+    "compressed_size": 106
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_NI",
+    "size": 298,
+    "compressed_size": 149
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_NL",
+    "size": 385,
+    "compressed_size": 197
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_NO",
+    "size": 317,
+    "compressed_size": 162
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_NP",
+    "size": 272,
+    "compressed_size": 127
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_NR",
+    "size": 214,
+    "compressed_size": 84
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_NU",
+    "size": 213,
+    "compressed_size": 87
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_NZ",
+    "size": 351,
+    "compressed_size": 173
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_OM",
+    "size": 286,
+    "compressed_size": 146
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_PA",
+    "size": 203,
+    "compressed_size": 79
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_PE",
+    "size": 222,
+    "compressed_size": 74
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_PF",
+    "size": 196,
+    "compressed_size": 63
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_PG",
+    "size": 294,
+    "compressed_size": 128
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_PH",
+    "size": 216,
+    "compressed_size": 74
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_PK",
+    "size": 266,
+    "compressed_size": 118
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_PL",
+    "size": 321,
+    "compressed_size": 162
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_PM",
+    "size": 239,
+    "compressed_size": 106
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_PR",
+    "size": 206,
+    "compressed_size": 74
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_PS",
+    "size": 256,
+    "compressed_size": 123
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_PT",
+    "size": 405,
+    "compressed_size": 210
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_PW",
+    "size": 192,
+    "compressed_size": 60
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_PY",
+    "size": 212,
+    "compressed_size": 83
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_QA",
+    "size": 236,
+    "compressed_size": 105
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_RE",
+    "size": 224,
+    "compressed_size": 74
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_RO",
+    "size": 424,
+    "compressed_size": 219
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_RS",
+    "size": 258,
+    "compressed_size": 101
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_RU",
+    "size": 239,
+    "compressed_size": 84
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_RW",
+    "size": 237,
+    "compressed_size": 117
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SA",
+    "size": 412,
+    "compressed_size": 223
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SB",
+    "size": 296,
+    "compressed_size": 151
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SC",
+    "size": 305,
+    "compressed_size": 164
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SD",
+    "size": 192,
+    "compressed_size": 60
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SE",
+    "size": 559,
+    "compressed_size": 283
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SG",
+    "size": 313,
+    "compressed_size": 160
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SH",
+    "size": 256,
+    "compressed_size": 111
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SI",
+    "size": 358,
+    "compressed_size": 177
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SJ",
+    "size": 204,
+    "compressed_size": 68
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SK",
+    "size": 302,
+    "compressed_size": 145
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SL",
+    "size": 280,
+    "compressed_size": 119
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SM",
+    "size": 204,
+    "compressed_size": 68
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SN",
+    "size": 418,
+    "compressed_size": 202
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SO",
+    "size": 225,
+    "compressed_size": 84
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SR",
+    "size": 212,
+    "compressed_size": 76
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SS",
+    "size": 192,
+    "compressed_size": 60
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_ST",
+    "size": 192,
+    "compressed_size": 60
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SV",
+    "size": 328,
+    "compressed_size": 172
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SX",
+    "size": 206,
+    "compressed_size": 74
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SY",
+    "size": 204,
+    "compressed_size": 68
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_SZ",
+    "size": 192,
+    "compressed_size": 60
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_TC",
+    "size": 219,
+    "compressed_size": 79
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_TD",
+    "size": 193,
+    "compressed_size": 62
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_TG",
+    "size": 254,
+    "compressed_size": 103
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_TH",
+    "size": 855,
+    "compressed_size": 408
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_TJ",
+    "size": 225,
+    "compressed_size": 75
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_TL",
+    "size": 228,
+    "compressed_size": 104
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_TM",
+    "size": 198,
+    "compressed_size": 70
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_TN",
+    "size": 204,
+    "compressed_size": 68
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_TO",
+    "size": 231,
+    "compressed_size": 77
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_TR",
+    "size": 1028,
+    "compressed_size": 492
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_TT",
+    "size": 215,
+    "compressed_size": 82
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_TV",
+    "size": 201,
+    "compressed_size": 75
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_TW",
+    "size": 355,
+    "compressed_size": 197
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_TZ",
+    "size": 281,
+    "compressed_size": 123
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_UA",
+    "size": 383,
+    "compressed_size": 196
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_UG",
+    "size": 192,
+    "compressed_size": 60
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_US",
+    "size": 795,
+    "compressed_size": 406
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_UY",
+    "size": 268,
+    "compressed_size": 135
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_UZ",
+    "size": 323,
+    "compressed_size": 127
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_VA",
+    "size": 207,
+    "compressed_size": 69
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_VC",
+    "size": 219,
+    "compressed_size": 79
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_VE",
+    "size": 228,
+    "compressed_size": 78
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_VG",
+    "size": 219,
+    "compressed_size": 79
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_VI",
+    "size": 206,
+    "compressed_size": 74
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_VN",
+    "size": 204,
+    "compressed_size": 68
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_VU",
+    "size": 192,
+    "compressed_size": 60
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_WF",
+    "size": 196,
+    "compressed_size": 63
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_WS",
+    "size": 268,
+    "compressed_size": 120
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_XK",
+    "size": 225,
+    "compressed_size": 75
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_YE",
+    "size": 207,
+    "compressed_size": 69
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_YT",
+    "size": 212,
+    "compressed_size": 70
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_ZA",
+    "size": 444,
+    "compressed_size": 227
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_ZM",
+    "size": 219,
+    "compressed_size": 74
+  },
+  {
+    "name": "com/google/i18n/phonenumbers/data/ShortNumberMetadataProto_ZW",
+    "size": 358,
+    "compressed_size": 170
+  },
+  {
+    "name": "core-common.properties",
+    "size": 58,
+    "compressed_size": 41
+  },
+  {
+    "name": "firebase-abt.properties",
+    "size": 62,
+    "compressed_size": 44
+  },
+  {
+    "name": "firebase-analytics.properties",
+    "size": 74,
+    "compressed_size": 50
+  },
+  {
+    "name": "firebase-annotations.properties",
+    "size": 78,
+    "compressed_size": 51
+  },
+  {
+    "name": "firebase-auth-interop.properties",
+    "size": 80,
+    "compressed_size": 51
+  },
+  {
+    "name": "firebase-common-ktx.properties",
+    "size": 76,
+    "compressed_size": 51
+  },
+  {
+    "name": "firebase-common.properties",
+    "size": 68,
+    "compressed_size": 47
+  },
+  {
+    "name": "firebase-components.properties",
+    "size": 76,
+    "compressed_size": 50
+  },
+  {
+    "name": "firebase-config.properties",
+    "size": 68,
+    "compressed_size": 47
+  },
+  {
+    "name": "firebase-crashlytics.properties",
+    "size": 78,
+    "compressed_size": 52
+  },
+  {
+    "name": "firebase-datatransport.properties",
+    "size": 82,
+    "compressed_size": 54
+  },
+  {
+    "name": "firebase-dynamic-links-ktx.properties",
+    "size": 90,
+    "compressed_size": 58
+  },
+  {
+    "name": "firebase-dynamic-links.properties",
+    "size": 82,
+    "compressed_size": 54
+  },
+  {
+    "name": "firebase-encoders-json.properties",
+    "size": 82,
+    "compressed_size": 53
+  },
+  {
+    "name": "firebase-encoders-proto.properties",
+    "size": 84,
+    "compressed_size": 54
+  },
+  {
+    "name": "firebase-encoders.properties",
+    "size": 72,
+    "compressed_size": 48
+  },
+  {
+    "name": "firebase-iid-interop.properties",
+    "size": 78,
+    "compressed_size": 52
+  },
+  {
+    "name": "firebase-inappmessaging-display.properties",
+    "size": 100,
+    "compressed_size": 63
+  },
+  {
+    "name": "firebase-inappmessaging.properties",
+    "size": 84,
+    "compressed_size": 55
+  },
+  {
+    "name": "firebase-installations-interop.properties",
+    "size": 98,
+    "compressed_size": 60
+  },
+  {
+    "name": "firebase-installations.properties",
+    "size": 82,
+    "compressed_size": 53
+  },
+  {
+    "name": "firebase-measurement-connector.properties",
+    "size": 98,
+    "compressed_size": 61
+  },
+  {
+    "name": "firebase-messaging.properties",
+    "size": 74,
+    "compressed_size": 50
+  },
+  {
+    "name": "google/protobuf/any.proto",
+    "size": 5909,
+    "compressed_size": 2533
+  },
+  {
+    "name": "google/protobuf/api.proto",
+    "size": 7734,
+    "compressed_size": 2915
+  },
+  {
+    "name": "google/protobuf/duration.proto",
+    "size": 4895,
+    "compressed_size": 2058
+  },
+  {
+    "name": "google/protobuf/empty.proto",
+    "size": 2363,
+    "compressed_size": 1206
+  },
+  {
+    "name": "google/protobuf/field_mask.proto",
+    "size": 8185,
+    "compressed_size": 3124
+  },
+  {
+    "name": "google/protobuf/source_context.proto",
+    "size": 2341,
+    "compressed_size": 1194
+  },
+  {
+    "name": "google/protobuf/struct.proto",
+    "size": 3779,
+    "compressed_size": 1671
+  },
+  {
+    "name": "google/protobuf/timestamp.proto",
+    "size": 6459,
+    "compressed_size": 2817
+  },
+  {
+    "name": "google/protobuf/type.proto",
+    "size": 6126,
+    "compressed_size": 2325
+  },
+  {
+    "name": "google/protobuf/wrappers.proto",
+    "size": 4042,
+    "compressed_size": 1545
+  },
+  {
+    "name": "image.properties",
+    "size": 58,
+    "compressed_size": 41
+  },
+  {
+    "name": "kotlin/annotation/annotation.kotlin_builtins",
+    "size": 928,
+    "compressed_size": 561
+  },
+  {
+    "name": "kotlin/collections/collections.kotlin_builtins",
+    "size": 3685,
+    "compressed_size": 1521
+  },
+  {
+    "name": "kotlin/coroutines/coroutines.kotlin_builtins",
+    "size": 200,
+    "compressed_size": 157
+  },
+  {
+    "name": "kotlin/internal/internal.kotlin_builtins",
+    "size": 646,
+    "compressed_size": 394
+  },
+  {
+    "name": "kotlin/kotlin.kotlin_builtins",
+    "size": 18661,
+    "compressed_size": 5257
+  },
+  {
+    "name": "kotlin/ranges/ranges.kotlin_builtins",
+    "size": 3399,
+    "compressed_size": 1292
+  },
+  {
+    "name": "kotlin/reflect/reflect.kotlin_builtins",
+    "size": 2426,
+    "compressed_size": 1286
+  },
+  {
+    "name": "kotlin-tooling-metadata.json",
+    "size": 624,
+    "compressed_size": 281
+  },
+  {
+    "name": "okhttp3/internal/publicsuffix/NOTICE",
+    "size": 218,
+    "compressed_size": 149
+  },
+  {
+    "name": "okhttp3/internal/publicsuffix/publicsuffixes.gz",
+    "size": 37730,
+    "compressed_size": 37730
+  },
+  {
+    "name": "org/joda/time/format/messages.properties",
+    "size": 650,
+    "compressed_size": 174
+  },
+  {
+    "name": "org/joda/time/format/messages_bg.properties",
+    "size": 1153,
+    "compressed_size": 243
+  },
+  {
+    "name": "org/joda/time/format/messages_cs.properties",
+    "size": 1139,
+    "compressed_size": 292
+  },
+  {
+    "name": "org/joda/time/format/messages_da.properties",
+    "size": 663,
+    "compressed_size": 193
+  },
+  {
+    "name": "org/joda/time/format/messages_de.properties",
+    "size": 660,
+    "compressed_size": 191
+  },
+  {
+    "name": "org/joda/time/format/messages_en.properties",
+    "size": 0,
+    "compressed_size": 0
+  },
+  {
+    "name": "org/joda/time/format/messages_es.properties",
+    "size": 665,
+    "compressed_size": 194
+  },
+  {
+    "name": "org/joda/time/format/messages_fr.properties",
+    "size": 670,
+    "compressed_size": 191
+  },
+  {
+    "name": "org/joda/time/format/messages_it.properties",
+    "size": 650,
+    "compressed_size": 189
+  },
+  {
+    "name": "org/joda/time/format/messages_ja.properties",
+    "size": 658,
+    "compressed_size": 179
+  },
+  {
+    "name": "org/joda/time/format/messages_kk.properties",
+    "size": 1097,
+    "compressed_size": 231
+  },
+  {
+    "name": "org/joda/time/format/messages_nl.properties",
+    "size": 649,
+    "compressed_size": 182
+  },
+  {
+    "name": "org/joda/time/format/messages_no.properties",
+    "size": 665,
+    "compressed_size": 194
+  },
+  {
+    "name": "org/joda/time/format/messages_pl.properties",
+    "size": 1172,
+    "compressed_size": 315
+  },
+  {
+    "name": "org/joda/time/format/messages_pt.properties",
+    "size": 652,
+    "compressed_size": 191
+  },
+  {
+    "name": "org/joda/time/format/messages_ru.properties",
+    "size": 2095,
+    "compressed_size": 375
+  },
+  {
+    "name": "org/joda/time/format/messages_tr.properties",
+    "size": 651,
+    "compressed_size": 180
+  },
+  {
+    "name": "org/joda/time/format/messages_uk.properties",
+    "size": 1863,
+    "compressed_size": 351
+  },
+  {
+    "name": "play-services-ads-identifier.properties",
+    "size": 94,
+    "compressed_size": 59
+  },
+  {
+    "name": "play-services-auth-api-phone.properties",
+    "size": 94,
+    "compressed_size": 60
+  },
+  {
+    "name": "play-services-auth-base.properties",
+    "size": 84,
+    "compressed_size": 55
+  },
+  {
+    "name": "play-services-auth.properties",
+    "size": 74,
+    "compressed_size": 50
+  },
+  {
+    "name": "play-services-base.properties",
+    "size": 74,
+    "compressed_size": 50
+  },
+  {
+    "name": "play-services-basement.properties",
+    "size": 82,
+    "compressed_size": 53
+  },
+  {
+    "name": "play-services-cloud-messaging.properties",
+    "size": 96,
+    "compressed_size": 61
+  },
+  {
+    "name": "play-services-fido.properties",
+    "size": 74,
+    "compressed_size": 50
+  },
+  {
+    "name": "play-services-fitness.properties",
+    "size": 80,
+    "compressed_size": 51
+  },
+  {
+    "name": "play-services-location.properties",
+    "size": 82,
+    "compressed_size": 53
+  },
+  {
+    "name": "play-services-measurement-api.properties",
+    "size": 96,
+    "compressed_size": 60
+  },
+  {
+    "name": "play-services-measurement-base.properties",
+    "size": 98,
+    "compressed_size": 61
+  },
+  {
+    "name": "play-services-measurement-impl.properties",
+    "size": 98,
+    "compressed_size": 61
+  },
+  {
+    "name": "play-services-measurement-sdk-api.properties",
+    "size": 104,
+    "compressed_size": 64
+  },
+  {
+    "name": "play-services-measurement-sdk.properties",
+    "size": 96,
+    "compressed_size": 60
+  },
+  {
+    "name": "play-services-measurement.properties",
+    "size": 88,
+    "compressed_size": 56
+  },
+  {
+    "name": "play-services-places-placereport.properties",
+    "size": 102,
+    "compressed_size": 56
+  },
+  {
+    "name": "play-services-stats.properties",
+    "size": 76,
+    "compressed_size": 51
+  },
+  {
+    "name": "play-services-tasks.properties",
+    "size": 76,
+    "compressed_size": 51
+  },
+  {
+    "name": "protolite-well-known-types.properties",
+    "size": 90,
+    "compressed_size": 58
+  },
+  {
+    "name": "resources.arsc",
+    "size": 2012660,
+    "compressed_size": 2012660
+  },
+  {
+    "name": "review-ktx.properties",
+    "size": 56,
+    "compressed_size": 40
+  },
+  {
+    "name": "review.properties",
+    "size": 48,
+    "compressed_size": 36
+  },
+  {
+    "name": "transport-api.properties",
+    "size": 62,
+    "compressed_size": 44
+  },
+  {
+    "name": "transport-backend-cct.properties",
+    "size": 78,
+    "compressed_size": 52
+  },
+  {
+    "name": "transport-runtime.properties",
+    "size": 70,
+    "compressed_size": 48
+  },
+  {
+    "name": "stamp-cert-sha256",
+    "size": 32,
+    "compressed_size": 35
+  },
+  {
+    "name": "META-INF/BNDLTOOL.SF",
+    "size": 389851,
+    "compressed_size": 142927
+  },
+  {
+    "name": "META-INF/BNDLTOOL.RSA",
+    "size": 2180,
+    "compressed_size": 1897
+  },
+  {
+    "name": "META-INF/MANIFEST.MF",
+    "size": 389724,
+    "compressed_size": 135247
+  }
+]
