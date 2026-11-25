@@ -1,0 +1,1526 @@
+=========================================
+FILE: libICBodyFatAlgorithms.so
+=========================================
+libICBodyFatAlgorithms.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, BuildID[sha1]=ebb768883d0925e11f41107c3cd6cbaa3f9fc6d7, stripped
+--- ELF HEADER ---
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           AArch64
+  Version:                           0x1
+  Entry point address:               0x0
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          688992 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         9
+  Size of section headers:           64 (bytes)
+  Number of section headers:         29
+  Section header string table index: 28
+--- PROGRAM HEADERS ---
+
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 9 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  PHDR           0x000040 0x0000000000000040 0x0000000000000040 0x0001f8 0x0001f8 R   0x8
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x0a3980 0x0a3980 R E 0x4000
+  LOAD           0x0a3980 0x00000000000a7980 0x00000000000a7980 0x0046e0 0x005680 RW  0x4000
+  LOAD           0x0a8060 0x00000000000b0060 0x00000000000b0060 0x000058 0x000b30 RW  0x4000
+  DYNAMIC        0x0a7410 0x00000000000ab410 0x00000000000ab410 0x0001d0 0x0001d0 RW  0x8
+  GNU_RELRO      0x0a3980 0x00000000000a7980 0x00000000000a7980 0x0046e0 0x005680 R   0x1
+  GNU_EH_FRAME   0x0247e8 0x00000000000247e8 0x00000000000247e8 0x0021b4 0x0021b4 R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0
+  NOTE           0x000238 0x0000000000000238 0x0000000000000238 0x0000bc 0x0000bc R   0x4
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     
+   01     .note.android.ident .note.gnu.build-id .dynsym .gnu.version .gnu.version_r .gnu.hash .hash .dynstr .rela.dyn .rela.plt .rodata .gcc_except_table .eh_frame_hdr .eh_frame .text __lcxx_override .plt 
+   02     .data.rel.ro .fini_array .init_array .dynamic .got .got.plt .relro_padding 
+   03     .data .bss 
+   04     .dynamic 
+   05     .data.rel.ro .fini_array .init_array .dynamic .got .got.plt .relro_padding 
+   06     .eh_frame_hdr 
+   07     
+   08     .note.android.ident .note.gnu.build-id 
+--- DYNAMIC SECTION ---
+
+Dynamic section at offset 0xa7410 contains 29 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [liblog.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so]
+ 0x000000000000000e (SONAME)             Library soname: [libICBodyFatAlgorithms.so]
+ 0x000000000000001e (FLAGS)              BIND_NOW
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW
+ 0x0000000000000007 (RELA)               0x12a50
+ 0x0000000000000008 (RELASZ)             40536 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000006ffffff9 (RELACOUNT)          1208
+ 0x0000000000000017 (JMPREL)             0x1c8a8
+ 0x0000000000000002 (PLTRELSZ)           7104 (bytes)
+ 0x0000000000000003 (PLTGOT)             0xab708
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000006 (SYMTAB)             0x2f8
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000005 (STRTAB)             0x99c0
+ 0x000000000000000a (STRSZ)              37006 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0x6320
+ 0x0000000000000004 (HASH)               0x7c40
+ 0x0000000000000019 (INIT_ARRAY)         0xab400
+ 0x000000000000001b (INIT_ARRAYSZ)       16 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0xab3f0
+ 0x000000000000001c (FINI_ARRAYSZ)       16 (bytes)
+ 0x000000006ffffff0 (VERSYM)             0x5b60
+ 0x000000006ffffffe (VERNEED)            0x62c0
+ 0x000000006fffffff (VERNEEDNUM)         3
+ 0x0000000000000000 (NULL)               0x0
+--- SECTION HEADERS ---
+There are 29 section headers, starting at offset 0xa8360:
+
+Section Headers:
+  [Nr] Name              Type            Address          Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            0000000000000000 000000 000000 00      0   0  0
+  [ 1] .note.android.ident NOTE            0000000000000238 000238 000098 00   A  0   0  4
+  [ 2] .note.gnu.build-id NOTE            00000000000002d0 0002d0 000024 00   A  0   0  4
+  [ 3] .dynsym           DYNSYM          00000000000002f8 0002f8 005868 18   A  8   1  8
+  [ 4] .gnu.version      VERSYM          0000000000005b60 005b60 00075e 02   A  3   0  2
+  [ 5] .gnu.version_r    VERNEED         00000000000062c0 0062c0 000060 00   A  8   3  4
+  [ 6] .gnu.hash         GNU_HASH        0000000000006320 006320 001920 00   A  3   0  8
+  [ 7] .hash             HASH            0000000000007c40 007c40 001d80 04   A  3   0  4
+  [ 8] .dynstr           STRTAB          00000000000099c0 0099c0 00908e 00   A  0   0  1
+  [ 9] .rela.dyn         RELA            0000000000012a50 012a50 009e58 18   A  3   0  8
+  [10] .rela.plt         RELA            000000000001c8a8 01c8a8 001bc0 18  AI  3  23  8
+  [11] .rodata           PROGBITS        000000000001e470 01e470 004e7c 00 AMSo  0   0 16
+  [12] .gcc_except_table PROGBITS        00000000000232ec 0232ec 0014fc 00   A  0   0  4
+  [13] .eh_frame_hdr     PROGBITS        00000000000247e8 0247e8 0021b4 00   A  0   0  4
+  [14] .eh_frame         PROGBITS        00000000000269a0 0269a0 00c47c 00   A  0   0  8
+  [15] .text             PROGBITS        0000000000032e20 032e20 06f7b4 00  AX  0   0 16
+  [16] __lcxx_override   PROGBITS        00000000000a25d4 0a25d4 00010c 00  AX  0   0  4
+  [17] .plt              PROGBITS        00000000000a26e0 0a26e0 0012a0 00  AX  0   0 16
+  [18] .data.rel.ro      PROGBITS        00000000000a7980 0a3980 003a70 00  WA  0   0  8
+  [19] .fini_array       FINI_ARRAY      00000000000ab3f0 0a73f0 000010 00  WA  0   0  8
+  [20] .init_array       INIT_ARRAY      00000000000ab400 0a7400 000010 00  WA  0   0  8
+  [21] .dynamic          DYNAMIC         00000000000ab410 0a7410 0001d0 10  WA  8   0  8
+  [22] .got              PROGBITS        00000000000ab5e0 0a75e0 000128 00  WA  0   0  8
+  [23] .got.plt          PROGBITS        00000000000ab708 0a7708 000958 00  WA  0   0  8
+  [24] .relro_padding    NOBITS          00000000000ac060 0a8060 000fa0 00  WA  0   0  1
+  [25] .data             PROGBITS        00000000000b0060 0a8060 000058 00  WA  0   0  8
+  [26] .bss              NOBITS          00000000000b00c0 0a80b8 000ad0 00  WA  0   0 16
+  [27] .comment          PROGBITS        0000000000000000 0a80b8 000184 01  MS  0   0  1
+  [28] .shstrtab         STRTAB          0000000000000000 0a823c 000123 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), p (processor specific)
+--- DEFINED DYNAMIC SYMBOLS ---
+
+Symbol table '.dynsym' contains 943 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+    69: 0000000000036738   188 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm17getBodyFatPercentEdiiddi26__ICBodyFatAlgorithmType__i
+    70: 000000000005c3fc  1956 FUNC    GLOBAL DEFAULT   15 LZ4_decompress_safe_forceExtDict
+    71: 0000000000063ed4    24 FUNC    GLOBAL DEFAULT   15 LZ4_favorDecompressionSpeed
+    72: 0000000000021a4c     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPs
+    73: 00000000000a80b8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPi
+    74: 000000000007a014    44 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2ERKS5_
+    75: 0000000000021a55     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPt
+    76: 00000000000a8108    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPj
+    77: 0000000000051984    48 FUNC    GLOBAL DEFAULT   15 LZ4_compressBound
+    78: 000000000007a014    44 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_
+    79: 00000000000a8720    24 OBJECT  GLOBAL DEFAULT   18 _ZTIN10__cxxabiv120__si_class_type_infoE
+    80: 0000000000034c40   424 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon14getPhysicalAgeEifi
+    81: 000000000005d354  2244 FUNC    GLOBAL DEFAULT   15 LZ4_decompress_safe_continue
+    82: 000000000007cafc   292 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6insertEmPKwm
+    83: 00000000000a7ca8    24 OBJECT  GLOBAL DEFAULT   18 _ZTISt15underflow_error
+    84: 0000000000021a0a     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPv
+    85: 00000000000a8158    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPl
+    86: 00000000000a25d4   108 FUNC    WEAK   DEFAULT   16 _Znwm
+    87: 0000000000074e74 17932 FUNC    GLOBAL DEFAULT   15 Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1calc_1other
+    88: 0000000000021ba0    15 OBJECT  GLOBAL DEFAULT   11 _ZTSSt10bad_typeid
+    89: 0000000000021a28     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPw
+    90: 00000000000a81a8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPm
+    91: 000000000009ceb4    44 FUNC    GLOBAL DEFAULT   15 __cxa_increment_exception_refcount
+    92: 00000000000362a0   156 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm4ceilEd
+    93: 0000000000039adc   140 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmInter4ceilEf
+    94: 000000000006d5a8   156 FUNC    WEAK   DEFAULT   15 _ZN7_JNIEnv14CallLongMethodEP8_jobjectP10_jmethodIDz
+    95: 0000000000021632     1 OBJECT  WEAK   DEFAULT   11 __llvm_fs_discriminator__
+    96: 0000000000021a82     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPx
+    97: 00000000000a8298    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPn
+    98: 0000000000039b68     8 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmInter6getImpEd
+    99: 000000000007b248   388 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc
+   100: 0000000000021a8b     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPy
+   101: 00000000000a82e8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPo
+   102: 000000000003faa4   324 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA0711getBoneMassEfiiffii
+   103: 000000000006e110   320 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE15__emplace_multiIJRKNS_4pairIKS7_SA_EEEEENS_15__tree_iteratorISB_PNS_11__tree_nodeISB_PvEElEEDpOT_
+   104: 000000000002181b    25 OBJECT  GLOBAL DEFAULT   11 _ZTSSt20bad_array_new_length
+   105: 00000000000a85a8    56 OBJECT  GLOBAL DEFAULT   18 _ZTVN10__cxxabiv117__array_type_infoE
+   106: 0000000000034de8   848 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon15getBodyType_570Eiff
+   107: 000000000004f87c   512 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA436calcBFEP28__ICBodyFatAlgorithmParams__f
+   108: 000000000005f52c   100 FUNC    GLOBAL DEFAULT   15 LZ4_compress_limitedOutput
+   109: 00000000000796a8   284 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk13mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueENS_4lessIS6_EENS4_INS_4pairIKS6_S9_EEEEE6insertB8ne190000INS_20__map_const_iteratorINS_21__tree_const_iteratorINS_12__value_typeIS6_S9_EEPNS_11__tree_nodeISL_PvEElEEEEEEvT_SS_
+   110: 000000000007c514   184 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6__initEPKwmm
+   111: 0000000000047fd8   268 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3514getVisceralFatEfiiffii
+   112: 0000000000063bc8   100 FUNC    GLOBAL DEFAULT   15 LZ4_initStreamHC
+   113: 000000000006d38c   156 FUNC    WEAK   DEFAULT   15 _ZN7_JNIEnv13CallIntMethodEP8_jobjectP10_jmethodIDz
+   114: 000000000007dd84   184 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE7compareEmmPKw
+   115: 00000000000219e0    40 OBJECT  GLOBAL DEFAULT   11 _ZTSN10__cxxabiv123__fundamental_type_infoE
+   116: 0000000000021aa7     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPDh
+   117: 000000000006486c   140 FUNC    GLOBAL DEFAULT   15 LZ4_compressHC2_limitedOutput_withStateHC
+   118: 00000000000706b8    24 FUNC    GLOBAL DEFAULT   15 Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getProtein
+   119: 00000000000a8018    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPs
+   120: 0000000000021aef     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPDi
+   121: 0000000000039b70   192 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmInter6getBMIEdi
+   122: 000000000004c3fc 10760 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA374calcE28__ICBodyFatAlgorithmParams__
+   123: 00000000000a86d0    80 OBJECT  GLOBAL DEFAULT   18 _ZTVN10__cxxabiv120__si_class_type_infoE
+   124: 00000000000a8068    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPt
+   125: 000000000009d0f4    48 FUNC    GLOBAL DEFAULT   15 __cxa_uncaught_exception
+   126: 000000000003c3d4   196 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN118getMoisturePercentEdiidii
+   127: 000000000006e918    16 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm11ICJNIHelper16releaseArrayListEP7_JNIEnvRNS0_13JNIArrayList_E
+   128: 000000000007e710    24 FUNC    GLOBAL DEFAULT   15 _ZNKSt6__ndk121__basic_string_commonILb1EE20__throw_length_errorEv
+   129: 000000000009c934     8 FUNC    WEAK   DEFAULT   15 _ZdaPvSt11align_val_t
+   130: 000000000007a50c   160 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6__initEPKcm
+   131: 00000000000a7988    40 OBJECT  GLOBAL DEFAULT   18 _ZTVSt9bad_alloc
+   132: 000000000002196e    37 OBJECT  GLOBAL DEFAULT   11 _ZTSN10__cxxabiv120__function_type_infoE
+   133: 00000000000a7de8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPv
+   134: 000000000009cb68    60 FUNC    GLOBAL DEFAULT   15 __cxa_allocate_dependent_exception
+   135: 000000000005d2e8    12 FUNC    GLOBAL DEFAULT   15 LZ4_createStreamDecode
+   136: 00000000000a7ed8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPw
+   137: 000000000007d1b8    84 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6assignERKS5_mm
+   138: 000000000007de84     8 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6assignEPKw
+   139: 0000000000021a14     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPDn
+   140: 0000000000021a46     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKa
+   141: 00000000000a81f8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPx
+   142: 00000000000488ac   464 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3518getMoisturePercentEfiiffii
+   143: 0000000000021a22     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKb
+   144: 00000000000a8248    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPy
+   145: 000000000004a48c   356 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3625getSubcutaneousFatPercentEfiiffii
+   146: 000000000006f930   328 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2ERKS1_
+   147: 0000000000021a34     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKc
+   148: 000000000003537c   164 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon16VectorDotProductEPdS0_h
+   149: 0000000000040b28   156 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA254ceilEd
+   150: 0000000000064698   164 FUNC    GLOBAL DEFAULT   15 LZ4_compressHC_withStateHC
+   151: 000000000006f930   328 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1ERKS1_
+   152: 000000000007b66c   264 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendERKS5_mm
+   153: 000000000002189a    16 OBJECT  GLOBAL DEFAULT   11 _ZTSSt11range_error
+   154: 0000000000021abe     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKd
+   155: 000000000003398c   108 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon14getStandardFFMEiiii
+   156: 000000000003dad4   140 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN211getBoneMassEdiidii
+   157: 00000000000797c4   148 FUNC    GLOBAL DEFAULT   15 _ZNSt11logic_errorC2ERKNSt6__ndk112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE
+   158: 00000000000a7af8    24 OBJECT  GLOBAL DEFAULT   18 _ZTISt11logic_error
+   159: 0000000000021ac7     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKe
+   160: 0000000000064314   172 FUNC    GLOBAL DEFAULT   15 LZ4_saveDictHC
+   161: 00000000000828b8    12 FUNC    GLOBAL DEFAULT   15 _ZNKSt13runtime_error4whatEv
+   162: 0000000000021ab5     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKf
+   163: 0000000000021ae3     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPDs
+   164: 00000000000477d0   108 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA354ceilEf
+   165: 0000000000051970     8 FUNC    GLOBAL DEFAULT   15 LZ4_versionNumber
+   166: 000000000006fa78    16 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValue7isValidEv
+   167: 00000000000705f8    24 FUNC    GLOBAL DEFAULT   15 Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getBodyFatPercent
+   168: 0000000000021ad0     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKg
+   169: 00000000000a8668    24 OBJECT  GLOBAL DEFAULT   18 _ZTIN10__cxxabiv116__enum_type_infoE
+   170: 000000000007af60   136 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE12find_last_ofEPKcmm
+   171: 0000000000021842    17 OBJECT  GLOBAL DEFAULT   11 _ZTSSt12domain_error
+   172: 0000000000021a3d     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKh
+   173: 0000000000021ad7     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPDu
+   174: 000000000003ffa4   260 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA0717getSkeletalMuscleEfiiffii
+   175: 000000000007dc60   152 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE7compareEPKw
+   176: 00000000000844b8     8 FUNC    GLOBAL DEFAULT   15 _ZNSt8bad_castD2Ev
+   177: 0000000000021a61     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKi
+   178: 00000000000482fc   376 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3516getFreeFatWeightEfiiffii
+   179: 000000000007e060    88 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEaSERKS5_
+   180: 0000000000082600    36 FUNC    GLOBAL DEFAULT   15 _ZSt15set_new_handlerPFvvE
+   181: 00000000000844b8     8 FUNC    GLOBAL DEFAULT   15 _ZNSt8bad_castD1Ev
+   182: 0000000000021a6a     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKj
+   183: 0000000000032fa8    32 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon19getStandardBMILowerEi
+   184: 000000000004f348   860 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA4315getBodyType_570Eidd
+   185: 000000000007a4d8    52 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSEc
+   186: 000000000007e728    24 FUNC    GLOBAL DEFAULT   15 _ZNKSt6__ndk121__basic_string_commonILb1EE20__throw_out_of_rangeEv
+   187: 00000000000826b0    16 FUNC    GLOBAL DEFAULT   15 _ZNKSt9exception4whatEv
+   188: 00000000000844c0    44 FUNC    GLOBAL DEFAULT   15 _ZNSt8bad_castD0Ev
+   189: 000000000004a5f0    68 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3616getMusclePercentEfiiffii
+   190: 000000000007b9b4   208 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE4findEPKcmm
+   191: 0000000000021863    21 OBJECT  GLOBAL DEFAULT   11 _ZTSSt16invalid_argument
+   192: 00000000000a7fb8    16 OBJECT  GLOBAL DEFAULT   18 _ZTIa
+   193: 0000000000021a73     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKl
+   194: 000000000007fa98   344 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk14stodERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEEPm
+   195: 000000000007ad28   220 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_mmRKS4_
+   196: 0000000000082598    52 FUNC    GLOBAL DEFAULT   15 _ZSt14set_unexpectedPFvvE
+   197: 00000000000a7e78    16 OBJECT  GLOBAL DEFAULT   18 _ZTIb
+   198: 0000000000021a7c     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKm
+   199: 0000000000032fe8  2264 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon14getStandardBMIEiiii
+   200: 000000000003bb30   176 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN113sub_1002A747CEd
+   201: 000000000004bc0c   108 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3715getPhysicalAge2Eii
+   202: 000000000004f134   532 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA4311getBodyTypeEidd
+   203: 00000000000a7c68    24 OBJECT  GLOBAL DEFAULT   18 _ZTISt14overflow_error
+   204: 00000000000a7f18    16 OBJECT  GLOBAL DEFAULT   18 _ZTIc
+   205: 0000000000021a97     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKn
+   206: 0000000000064990   140 FUNC    GLOBAL DEFAULT   15 LZ4_compressHC_limitedOutput_continue
+   207: 000000000009cc38   236 FUNC    GLOBAL DEFAULT   15 __cxa_end_catch
+   208: 000000000007c7d8   156 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE17find_first_not_ofEPKwmm
+   209: 00000000000827a4    88 FUNC    GLOBAL DEFAULT   15 _ZNSt11logic_errorD2Ev
+   210: 0000000000021aa0     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKo
+   211: 0000000000021aa4     3 OBJECT  GLOBAL DEFAULT   11 _ZTSDh
+   212: 00000000000a83c8    16 OBJECT  GLOBAL DEFAULT   18 _ZTId
+   213: 0000000000044810   140 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3414height_div_impEPffhS0_
+   214: 0000000000047e94   324 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3517getBodyFatPercentEfiiffii
+   215: 0000000000064bf4   152 FUNC    GLOBAL DEFAULT   15 LZ4_slideInputBufferHC
+   216: 000000000007c090    80 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmRKS5_mm
+   217: 00000000000827a4    88 FUNC    GLOBAL DEFAULT   15 _ZNSt11logic_errorD1Ev
+   218: 00000000000a8418    16 OBJECT  GLOBAL DEFAULT   18 _ZTIe
+   219: 0000000000021aec     3 OBJECT  GLOBAL DEFAULT   11 _ZTSDi
+   220: 000000000005fcd8   132 FUNC    GLOBAL DEFAULT   15 LZ4_resetStreamHC_fast
+   221: 00000000000a79d8    40 OBJECT  GLOBAL DEFAULT   18 _ZTVSt9exception
+   222: 00000000000827fc    44 FUNC    GLOBAL DEFAULT   15 _ZNSt11logic_errorD0Ev
+   223: 00000000000a8378    16 OBJECT  GLOBAL DEFAULT   18 _ZTIf
+   224: 0000000000049ff4   264 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3614getVisceralFatEfiiffii
+   225: 00000000000a8468    16 OBJECT  GLOBAL DEFAULT   18 _ZTIg
+   226: 000000000007a5ac    68 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE2atEm
+   227: 00000000000a7ad0    40 OBJECT  GLOBAL DEFAULT   18 _ZTVSt12domain_error
+   228: 00000000000a7be8    40 OBJECT  GLOBAL DEFAULT   18 _ZTVSt11range_error
+   229: 00000000000a7f68    16 OBJECT  GLOBAL DEFAULT   18 _ZTIh
+   230: 0000000000021a4f     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKs
+   231: 000000000009ca6c    36 FUNC    GLOBAL DEFAULT   15 __cxa_free_exception
+   232: 0000000000079b78   468 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKcm
+   233: 000000000007a0c0   128 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE16find_last_not_ofEPKcmm
+   234: 000000000007a8bc     8 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6assignEPKcm
+   235: 0000000000021a58     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKt
+   236: 00000000000a80a8    16 OBJECT  GLOBAL DEFAULT   18 _ZTIi
+   237: 000000000004986c    72 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA366getImpEff
+   238: 0000000000059d38  4560 FUNC    GLOBAL DEFAULT   15 LZ4_compress_forceExtDict
+   239: 0000000000021a11     3 OBJECT  GLOBAL DEFAULT   11 _ZTSDn
+   240: 00000000000a80f8    16 OBJECT  GLOBAL DEFAULT   18 _ZTIj
+   241: 0000000000021b1a    33 OBJECT  GLOBAL DEFAULT   11 _ZTSN10__cxxabiv116__enum_type_infoE
+   242: 00000000000844ec    16 FUNC    GLOBAL DEFAULT   15 _ZNKSt8bad_cast4whatEv
+   243: 0000000000021a0d     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKv
+   244: 00000000000705e8    16 FUNC    GLOBAL DEFAULT   15 Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getBMI
+   245: 0000000000079b24    84 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk121__throw_runtime_errorEPKc
+   246: 000000000007b3cc    80 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5rfindEcm
+   247: 00000000000a7d20    24 OBJECT  GLOBAL DEFAULT   18 _ZTIN10__cxxabiv120__function_type_infoE
+   248: 0000000000021a2b     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKw
+   249: 00000000000a8148    16 OBJECT  GLOBAL DEFAULT   18 _ZTIl
+   250: 000000000009ca90   112 FUNC    GLOBAL DEFAULT   15 __cxa_init_primary_exception
+   251: 000000000003e878  1492 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN24calcE28__ICBodyFatAlgorithmParams__
+   252: 0000000000040eac   532 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA2511getBodyTypeEidd
+   253: 000000000004f6a4   472 FUNC    GLOBAL DEFAULT   15 _Z7predictP18ICWLA43_user_param
+   254: 000000000007d7a8   296 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6appendEmw
+   255: 00000000000a8198    16 OBJECT  GLOBAL DEFAULT   18 _ZTIm
+   256: 0000000000021a85     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKx
+   257: 0000000000048d6c  2708 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA354calcE28__ICBodyFatAlgorithmParams__
+   258: 0000000000021a8e     4 OBJECT  GLOBAL DEFAULT   11 _ZTSPKy
+   259: 00000000000a8288    16 OBJECT  GLOBAL DEFAULT   18 _ZTIn
+   260: 00000000000a8328    16 OBJECT  GLOBAL DEFAULT   18 _ZTIDh
+   261: 00000000000647c4   168 FUNC    GLOBAL DEFAULT   15 LZ4_compressHC2_withStateHC
+   262: 000000000002194a    36 OBJECT  GLOBAL DEFAULT   11 _ZTSN10__cxxabiv119__pointer_type_infoE
+   263: 00000000000a82d8    16 OBJECT  GLOBAL DEFAULT   18 _ZTIo
+   264: 0000000000021ae0     3 OBJECT  GLOBAL DEFAULT   11 _ZTSDs
+   265: 00000000000a8558    16 OBJECT  GLOBAL DEFAULT   18 _ZTIDi
+   266: 0000000000070640    24 FUNC    GLOBAL DEFAULT   15 Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getMusclePercent
+   267: 00000000000339f8  4112 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon14getStandardSMMEiii
+   268: 00000000000a79b0    40 OBJECT  GLOBAL DEFAULT   18 _ZTVSt20bad_array_new_length
+   269: 00000000000a7b10    24 OBJECT  GLOBAL DEFAULT   18 _ZTISt12domain_error
+   270: 0000000000021ad4     3 OBJECT  GLOBAL DEFAULT   11 _ZTSDu
+   271: 000000000004a6f0   468 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3611getBoneMassEfiiffii
+   272: 000000000005b548  1404 FUNC    GLOBAL DEFAULT   15 LZ4_decompress_safe_partial
+   273: 0000000000064528   188 FUNC    GLOBAL DEFAULT   15 LZ4_compressHC2
+   274: 000000000007a788   308 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmmc
+   275: 000000000007ece0   368 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk16stoullERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPmi
+   276: 000000000007ee50   328 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk14stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPm
+   277: 000000000005fb68    12 FUNC    GLOBAL DEFAULT   15 LZ4_sizeofStateHC
+   278: 0000000000070688    24 FUNC    GLOBAL DEFAULT   15 Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getMoisturePercent
+   279: 000000000007ae04   112 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE4findEcm
+   280: 0000000000021834    13 OBJECT  GLOBAL DEFAULT   11 _ZTSSt9bad_alloc
+   281: 000000000008267c     8 FUNC    GLOBAL DEFAULT   15 _ZNSt9bad_allocD2Ev
+   282: 00000000000a8008    16 OBJECT  GLOBAL DEFAULT   18 _ZTIs
+   283: 0000000000064ba4    80 FUNC    GLOBAL DEFAULT   15 LZ4_compressHC2_limitedOutput_continue
+   284: 000000000009c9d0   156 FUNC    GLOBAL DEFAULT   15 __cxa_begin_catch
+   285: 000000000007f7c0   384 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk16stoullERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEEPmi
+   286: 000000000008267c     8 FUNC    GLOBAL DEFAULT   15 _ZNSt9bad_allocD1Ev
+   287: 00000000000a7e28    16 OBJECT  GLOBAL DEFAULT   18 _ZTIDn
+   288: 00000000000a8058    16 OBJECT  GLOBAL DEFAULT   18 _ZTIt
+   289: 000000000003c260   140 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN111getBoneMassEdiidii
+   290: 0000000000070658    24 FUNC    GLOBAL DEFAULT   15 Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getBMR
+   291: 00000000000706e8 18316 FUNC    GLOBAL DEFAULT   15 Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1calc
+   292: 0000000000082714    44 FUNC    GLOBAL DEFAULT   15 _ZNSt9bad_allocD0Ev
+   293: 00000000000a85f8    56 OBJECT  GLOBAL DEFAULT   18 _ZTVN10__cxxabiv120__function_type_infoE
+   294: 00000000000351c4   140 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon14height_div_impEPffhS0_
+   295: 000000000003d33c   176 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN213sub_1002A747CEd
+   296: 0000000000079a08   136 FUNC    GLOBAL DEFAULT   15 _ZNSt13runtime_errorC1EPKc
+   297: 000000000007c9cc    52 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEaSEw
+   298: 00000000000a7dd8    16 OBJECT  GLOBAL DEFAULT   18 _ZTIv
+   299: 000000000005e83c    56 FUNC    GLOBAL DEFAULT   15 LZ4_decompress_safe_usingDict
+   300: 0000000000079a08   136 FUNC    GLOBAL DEFAULT   15 _ZNSt13runtime_errorC2EPKc
+   301: 000000000007dec8   224 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE4findEPKwmm
+   302: 0000000000084514     8 FUNC    GLOBAL DEFAULT   15 _ZNSt10bad_typeidD2Ev
+   303: 00000000000a7ec8    16 OBJECT  GLOBAL DEFAULT   18 _ZTIw
+   304: 000000000003efd4  1232 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA078getScoreEfiiffii
+   305: 000000000006fa88    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValue6toUIntEv
+   306: 000000000007a158   140 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE17find_first_not_ofEPKcmm
+   307: 000000000007da40   120 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE5eraseEmm
+   308: 000000000007a094    44 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_RKS4_
+   309: 0000000000084514     8 FUNC    GLOBAL DEFAULT   15 _ZNSt10bad_typeidD1Ev
+   310: 00000000000a81e8    16 OBJECT  GLOBAL DEFAULT   18 _ZTIx
+   311: 000000000003bf30    80 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN116getFreeFatWeightEdiidii
+   312: 000000000006d644   156 FUNC    WEAK   DEFAULT   15 _ZN7_JNIEnv15CallFloatMethodEP8_jobjectP10_jmethodIDz
+   313: 000000000007c874   344 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6insertEmmw
+   314: 000000000008451c    44 FUNC    GLOBAL DEFAULT   15 _ZNSt10bad_typeidD0Ev
+   315: 00000000000a8238    16 OBJECT  GLOBAL DEFAULT   18 _ZTIy
+   316: 00000000000a8508    16 OBJECT  GLOBAL DEFAULT   18 _ZTIDs
+   317: 000000000004aa94   576 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3614getPhysicalAgeEfiiffiif
+   318: 000000000005cba0  1864 FUNC    GLOBAL DEFAULT   15 LZ4_decompress_safe_partial_forceExtDict
+   319: 000000000007b7f4   128 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7compareEmmPKcm
+   320: 000000000007db54   268 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6appendERKS5_mm
+   321: 00000000000a84b8    16 OBJECT  GLOBAL DEFAULT   18 _ZTIDu
+   322: 000000000005f854     8 FUNC    GLOBAL DEFAULT   15 LZ4_sizeofStreamState
+   323: 000000000006fe5c    12 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValue6toListEv
+   324: 000000000007b560   120 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5eraseEmm
+   325: 000000000009c890     8 FUNC    WEAK   DEFAULT   15 _ZdlPvRKSt9nothrow_t
+   326: 00000000000844a0    24 FUNC    GLOBAL DEFAULT   15 _ZNSt8bad_castC2Ev
+   327: 000000000009cba4     8 FUNC    GLOBAL DEFAULT   15 __cxa_free_dependent_exception
+   328: 00000000000844a0    24 FUNC    GLOBAL DEFAULT   15 _ZNSt8bad_castC1Ev
+   329: 000000000007bd60   228 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKc
+   330: 00000000000b0070     8 OBJECT  GLOBAL DEFAULT   25 __cxa_unexpected_handler
+   331: 0000000000064a28   180 FUNC    GLOBAL DEFAULT   15 LZ4_resetStreamStateHC
+   332: 000000000003caf8   180 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN117getSkeletalMuscleEdiidii
+   333: 000000000009c8a8     8 FUNC    WEAK   DEFAULT   15 _ZdaPvRKSt9nothrow_t
+   334: 00000000000368b0   200 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm14getVisceralFatEdiiddi26__ICBodyFatAlgorithmType__i
+   335: 000000000003c030   400 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN114getVisceralFatEdiidii
+   336: 000000000007d280   244 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEC1ERKS5_mmRKS4_
+   337: 000000000004fa7c  7924 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA434calcE28__ICBodyFatAlgorithmParams__
+   338: 0000000000048c68   260 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3517getSkeletalMuscleEfiiffii
+   339: 0000000000070610    24 FUNC    GLOBAL DEFAULT   15 Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getSubcutaneousFatPercent
+   340: 00000000000797c4   148 FUNC    GLOBAL DEFAULT   15 _ZNSt11logic_errorC1ERKNSt6__ndk112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE
+   341: 00000000000b0068     8 OBJECT  GLOBAL DEFAULT   25 __cxa_terminate_handler
+   342: 00000000000217fc    13 OBJECT  GLOBAL DEFAULT   11 _ZTSSt9exception
+   343: 000000000006f73c   204 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2ENSt6__ndk16vectorIS1_NS2_9allocatorIS1_EEEE
+   344: 000000000006f808   164 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2ENSt6__ndk13mapINS2_12basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEES1_NS2_4lessIS9_EENS7_INS2_4pairIKS9_S1_EEEEEE
+   345: 000000000007e304    80 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE7replaceEmmRKS5_mm
+   346: 0000000000070224   668 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE12__find_equalIS7_EERPNS_16__tree_node_baseIPvEENS_21__tree_const_iteratorISB_PNS_11__tree_nodeISB_SK_EElEERPNS_15__tree_end_nodeISM_EESN_RKT_
+   347: 000000000004c1f0   524 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA376calcBFEP28__ICBodyFatAlgorithmParams__f
+   348: 000000000005af08   108 FUNC    GLOBAL DEFAULT   15 LZ4_saveDict
+   349: 000000000007cc20   136 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE13find_first_ofEPKwmm
+   350: 000000000009ded0   492 FUNC    WEAK   DEFAULT   15 __emutls_get_address
+   351: 00000000000218cf    20 OBJECT  GLOBAL DEFAULT   11 _ZTSSt15underflow_error
+   352: 000000000008267c     8 FUNC    GLOBAL DEFAULT   15 _ZNSt9exceptionD2Ev
+   353: 00000000000218bc    19 OBJECT  GLOBAL DEFAULT   11 _ZTSSt14overflow_error
+   354: 000000000009d9ec   540 FUNC    GLOBAL DEFAULT   15 __cxa_call_unexpected
+   355: 000000000003bc7c   184 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN16getBMIEdi
+   356: 00000000000554b8    72 FUNC    GLOBAL DEFAULT   15 LZ4_compress_destSize_extState
+   357: 000000000007eb74   364 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk15stollERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPmi
+   358: 000000000008267c     8 FUNC    GLOBAL DEFAULT   15 _ZNSt9exceptionD1Ev
+   359: 00000000000a8870    40 OBJECT  GLOBAL DEFAULT   18 _ZTVSt10bad_typeid
+   360: 0000000000048474   356 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3525getSubcutaneousFatPercentEfiiffii
+   361: 000000000005f87c    52 FUNC    GLOBAL DEFAULT   15 LZ4_create
+   362: 000000000006f6a8   148 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1ENSt6__ndk112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+   363: 0000000000082684    44 FUNC    GLOBAL DEFAULT   15 _ZNSt9exceptionD0Ev
+   364: 000000000007d0e0   216 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6appendEPKwm
+   365: 000000000007f644   380 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk15stollERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEEPmi
+   366: 000000000007afe8   300 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9__grow_byEmmmmmm
+   367: 00000000000a7c80    40 OBJECT  GLOBAL DEFAULT   18 _ZTVSt15underflow_error
+   368: 000000000009cd24    92 FUNC    GLOBAL DEFAULT   15 __cxa_decrement_exception_refcount
+   369: 000000000004a314   376 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3616getFreeFatWeightEfiiffii
+   370: 0000000000056ad0 12904 FUNC    GLOBAL DEFAULT   15 LZ4_compress_fast_continue
+   371: 000000000006c640   156 FUNC    WEAK   DEFAULT   15 _ZN7_JNIEnv9NewObjectEP7_jclassP10_jmethodIDz
+   372: 0000000000079858   136 FUNC    GLOBAL DEFAULT   15 _ZNSt11logic_errorC1EPKc
+   373: 000000000007d8d0    88 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE5rfindEwm
+   374: 00000000000218aa    18 OBJECT  GLOBAL DEFAULT   11 _ZTSSt13runtime_error
+   375: 0000000000079858   136 FUNC    GLOBAL DEFAULT   15 _ZNSt11logic_errorC2EPKc
+   376: 00000000000a7d50    56 OBJECT  GLOBAL DEFAULT   18 _ZTVN10__cxxabiv116__shim_type_infoE
+   377: 000000000009cee0   128 FUNC    GLOBAL DEFAULT   15 __cxa_current_primary_exception
+   378: 000000000007c2d0   384 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE21__grow_by_and_replaceEmmmmmmPKw
+   379: 000000000006c6dc   156 FUNC    WEAK   DEFAULT   15 _ZN7_JNIEnv17CallBooleanMethodEP8_jobjectP10_jmethodIDz
+   380: 000000000006d6e0   824 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk16vectorIN6icomon9algorithm7ICValueENS_9allocatorIS3_EEE18__assign_with_sizeB8ne190000IPS3_S8_EEvT_T0_l
+   381: 000000000007c0e0   472 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE7replaceEmmPKwm
+   382: 00000000000441a0   108 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3415getPhysicalAge2Eii
+   383: 00000000000a7dc0    24 OBJECT  GLOBAL DEFAULT   18 _ZTIN10__cxxabiv123__fundamental_type_infoE
+   384: 0000000000056588    28 FUNC    GLOBAL DEFAULT   15 LZ4_freeStream
+   385: 000000000007bb34    84 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_
+   386: 0000000000082834    88 FUNC    GLOBAL DEFAULT   15 _ZNSt11range_errorD2Ev
+   387: 0000000000021af8    34 OBJECT  GLOBAL DEFAULT   11 _ZTSN10__cxxabiv117__array_type_infoE
+   388: 00000000000410c0   860 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA2515getBodyType_570Eidd
+   389: 00000000000826fc    24 FUNC    GLOBAL DEFAULT   15 _ZNSt9bad_allocC2Ev
+   390: 0000000000082834    88 FUNC    GLOBAL DEFAULT   15 _ZNSt11range_errorD1Ev
+   391: 0000000000034a08   236 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon8getScoreEifiifi
+   392: 000000000005fb74   356 FUNC    GLOBAL DEFAULT   15 LZ4_compress_HC_extStateHC_fastReset
+   393: 000000000006eb2c   608 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm11ICJNIHelper14jstring2stringEP7_JNIEnvP8_jstring
+   394: 00000000000826fc    24 FUNC    GLOBAL DEFAULT   15 _ZNSt9bad_allocC1Ev
+   395: 0000000000082974    44 FUNC    GLOBAL DEFAULT   15 _ZNSt11range_errorD0Ev
+   396: 000000000004f12c     8 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA4311getBodyTypeE28__ICBodyFatAlgorithmParams__
+   397: 00000000000823b8    28 FUNC    GLOBAL DEFAULT   15 _ZSt10unexpectedv
+   398: 000000000009cdd0   228 FUNC    GLOBAL DEFAULT   15 __cxa_rethrow
+   399: 000000000005e1f0  1076 FUNC    GLOBAL DEFAULT   15 LZ4_decompress_fast_continue
+   400: 000000000007fbf0   364 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk15stoldERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEEPm
+   401: 000000000003a064   428 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmInter14getVisceralFatEdiidii
+   402: 0000000000051978    12 FUNC    GLOBAL DEFAULT   15 LZ4_versionString
+   403: 000000000007b774   128 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7compareEPKc
+   404: 0000000000084570    24 FUNC    GLOBAL DEFAULT   15 __cxa_deleted_virtual
+   405: 00000000000844fc    24 FUNC    GLOBAL DEFAULT   15 _ZNSt10bad_typeidC2Ev
+   406: 000000000005f85c    32 FUNC    GLOBAL DEFAULT   15 LZ4_resetStreamState
+   407: 00000000000844fc    24 FUNC    GLOBAL DEFAULT   15 _ZNSt10bad_typeidC1Ev
+   408: 0000000000021993    46 OBJECT  GLOBAL DEFAULT   11 _ZTSN10__cxxabiv129__pointer_to_member_type_infoE
+   409: 000000000003bbe0   156 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN14ceilEd
+   410: 000000000006fb44    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValue8toUInt64Ev
+   411: 00000000000356a8  2728 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon13predict_paramEP10user_paramP6result
+   412: 0000000000040c80   440 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA2514getPhysicalAgeEidi
+   413: 000000000004be94   860 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3715getBodyType_570Eidd
+   414: 000000000006f608   160 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2EPc
+   415: 000000000007a094    44 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2ERKS5_RKS4_
+   416: 000000000007d524   156 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE12find_last_ofEPKwmm
+   417: 000000000009c8b8    48 FUNC    WEAK   DEFAULT   15 _ZnwmSt11align_val_tRKSt9nothrow_t
+   418: 00000000000338c0    36 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon15getStandardBMI2Eiiii
+   419: 000000000005d330    36 FUNC    GLOBAL DEFAULT   15 LZ4_decoderRingBufferSize
+   420: 000000000008235c    64 FUNC    GLOBAL DEFAULT   15 _ZSt9terminatev
+   421: 000000000006fc20   408 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValue8toStringEv
+   422: 000000000007d4d8    76 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6insertEmPKw
+   423: 000000000007e354   260 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6insertENS_11__wrap_iterIPKwEEw
+   424: 00000000000a7a50    24 OBJECT  GLOBAL DEFAULT   18 _ZTISt9bad_alloc
+   425: 0000000000063eec   344 FUNC    GLOBAL DEFAULT   15 LZ4_loadDictHC
+   426: 00000000000645e4   180 FUNC    GLOBAL DEFAULT   15 LZ4_compressHC2_limitedOutput
+   427: 00000000000823d4    20 FUNC    GLOBAL DEFAULT   15 _ZSt13get_terminatev
+   428: 000000000009c828    48 FUNC    WEAK   DEFAULT   15 _ZnwmRKSt9nothrow_t
+   429: 0000000000048b2c   316 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3510getProteinEfiiffii
+   430: 000000000006f8ac   132 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueD2Ev
+   431: 000000000007ad28   220 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2ERKS5_mmRKS4_
+   432: 0000000000021638     8 OBJECT  WEAK   DEFAULT   11 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE4nposE
+   433: 000000000009c928    12 FUNC    WEAK   DEFAULT   15 _ZdlPvmSt11align_val_t
+   434: 000000000006f8ac   132 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueD1Ev
+   435: 000000000006faf8    76 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValue6toBoolEv
+   436: 000000000007d20c   116 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE4copyEPwmm
+   437: 0000000000036d20   188 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm10getProteinEdiiddi26__ICBodyFatAlgorithmType__i
+   438: 0000000000053120  8912 FUNC    GLOBAL DEFAULT   15 LZ4_compress_fast_extState_fastReset
+   439: 00000000000827a4    88 FUNC    GLOBAL DEFAULT   15 _ZNSt12domain_errorD2Ev
+   440: 00000000000827a4    88 FUNC    GLOBAL DEFAULT   15 _ZNSt12domain_errorD1Ev
+   441: 000000000007dcf8   140 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE7compareEmmPKwm
+   442: 00000000000828c4    44 FUNC    GLOBAL DEFAULT   15 _ZNSt12domain_errorD0Ev
+   443: 00000000000338e4    60 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon17getStandardWeightEiiii
+   444: 00000000000553f0   100 FUNC    GLOBAL DEFAULT   15 LZ4_compress_fast
+   445: 000000000006e65c   168 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE16__construct_nodeIJRKNS_21piecewise_construct_tENS_5tupleIJRKS7_EEENSM_IJEEEEEENS_10unique_ptrINS_11__tree_nodeISB_PvEENS_22__tree_node_destructorINS5_ISU_EEEEEEDpOT_
+   446: 00000000000706a0    24 FUNC    GLOBAL DEFAULT   15 Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getPhysicalAge
+   447: 000000000004ee04   116 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA434ceilEd
+   448: 0000000000064a1c    12 FUNC    GLOBAL DEFAULT   15 LZ4_sizeofStreamStateHC
+   449: 00000000000a7aa8    40 OBJECT  GLOBAL DEFAULT   18 _ZTVSt13runtime_error
+   450: 000000000009c920     8 FUNC    WEAK   DEFAULT   15 _ZdlPvSt11align_val_tRKSt9nothrow_t
+   451: 000000000004acd4   316 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3610getProteinEfiiffii
+   452: 0000000000079974   148 FUNC    GLOBAL DEFAULT   15 _ZNSt13runtime_errorC2ERKNSt6__ndk112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE
+   453: 0000000000081af0   324 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk110to_wstringEd
+   454: 0000000000081c34   316 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk110to_wstringEe
+   455: 00000000000a7a68    24 OBJECT  GLOBAL DEFAULT   18 _ZTISt20bad_array_new_length
+   456: 000000000007acb8   112 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE4copyEPcmm
+   457: 000000000007d928   280 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6assignEmw
+   458: 00000000000819a8   328 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk110to_wstringEf
+   459: 0000000000021809    18 OBJECT  GLOBAL DEFAULT   11 _ZTSSt13bad_exception
+   460: 000000000003dd0c  1368 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN214getPhysicalAgeEdiidii
+   461: 00000000000a7cf0    24 OBJECT  GLOBAL DEFAULT   18 _ZTIN10__cxxabiv117__pbase_type_infoE
+   462: 0000000000033920   108 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon14getStandardBFMEiiii
+   463: 00000000000a7c10    24 OBJECT  GLOBAL DEFAULT   18 _ZTISt13runtime_error
+   464: 000000000007b41c   324 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6assignEmc
+   465: 0000000000044784   140 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3414imp_div_heightEPffhS0_
+   466: 000000000005d310    32 FUNC    GLOBAL DEFAULT   15 LZ4_setStreamDecode
+   467: 0000000000080710   472 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk110to_wstringEi
+   468: 0000000000081680   408 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk19to_stringEd
+   469: 00000000000568e8   432 FUNC    GLOBAL DEFAULT   15 LZ4_loadDictSlow
+   470: 000000000009c980    80 FUNC    GLOBAL DEFAULT   15 __cxa_allocate_exception
+   471: 000000000006f3ac    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2Eb
+   472: 000000000006ffb0   176 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValue6toDictEv
+   473: 0000000000080e80   372 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk110to_wstringEj
+   474: 0000000000081818   400 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk19to_stringEe
+   475: 0000000000021906    34 OBJECT  GLOBAL DEFAULT   11 _ZTSN10__cxxabiv117__class_type_infoE
+   476: 0000000000056508   128 FUNC    GLOBAL DEFAULT   15 LZ4_resetStream_fast
+   477: 000000000006e854   196 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm11ICJNIHelper15createArrayListEP7_JNIEnv
+   478: 000000000006f454    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2Ec
+   479: 000000000006f3ac    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1Eb
+   480: 00000000000814e4   412 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk19to_stringEf
+   481: 0000000000064adc    84 FUNC    GLOBAL DEFAULT   15 LZ4_createHC
+   482: 000000000006f454    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1Ec
+   483: 000000000006f59c    52 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2Ed
+   484: 00000000000808e8   716 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk110to_wstringEl
+   485: 0000000000021853    16 OBJECT  GLOBAL DEFAULT   11 _ZTSSt11logic_error
+   486: 0000000000034b84   188 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon6getSMIEiff
+   487: 000000000006473c   136 FUNC    GLOBAL DEFAULT   15 LZ4_compressHC_limitedOutput_withStateHC
+   488: 000000000009c888     8 FUNC    WEAK   DEFAULT   15 _ZdlPv
+   489: 000000000006f59c    52 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1Ed
+   490: 0000000000080ff4   632 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk110to_wstringEm
+   491: 00000000000a7a00    16 OBJECT  GLOBAL DEFAULT   18 _ZTISt9exception
+   492: 0000000000032e70   140 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon4ceilEf
+   493: 000000000006f5d0    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2Ef
+   494: 000000000007a5f0   284 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKcm
+   495: 000000000007fd5c   296 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk19to_stringEi
+   496: 00000000000a8898    32 OBJECT  GLOBAL DEFAULT   18 _ZTVSt9type_info
+   497: 00000000000a87d8    56 OBJECT  GLOBAL DEFAULT   18 _ZTVN10__cxxabiv119__pointer_type_infoE
+   498: 000000000003f9e8   188 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA076getBMREfiiffii
+   499: 000000000006f5d0    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1Ef
+   500: 000000000006eedc  1024 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm11ICJNIHelper14getKeysFromMapEP7_JNIEnvP8_jobject
+   501: 000000000006f808   164 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1ENSt6__ndk13mapINS2_12basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEES1_NS2_4lessIS9_EENS7_INS2_4pairIKS9_S1_EEEEEE
+   502: 00000000000798e0    56 FUNC    GLOBAL DEFAULT   15 _ZNSt11logic_errorC1ERKS_
+   503: 00000000000802bc   196 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk19to_stringEj
+   504: 0000000000036c7c   164 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm14getPhysicalAgeEdiiddi26__ICBodyFatAlgorithmType__i
+   505: 000000000003e36c   180 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN217getSkeletalMuscleEdiidii
+   506: 000000000004861c   188 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA356getBMREfiiffii
+   507: 000000000006f3e4    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2Eh
+   508: 000000000006fac0    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValue5toIntEv
+   509: 0000000000021b60    38 OBJECT  GLOBAL DEFAULT   11 _ZTSN10__cxxabiv121__vmi_class_type_infoE
+   510: 000000000003abd8   420 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmInter10getProteinEdiidii
+   511: 00000000000449c8   648 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA346calcBFEP28__ICBodyFatAlgorithmParams__f
+   512: 000000000006f73c   204 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1ENSt6__ndk16vectorIS1_NS2_9allocatorIS1_EEEE
+   513: 000000000006f4c4    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2Ei
+   514: 000000000006f3e4    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1Eh
+   515: 000000000007fe84   540 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk19to_stringEl
+   516: 0000000000082794    16 FUNC    GLOBAL DEFAULT   15 _ZNKSt20bad_array_new_length4whatEv
+   517: 00000000000a8358    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKDh
+   518: 000000000006f4c4    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1Ei
+   519: 000000000006ee40   156 FUNC    WEAK   DEFAULT   15 _ZN7_JNIEnv19CallStaticIntMethodEP7_jclassP10_jmethodIDz
+   520: 000000000006f530    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2Ej
+   521: 0000000000079d64   340 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE21__grow_by_and_replaceEmmmmmmPKc
+   522: 0000000000080380   456 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk19to_stringEm
+   523: 0000000000021b94    12 OBJECT  GLOBAL DEFAULT   11 _ZTSSt8bad_cast
+   524: 00000000000a8588    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKDi
+   525: 000000000003d488   188 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN26getBMIEdi
+   526: 0000000000049800   108 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA364ceilEf
+   527: 000000000006c2e0   864 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm13ICCommon_Java14ICValue2ObjectEP7_JNIEnvRNS0_7ICValueE
+   528: 000000000006f530    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1Ej
+   529: 0000000000079a90    56 FUNC    GLOBAL DEFAULT   15 _ZNSt13runtime_errorC1ERKS_
+   530: 000000000006f4fc    52 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2El
+   531: 000000000007dfa8   184 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE7compareEmmRKS5_mm
+   532: 000000000003da34   160 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN216getMusclePercentEdiidii
+   533: 000000000003a5f0   700 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmInter18getMoisturePercentEdiidii
+   534: 000000000004141c 10868 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA254calcE28__ICBodyFatAlgorithmParams__
+   535: 000000000004a634   188 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA366getBMREfiiffii
+   536: 000000000006f4fc    52 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1El
+   537: 000000000006f568    52 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2Em
+   538: 000000000007c044    76 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6resizeEmc
+   539: 0000000000084558    24 FUNC    GLOBAL DEFAULT   15 __cxa_pure_virtual
+   540: 00000000000352d8   164 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon7imp_sumEPfh
+   541: 000000000006f568    52 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1Em
+   542: 000000000007c450   196 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE5rfindEPKwmm
+   543: 000000000008446c     8 FUNC    GLOBAL DEFAULT   15 _ZNSt9type_infoD2Ev
+   544: 00000000000a7d08    24 OBJECT  GLOBAL DEFAULT   18 _ZTIN10__cxxabiv119__pointer_type_infoE
+   545: 00000000000a7e58    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKDn
+   546: 000000000009cf60   288 FUNC    GLOBAL DEFAULT   15 __cxa_rethrow_primary_exception
+   547: 000000000004420c     8 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3411getBodyTypeE28__ICBodyFatAlgorithmParams__
+   548: 0000000000080bb4   716 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk110to_wstringEx
+   549: 000000000008446c     8 FUNC    GLOBAL DEFAULT   15 _ZNSt9type_infoD1Ev
+   550: 000000000009c8a0     8 FUNC    WEAK   DEFAULT   15 _ZdaPv
+   551: 000000000003a528   200 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmInter11getBoneMassEdiidii
+   552: 000000000005c248   436 FUNC    GLOBAL DEFAULT   15 LZ4_decompress_fast_withPrefix64k
+   553: 000000000008126c   632 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk110to_wstringEy
+   554: 0000000000084474    44 FUNC    GLOBAL DEFAULT   15 _ZNSt9type_infoD0Ev
+   555: 0000000000035138   140 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon14imp_div_heightEPffhS0_
+   556: 0000000000036978   188 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm16getMusclePercentEdiiddi26__ICBodyFatAlgorithmType__i
+   557: 0000000000063e54    28 FUNC    GLOBAL DEFAULT   15 LZ4_freeStreamHC
+   558: 000000000006f608   160 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1EPc
+   559: 00000000000a87a0    56 OBJECT  GLOBAL DEFAULT   18 _ZTVN10__cxxabiv117__pbase_type_infoE
+   560: 0000000000035250   136 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon11imp_mul_bmiEPffhS0_
+   561: 000000000003fdb8   176 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA0714getPhysicalAgeEfiiffii
+   562: 000000000006f48c    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2Es
+   563: 00000000000a7a80    40 OBJECT  GLOBAL DEFAULT   18 _ZTVSt11logic_error
+   564: 00000000000825cc    52 FUNC    GLOBAL DEFAULT   15 _ZSt13set_terminatePFvvE
+   565: 0000000000021aab     5 OBJECT  GLOBAL DEFAULT   11 _ZTSPKDh
+   566: 000000000003d298   164 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN213sub_1002A751CEid
+   567: 000000000006f48c    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1Es
+   568: 000000000006f41c    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2Et
+   569: 00000000000a8538    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKDs
+   570: 0000000000021af3     5 OBJECT  GLOBAL DEFAULT   11 _ZTSPKDi
+   571: 000000000006f41c    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1Et
+   572: 00000000000705c4    36 FUNC    GLOBAL DEFAULT   15 JNI_OnLoad
+   573: 000000000007e21c   232 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6appendEPKw
+   574: 00000000000800a0   540 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk19to_stringEx
+   575: 00000000000a7d88    56 OBJECT  GLOBAL DEFAULT   18 _ZTVN10__cxxabiv123__fundamental_type_infoE
+   576: 000000000003c2ec   232 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN16getBMREdiidii
+   577: 000000000006f38c    32 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2Ev
+   578: 0000000000080548   456 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk19to_stringEy
+   579: 0000000000084588  1480 FUNC    GLOBAL DEFAULT   15 __cxa_demangle
+   580: 00000000000a8338    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPDh
+   581: 00000000000a84e8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKDu
+   582: 0000000000049904   132 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3611getBiaParamEifiiif
+   583: 000000000006f38c    32 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC1Ev
+   584: 000000000006fbb4    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValue7toFloatEv
+   585: 000000000007c730   144 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE16find_last_not_ofEPKwmm
+   586: 000000000007d280   244 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEC2ERKS5_mmRKS4_
+   587: 000000000007e8f0   280 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk14stolERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPmi
+   588: 00000000000a8568    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPDi
+   589: 0000000000049eb0   324 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3617getBodyFatPercentEfiiffii
+   590: 00000000000519b4     8 FUNC    GLOBAL DEFAULT   15 LZ4_sizeofState
+   591: 00000000000519bc  5944 FUNC    GLOBAL DEFAULT   15 LZ4_compress_fast_extState
+   592: 00000000000827a4    88 FUNC    GLOBAL DEFAULT   15 _ZNSt16invalid_argumentD2Ev
+   593: 0000000000082e08   524 FUNC    GLOBAL DEFAULT   15 __dynamic_cast
+   594: 0000000000021a18     5 OBJECT  GLOBAL DEFAULT   11 _ZTSPKDn
+   595: 0000000000036150   148 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon9calcWLA39EP10user_paramP6result
+   596: 000000000006e704   168 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm11ICJNIHelper19getStaticMethodInfoEP7_JNIEnvRNS0_14JNIObjectInfo_EPKcS7_S7_
+   597: 000000000007be44    80 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmRKS5_mm
+   598: 000000000007f940   344 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk14stofERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEEPm
+   599: 00000000000827a4    88 FUNC    GLOBAL DEFAULT   15 _ZNSt16invalid_argumentD1Ev
+   600: 000000000004ef08   440 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA4314getPhysicalAgeEidi
+   601: 000000000007d700   168 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE9push_backEw
+   602: 00000000000828f0    44 FUNC    GLOBAL DEFAULT   15 _ZNSt16invalid_argumentD0Ev
+   603: 00000000000a88c8    24 OBJECT  GLOBAL DEFAULT   18 _ZTISt8bad_cast
+   604: 00000000000a7e38    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPDn
+   605: 00000000000a7fe8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKa
+   606: 000000000003ef00    80 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA076getBMIEfi
+   607: 00000000000700dc   328 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_SA_EEEEENSJ_INS_15__tree_iteratorISB_PNS_11__tree_nodeISB_PvEElEEbEENS_21__tree_const_iteratorISB_SS_lEERKT_DpOT0_
+   608: 000000000007be94   432 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertENS_11__wrap_iterIPKcEEc
+   609: 00000000000a7ea8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKb
+   610: 000000000009c8b0     8 FUNC    WEAK   DEFAULT   15 _ZdaPvm
+   611: 00000000000a7bd0    24 OBJECT  GLOBAL DEFAULT   18 _ZTISt12out_of_range
+   612: 00000000000a7f48    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKc
+   613: 0000000000021ae7     5 OBJECT  GLOBAL DEFAULT   11 _ZTSPKDs
+   614: 000000000005f61c     8 FUNC    GLOBAL DEFAULT   15 LZ4_compress_limitedOutput_withState
+   615: 000000000009d450  1436 FUNC    GLOBAL DEFAULT   15 __gxx_personality_v0
+   616: 00000000000a83f8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKd
+   617: 00000000000a8448    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKe
+   618: 0000000000021adb     5 OBJECT  GLOBAL DEFAULT   11 _ZTSPKDu
+   619: 000000000006430c     8 FUNC    GLOBAL DEFAULT   15 LZ4_compress_HC_continue_destSize
+   620: 00000000000a83a8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKf
+   621: 00000000000a8518    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPDs
+   622: 00000000000827a4    88 FUNC    GLOBAL DEFAULT   15 _ZNSt12out_of_rangeD2Ev
+   623: 00000000000a8498    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKg
+   624: 000000000004af14  2536 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA364calcE28__ICBodyFatAlgorithmParams__
+   625: 000000000006e9ec    12 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm11ICJNIHelper10getFieldIdEP7_JNIEnvP7_jclassPKcS7_
+   626: 00000000000827a4    88 FUNC    GLOBAL DEFAULT   15 _ZNSt12out_of_rangeD1Ev
+   627: 00000000000a7f98    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKh
+   628: 00000000000a84c8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPDu
+   629: 0000000000036e98  6840 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm4calcE28__ICBodyFatAlgorithmParams__
+   630: 0000000000082948    44 FUNC    GLOBAL DEFAULT   15 _ZNSt12out_of_rangeD0Ev
+   631: 00000000000a80d8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKi
+   632: 000000000003bd34   508 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN117getBodyFatPercentEdiidii
+   633: 0000000000044924   164 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA347imp_sumEPfh
+   634: 0000000000079f70   164 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6__initEPKcmm
+   635: 0000000000021640     8 OBJECT  WEAK   DEFAULT   11 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE4nposE
+   636: 0000000000021b87    13 OBJECT  GLOBAL DEFAULT   11 _ZTSSt9type_info
+   637: 00000000000a8128    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKj
+   638: 0000000000036a34   164 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm6getBMREdiiddi26__ICBodyFatAlgorithmType__i
+   639: 000000000004489c   136 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3411imp_mul_bmiEPffhS0_
+   640: 0000000000036214    48 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon13getLegBalanceEff
+   641: 000000000003d3ec   156 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN24ceilEd
+   642: 000000000005f624    56 FUNC    GLOBAL DEFAULT   15 LZ4_compress_withState
+   643: 000000000007aa10   388 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7reserveEm
+   644: 0000000000021a41     2 OBJECT  GLOBAL DEFAULT   11 _ZTSa
+   645: 00000000000a8178    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKl
+   646: 00000000000a8630    56 OBJECT  GLOBAL DEFAULT   18 _ZTVN10__cxxabiv116__enum_type_infoE
+   647: 000000000003dc48   196 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN218getMoisturePercentEdiidii
+   648: 00000000000798e0    56 FUNC    GLOBAL DEFAULT   15 _ZNSt11logic_errorC2ERKS_
+   649: 0000000000021a1d     2 OBJECT  GLOBAL DEFAULT   11 _ZTSb
+   650: 00000000000a81c8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKm
+   651: 000000000005f590   140 FUNC    GLOBAL DEFAULT   15 LZ4_compress
+   652: 0000000000021a2f     2 OBJECT  GLOBAL DEFAULT   11 _ZTSc
+   653: 00000000000a82b8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKn
+   654: 0000000000034af4   144 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon14getStandardBMREiiii
+   655: 000000000005af74  1492 FUNC    GLOBAL DEFAULT   15 LZ4_decompress_safe
+   656: 000000000007957c   300 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE25__emplace_unique_key_argsIS7_JRKNS_21piecewise_construct_tENS_5tupleIJOS7_EEENSM_IJEEEEEENS_4pairINS_15__tree_iteratorISB_PNS_11__tree_nodeISB_PvEElEEbEERKT_DpOT0_
+   657: 000000000007a040    84 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEmmPKc
+   658: 000000000007ab94   212 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm
+   659: 00000000000a8308    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKo
+   660: 0000000000021ab9     2 OBJECT  GLOBAL DEFAULT   11 _ZTSd
+   661: 0000000000044214   532 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3411getBodyTypeEidd
+   662: 00000000000565a4   460 FUNC    GLOBAL DEFAULT   15 LZ4_loadDict_internal
+   663: 000000000005bac4   436 FUNC    GLOBAL DEFAULT   15 LZ4_decompress_fast
+   664: 000000000006c778   156 FUNC    WEAK   DEFAULT   15 _ZN7_JNIEnv16CallObjectMethodEP8_jobjectP10_jmethodIDz
+   665: 0000000000021ac2     2 OBJECT  GLOBAL DEFAULT   11 _ZTSe
+   666: 0000000000044428   860 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3415getBodyType_570Eidd
+   667: 000000000004b998   188 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA376getBMIEid
+   668: 0000000000079a90    56 FUNC    GLOBAL DEFAULT   15 _ZNSt13runtime_errorC2ERKS_
+   669: 0000000000021889    17 OBJECT  GLOBAL DEFAULT   11 _ZTSSt12out_of_range
+   670: 0000000000021ab0     2 OBJECT  GLOBAL DEFAULT   11 _ZTSf
+   671: 0000000000032fc8    32 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon19getStandardBMIUpperEi
+   672: 000000000007af14    76 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKc
+   673: 000000000007e458   352 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6resizeEmw
+   674: 000000000007e5b8    80 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6insertEmRKS5_mm
+   675: 00000000000826ec    16 FUNC    GLOBAL DEFAULT   15 _ZNKSt13bad_exception4whatEv
+   676: 0000000000021acb     2 OBJECT  GLOBAL DEFAULT   11 _ZTSg
+   677: 000000000003d7f0   176 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN225getSubcutaneousFatPercentEdiidii
+   678: 0000000000082634    36 FUNC    GLOBAL DEFAULT   15 __cxa_get_globals
+   679: 0000000000021a38     2 OBJECT  GLOBAL DEFAULT   11 _ZTSh
+   680: 00000000000a8038    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKs
+   681: 000000000009c944    12 FUNC    WEAK   DEFAULT   15 _ZdaPvmSt11align_val_t
+   682: 00000000000367f4   188 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm25getSubcutaneousFatPercentEdiiddi26__ICBodyFatAlgorithmType__i
+   683: 000000000003ad7c    44 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmInter17getSkeletalMuscleEdiidii
+   684: 00000000000a8088    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKt
+   685: 0000000000021a5c     2 OBJECT  GLOBAL DEFAULT   11 _ZTSi
+   686: 0000000000047884    80 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA356getBMIEfi
+   687: 0000000000049988  1320 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA368getScoreEfiiffii
+   688: 0000000000021a65     2 OBJECT  GLOBAL DEFAULT   11 _ZTSj
+   689: 0000000000036ad8   232 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm11getBoneMassEdiiddi26__ICBodyFatAlgorithmType__i
+   690: 0000000000043e90   156 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA344ceilEd
+   691: 0000000000064044    16 FUNC    GLOBAL DEFAULT   15 LZ4_attach_HC_dictionary
+   692: 00000000000a7e08    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKv
+   693: 000000000003ada8  2988 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmInter4calcE28__ICBodyFatAlgorithmParams__
+   694: 00000000000478d4   132 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3511getBiaParamEifiiif
+   695: 00000000000a7ef8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKw
+   696: 0000000000021a6e     2 OBJECT  GLOBAL DEFAULT   11 _ZTSl
+   697: 000000000007cf00   156 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE7reserveEm
+   698: 0000000000021a77     2 OBJECT  GLOBAL DEFAULT   11 _ZTSm
+   699: 00000000000a8218    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKx
+   700: 00000000000a2640     8 FUNC    WEAK   DEFAULT   16 _Znam
+   701: 000000000009d124    40 FUNC    GLOBAL DEFAULT   15 __cxa_uncaught_exceptions
+   702: 000000000003f8d0   212 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA0725getSubcutaneousFatPercentEfiiffii
+   703: 0000000000070670    24 FUNC    GLOBAL DEFAULT   15 Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getBoneMass
+   704: 00000000000a8268    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPKy
+   705: 0000000000021a92     2 OBJECT  GLOBAL DEFAULT   11 _ZTSn
+   706: 0000000000063ce0   280 FUNC    GLOBAL DEFAULT   15 LZ4_compress_HC_destSize
+   707: 00000000000a7c28    24 OBJECT  GLOBAL DEFAULT   18 _ZTISt11range_error
+   708: 0000000000021a9b     2 OBJECT  GLOBAL DEFAULT   11 _ZTSo
+   709: 0000000000032efc   172 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon5ceil2Efi
+   710: 000000000007a70c   124 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE13find_first_ofEPKcmm
+   711: 00000000000366ac   140 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm6getBMIEdi26__ICBodyFatAlgorithmType__i
+   712: 000000000007de3c    72 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE2atEm
+   713: 00000000000a7ba8    40 OBJECT  GLOBAL DEFAULT   18 _ZTVSt12out_of_range
+   714: 00000000000a7a10    40 OBJECT  GLOBAL DEFAULT   18 _ZTVSt13bad_exception
+   715: 000000000004ae10   260 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3617getSkeletalMuscleEfiiffii
+   716: 000000000006e7ac   168 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm11ICJNIHelper13getMethodInfoEP7_JNIEnvRNS0_14JNIObjectInfo_EPKcS7_S7_
+   717: 000000000004ee78   144 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA436getBMIEid
+   718: 000000000007ae74   160 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6__initEmc
+   719: 0000000000021a4a     2 OBJECT  GLOBAL DEFAULT   11 _ZTSs
+   720: 000000000005f340   492 FUNC    GLOBAL DEFAULT   15 LZ4_decompress_fast_usingDict
+   721: 000000000008267c     8 FUNC    GLOBAL DEFAULT   15 _ZNSt20bad_array_new_lengthD2Ev
+   722: 0000000000021a53     2 OBJECT  GLOBAL DEFAULT   11 _ZTSt
+   723: 00000000000486d8   468 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3511getBoneMassEfiiffii
+   724: 000000000004a0fc   536 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3618__getMusclePercentEfiiffii
+   725: 000000000008267c     8 FUNC    GLOBAL DEFAULT   15 _ZNSt20bad_array_new_lengthD1Ev
+   726: 000000000007f3a8   288 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk14stolERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEEPmi
+   727: 000000000003e264   264 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN210getProteinEdiidii
+   728: 0000000000064478   176 FUNC    GLOBAL DEFAULT   15 LZ4_compressHC_limitedOutput
+   729: 0000000000064b4c    88 FUNC    GLOBAL DEFAULT   15 LZ4_compressHC2_continue
+   730: 000000000007ca00   180 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6__initEPKwm
+   731: 000000000007c704    44 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEC1ERKS5_RKS4_
+   732: 0000000000082418    20 FUNC    GLOBAL DEFAULT   15 _ZSt15get_new_handlerv
+   733: 0000000000082768    44 FUNC    GLOBAL DEFAULT   15 _ZNSt20bad_array_new_lengthD0Ev
+   734: 00000000000a7a38    24 OBJECT  GLOBAL DEFAULT   18 _ZTISt13bad_exception
+   735: 0000000000021a08     2 OBJECT  GLOBAL DEFAULT   11 _ZTSv
+   736: 0000000000056a98    56 FUNC    GLOBAL DEFAULT   15 LZ4_attach_dictionary
+   737: 0000000000079480   252 FUNC    GLOBAL DEFAULT   15 Java_com_icomon_others_ICLZ4Alg_native_1compress
+   738: 0000000000021a26     2 OBJECT  GLOBAL DEFAULT   11 _ZTSw
+   739: 0000000000036244    92 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon19getArmAndLegBalanceEffff
+   740: 000000000003fe68   316 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA0710getProteinEfiiffii
+   741: 000000000003cbac  1460 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN14calcE28__ICBodyFatAlgorithmParams__
+   742: 0000000000021a80     2 OBJECT  GLOBAL DEFAULT   11 _ZTSx
+   743: 000000000009c858    48 FUNC    WEAK   DEFAULT   15 _ZnamRKSt9nothrow_t
+   744: 000000000003ee4c   108 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA074ceilEf
+   745: 00000000000400a8  2688 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA074calcE28__ICBodyFatAlgorithmParams__
+   746: 000000000003f664   380 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA0718__getMusclePercentEfiiffii
+   747: 0000000000047958  1340 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA358getScoreEfiiffii
+   748: 000000000007a140    24 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEED2Ev
+   749: 0000000000021a89     2 OBJECT  GLOBAL DEFAULT   11 _ZTSy
+   750: 000000000003c1c0   160 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN116getMusclePercentEdiidii
+   751: 0000000000040e38   108 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA2515getPhysicalAge2Eii
+   752: 000000000007a140    24 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEED1Ev
+   753: 00000000000b00c0     8 OBJECT  GLOBAL DEFAULT   26 __cxa_new_handler
+   754: 0000000000043f2c   188 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA346getBMIEid
+   755: 000000000004bc78     8 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3711getBodyTypeE28__ICBodyFatAlgorithmParams__
+   756: 000000000007c7c0    24 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEED2Ev
+   757: 000000000003d160   312 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN213sub_1002A75C4Eiid
+   758: 00000000000564fc    12 FUNC    GLOBAL DEFAULT   15 LZ4_resetStream
+   759: 000000000006f6a8   148 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValueC2ENSt6__ndk112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+   760: 000000000007c7c0    24 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEED1Ev
+   761: 000000000004ba54   440 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3714getPhysicalAgeEidi
+   762: 000000000005bc78  1488 FUNC    GLOBAL DEFAULT   15 LZ4_decompress_safe_withPrefix64k
+   763: 000000000007c5e4    44 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEC2ERKS5_
+   764: 000000000007c6b0    84 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE7replaceEmmPKw
+   765: 000000000007cab4    72 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE2atEm
+   766: 000000000003bf80   176 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN125getSubcutaneousFatPercentEdiidii
+   767: 0000000000056464   100 FUNC    GLOBAL DEFAULT   15 LZ4_compress_destSize
+   768: 000000000007c5e4    44 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEC1ERKS5_
+   769: 000000000009cd80    80 FUNC    GLOBAL DEFAULT   15 __cxa_current_exception_type
+   770: 0000000000084548    16 FUNC    GLOBAL DEFAULT   15 _ZNKSt10bad_typeid4whatEv
+   771: 0000000000082834    88 FUNC    GLOBAL DEFAULT   15 _ZNSt14overflow_errorD2Ev
+   772: 0000000000048a7c   176 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3514getPhysicalAgeEfiiffii
+   773: 000000000006e3e4   548 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk16vectorIN6icomon9algorithm7ICValueENS_9allocatorIS3_EEE21__push_back_slow_pathIRKS3_EEPS3_OT_
+   774: 0000000000082834    88 FUNC    GLOBAL DEFAULT   15 _ZNSt14overflow_errorD1Ev
+   775: 0000000000040bc4   188 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA256getBMIEid
+   776: 0000000000079974   148 FUNC    GLOBAL DEFAULT   15 _ZNSt13runtime_errorC1ERKNSt6__ndk112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE
+   777: 00000000000829a0    44 FUNC    GLOBAL DEFAULT   15 _ZNSt14overflow_errorD0Ev
+   778: 000000000007ba84   176 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7compareEmmRKS5_mm
+   779: 000000000007cca8   392 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE7replaceEmmmw
+   780: 0000000000082834    88 FUNC    GLOBAL DEFAULT   15 _ZNSt13runtime_errorD2Ev
+   781: 00000000000a7cc0    24 OBJECT  GLOBAL DEFAULT   18 _ZTIN10__cxxabiv116__shim_type_infoE
+   782: 00000000000a2648   144 FUNC    WEAK   DEFAULT   16 _ZnwmSt11align_val_t
+   783: 00000000000361e4    48 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon13getArmBalanceEff
+   784: 0000000000039fb4   176 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmInter25getSubcutaneousFatPercentEdiidii
+   785: 000000000003f558   268 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA0714getVisceralFatEfiiffii
+   786: 0000000000082834    88 FUNC    GLOBAL DEFAULT   15 _ZNSt13runtime_errorD1Ev
+   787: 00000000000a8738    80 OBJECT  GLOBAL DEFAULT   18 _ZTVN10__cxxabiv121__vmi_class_type_infoE
+   788: 000000000004a8c4   464 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3618getMoisturePercentEfiiffii
+   789: 0000000000063e20    52 FUNC    GLOBAL DEFAULT   15 LZ4_createStreamHC
+   790: 000000000007e794   348 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk14stoiERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPmi
+   791: 000000000008288c    44 FUNC    GLOBAL DEFAULT   15 _ZNSt13runtime_errorD0Ev
+   792: 000000000007e608   264 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_
+   793: 000000000009c8e8    48 FUNC    WEAK   DEFAULT   15 _ZnamSt11align_val_tRKSt9nothrow_t
+   794: 0000000000035420   544 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon10predictWHREP28__ICBodyFatAlgorithmParams__f
+   795: 000000000003c498  1368 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN114getPhysicalAgeEdiidii
+   796: 000000000005f69c   436 FUNC    GLOBAL DEFAULT   15 LZ4_uncompress
+   797: 000000000007f244   356 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk14stoiERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEEPmi
+   798: 0000000000056770   376 FUNC    GLOBAL DEFAULT   15 LZ4_loadDict
+   799: 0000000000082828    12 FUNC    GLOBAL DEFAULT   15 _ZNKSt11logic_error4whatEv
+   800: 00000000000a88b8    16 OBJECT  GLOBAL DEFAULT   18 _ZTISt9type_info
+   801: 000000000003fbe8   464 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA0718getMoisturePercentEfiiffii
+   802: 000000000005f8b0     8 FUNC    GLOBAL DEFAULT   15 LZ4_slideInputBuffer
+   803: 00000000000643c0   184 FUNC    GLOBAL DEFAULT   15 LZ4_compressHC
+   804: 000000000003c9f0   264 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN110getProteinEdiidii
+   805: 000000000006dae0   740 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE14__assign_multiINS_21__tree_const_iteratorISB_PNS_11__tree_nodeISB_PvEElEEEEvT_SP_
+   806: 000000000007ce30     8 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6assignEPKwm
+   807: 00000000000827a4    88 FUNC    GLOBAL DEFAULT   15 _ZNSt12length_errorD2Ev
+   808: 00000000000a88e0    24 OBJECT  GLOBAL DEFAULT   18 _ZTISt10bad_typeid
+   809: 00000000000827a4    88 FUNC    GLOBAL DEFAULT   15 _ZNSt12length_errorD1Ev
+   810: 000000000006fb7c    56 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValue7toInt64Ev
+   811: 00000000000530f4    44 FUNC    GLOBAL DEFAULT   15 LZ4_initStream
+   812: 00000000000564c8    52 FUNC    GLOBAL DEFAULT   15 LZ4_createStream
+   813: 000000000008291c    44 FUNC    GLOBAL DEFAULT   15 _ZNSt12length_errorD0Ev
+   814: 000000000003d544   604 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN217getBodyFatPercentEdiidii
+   815: 000000000003a2c0   616 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmInter6getBMREdiidii
+   816: 0000000000082740    16 FUNC    GLOBAL DEFAULT   15 _ZNKSt9bad_alloc4whatEv
+   817: 00000000000a7c40    40 OBJECT  GLOBAL DEFAULT   18 _ZTVSt14overflow_error
+   818: 00000000000a26d8     8 FUNC    WEAK   DEFAULT   16 _ZnamSt11align_val_t
+   819: 0000000000064054   140 FUNC    GLOBAL DEFAULT   15 LZ4_compress_HC_continue
+   820: 000000000007b114   308 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc
+   821: 0000000000040ea4     8 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA2511getBodyTypeE28__ICBodyFatAlgorithmParams__
+   822: 000000000003b954   312 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN113sub_1002A75C4Eiid
+   823: 0000000000063b3c   140 FUNC    GLOBAL DEFAULT   15 LZ4_compress_HC_extStateHC
+   824: 000000000006e9f8   308 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm11ICJNIHelper14string2jstringEP7_JNIEnvPKc
+   825: 0000000000021928    34 OBJECT  GLOBAL DEFAULT   11 _ZTSN10__cxxabiv117__pbase_type_infoE
+   826: 0000000000036698    20 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm6getImpEd26__ICBodyFatAlgorithmType__i
+   827: 00000000000218e5    33 OBJECT  GLOBAL DEFAULT   11 _ZTSN10__cxxabiv116__shim_type_infoE
+   828: 000000000009c918     8 FUNC    WEAK   DEFAULT   15 _ZdlPvSt11align_val_t
+   829: 0000000000039c30   900 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmInter17getBodyFatPercentEdiidii
+   830: 000000000003ef50   132 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA0711getBiaParamEifiiif
+   831: 000000000005e874  2764 FUNC    GLOBAL DEFAULT   15 LZ4_decompress_safe_partial_usingDict
+   832: 0000000000063e70   100 FUNC    GLOBAL DEFAULT   15 LZ4_resetStreamHC
+   833: 000000000006ed8c   180 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm11ICJNIHelper13getObjectTypeEP7_JNIEnvP8_jobject
+   834: 000000000009cbac    92 FUNC    GLOBAL DEFAULT   15 __cxa_throw
+   835: 000000000007d3e8   240 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6__initEmw
+   836: 000000000003e420  1112 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN28getScoreEdiidii
+   837: 00000000000706d0    24 FUNC    GLOBAL DEFAULT   15 Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getSkeletalMuscle
+   838: 00000000000498b4    80 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA366getBMIEfi
+   839: 000000000005f8b8   688 FUNC    GLOBAL DEFAULT   15 LZ4HC_searchExtDict
+   840: 000000000006fbec    52 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm7ICValue8toDoubleEv
+   841: 000000000007ea08   364 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk15stoulERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPmi
+   842: 0000000000082750    24 FUNC    GLOBAL DEFAULT   15 _ZNSt20bad_array_new_lengthC2Ev
+   843: 00000000000a7d38    24 OBJECT  GLOBAL DEFAULT   18 _ZTIN10__cxxabiv129__pointer_to_member_type_infoE
+   844: 000000000003a210   176 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmInter16getMusclePercentEdiidii
+   845: 000000000003eeb8    72 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA076getImpEff
+   846: 00000000000a7b68    40 OBJECT  GLOBAL DEFAULT   18 _ZTVSt12length_error
+   847: 0000000000082750    24 FUNC    GLOBAL DEFAULT   15 _ZNSt20bad_array_new_lengthC1Ev
+   848: 0000000000082834    88 FUNC    GLOBAL DEFAULT   15 _ZNSt15underflow_errorD2Ev
+   849: 000000000003db60   232 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN26getBMREdiidii
+   850: 000000000006d428   156 FUNC    WEAK   DEFAULT   15 _ZN7_JNIEnv16CallDoubleMethodEP8_jobjectP10_jmethodIDz
+   851: 000000000007f4c8   380 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk15stoulERKNS_12basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEEPmi
+   852: 0000000000082834    88 FUNC    GLOBAL DEFAULT   15 _ZNSt15underflow_errorD1Ev
+   853: 0000000000035640   104 FUNC    GLOBAL DEFAULT   15 _ZN11ICAlgCommon7calcWHREP28__ICBodyFatAlgorithmParams__f
+   854: 00000000000829cc    44 FUNC    GLOBAL DEFAULT   15 _ZNSt15underflow_errorD0Ev
+   855: 000000000005d2f4    28 FUNC    GLOBAL DEFAULT   15 LZ4_freeStreamDecode
+   856: 000000000006c814  2936 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm13ICCommon_Java14Object2ICValueEP7_JNIEnvP8_jobjectNS0_15JavaObjectType_E
+   857: 000000000007c704    44 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEC2ERKS5_RKS4_
+   858: 00000000000a7b50    24 OBJECT  GLOBAL DEFAULT   18 _ZTISt16invalid_argument
+   859: 000000000003633c   860 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm11getBodyTypeEidd
+   860: 000000000006e250   168 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE16__construct_nodeIJRKNS_4pairIKS7_SA_EEEEENS_10unique_ptrINS_11__tree_nodeISB_PvEENS_22__tree_node_destructorINS5_ISR_EEEEEEDpOT_
+   861: 000000000003f9a4    68 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA0716getMusclePercentEfiiffii
+   862: 0000000000036bc0   188 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm18getMoisturePercentEdiiddi26__ICBodyFatAlgorithmType__i
+   863: 0000000000036ddc   188 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm17getSkeletalMuscleEdiiddi26__ICBodyFatAlgorithmType__i
+   864: 0000000000044c50 11136 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA344calcE28__ICBodyFatAlgorithmParams__
+   865: 0000000000079918    92 FUNC    GLOBAL DEFAULT   15 _ZNSt11logic_erroraSERKS_
+   866: 0000000000021b3b    37 OBJECT  GLOBAL DEFAULT   11 _ZTSN10__cxxabiv120__si_class_type_infoE
+   867: 000000000003a8ac   812 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmInter14getPhysicalAgeEdiidii
+   868: 00000000000485d8    68 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3516getMusclePercentEfiiffii
+   869: 000000000004b8fc   156 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA374ceilEd
+   870: 000000000007ef98   328 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk14stodERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPm
+   871: 00000000000a7b28    40 OBJECT  GLOBAL DEFAULT   18 _ZTVSt16invalid_argument
+   872: 000000000008267c     8 FUNC    GLOBAL DEFAULT   15 _ZNSt13bad_exceptionD2Ev
+   873: 00000000000a7cd8    24 OBJECT  GLOBAL DEFAULT   18 _ZTIN10__cxxabiv117__class_type_infoE
+   874: 00000000000a8788    24 OBJECT  GLOBAL DEFAULT   18 _ZTIN10__cxxabiv121__vmi_class_type_infoE
+   875: 000000000008267c     8 FUNC    GLOBAL DEFAULT   15 _ZNSt13bad_exceptionD1Ev
+   876: 000000000004bc80   532 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3711getBodyTypeEidd
+   877: 000000000006f2dc   156 FUNC    WEAK   DEFAULT   15 _ZN7_JNIEnv22CallStaticObjectMethodEP7_jclassP10_jmethodIDz
+   878: 000000000007ac68    80 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6assignERKS5_mm
+   879: 00000000000826c0    44 FUNC    GLOBAL DEFAULT   15 _ZNSt13bad_exceptionD0Ev
+   880: 000000000003d8a0   404 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN214getVisceralFatEdiidii
+   881: 000000000005f664    56 FUNC    GLOBAL DEFAULT   15 LZ4_compress_continue
+   882: 00000000000a7b90    24 OBJECT  GLOBAL DEFAULT   18 _ZTISt12length_error
+   883: 0000000000079ac8    92 FUNC    GLOBAL DEFAULT   15 _ZNSt13runtime_erroraSERKS_
+   884: 0000000000021a43     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPa
+   885: 000000000007b888   164 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7compareEmmPKc
+   886: 0000000000021a1f     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPb
+   887: 000000000009c898     8 FUNC    WEAK   DEFAULT   15 _ZdlPvm
+   888: 0000000000063c2c   180 FUNC    GLOBAL DEFAULT   15 LZ4_compress_HC
+   889: 0000000000021a31     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPc
+   890: 0000000000064b30    28 FUNC    GLOBAL DEFAULT   15 LZ4_freeHC
+   891: 0000000000021abb     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPd
+   892: 0000000000038950  4492 FUNC    GLOBAL DEFAULT   15 _ZN18ICBodyFatAlgorithm10calc_otherEdiiiidi
+   893: 00000000000704c0   260 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE12__find_equalIS7_EERPNS_16__tree_node_baseIPvEERPNS_15__tree_end_nodeISM_EERKT_
+   894: 000000000007b92c    68 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE2atEm
+   895: 0000000000021ac4     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPe
+   896: 000000000004f0c0   108 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA4315getPhysicalAge2Eii
+   897: 000000000007b970     8 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6assignEPKc
+   898: 0000000000021ab2     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPf
+   899: 0000000000055454   100 FUNC    GLOBAL DEFAULT   15 LZ4_compress_default
+   900: 000000000007a1e4   448 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmmc
+   901: 000000000007d5c0   320 FUNC    WEAK   DEFAULT   15 _ZNSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE9__grow_byEmmmmmm
+   902: 0000000000082348    20 FUNC    GLOBAL DEFAULT   15 _ZSt14get_unexpectedv
+   903: 0000000000021acd     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPg
+   904: 00000000000a85e0    24 OBJECT  GLOBAL DEFAULT   18 _ZTIN10__cxxabiv117__array_type_infoE
+   905: 000000000003f7e0   240 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA0716getFreeFatWeightEfiiffii
+   906: 0000000000021a3a     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPh
+   907: 00000000000a8810    56 OBJECT  GLOBAL DEFAULT   18 _ZTVN10__cxxabiv129__pointer_to_member_type_infoE
+   908: 0000000000021a5e     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPi
+   909: 000000000003f4a4   180 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA0717getBodyFatPercentEfiiffii
+   910: 0000000000021a67     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPj
+   911: 000000000004783c    72 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA356getImpEff
+   912: 000000000005f850     4 FUNC    GLOBAL DEFAULT   15 LZ4_uncompress_unknownOutputSize
+   913: 00000000000a7fc8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPa
+   914: 0000000000070628    24 FUNC    GLOBAL DEFAULT   15 Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getVisceralFat
+   915: 0000000000079eb8   184 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5rfindEPKcmm
+   916: 00000000000a7e88    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPb
+   917: 0000000000021a70     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPl
+   918: 00000000000a7f28    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPc
+   919: 0000000000021a79     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPm
+   920: 00000000000648f8   152 FUNC    GLOBAL DEFAULT   15 LZ4_compressHC_continue
+   921: 0000000000021a94     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPn
+   922: 00000000000a83d8    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPd
+   923: 000000000009cc2c    12 FUNC    GLOBAL DEFAULT   15 __cxa_get_exception_ptr
+   924: 000000000003ba8c   164 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN113sub_1002A751CEid
+   925: 0000000000043fe8   440 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3414getPhysicalAgeEidi
+   926: 000000000005f65c     8 FUNC    GLOBAL DEFAULT   15 LZ4_compress_limitedOutput_continue
+   927: 0000000000063df8    40 FUNC    GLOBAL DEFAULT   15 LZ4_setCompressionLevel
+   928: 000000000006e928   196 FUNC    GLOBAL DEFAULT   15 _ZN6icomon9algorithm11ICJNIHelper16createDictionaryEP7_JNIEnv
+   929: 0000000000082658    36 FUNC    GLOBAL DEFAULT   15 __cxa_get_globals_fast
+   930: 0000000000021878    17 OBJECT  GLOBAL DEFAULT   11 _ZTSSt12length_error
+   931: 00000000000a8848    40 OBJECT  GLOBAL DEFAULT   18 _ZTVSt8bad_cast
+   932: 0000000000021a9d     3 OBJECT  GLOBAL DEFAULT   11 _ZTSPo
+   933: 00000000000a8428    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPe
+   934: 00000000000a8388    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPf
+   935: 000000000009c93c     8 FUNC    WEAK   DEFAULT   15 _ZdaPvSt11align_val_tRKSt9nothrow_t
+   936: 000000000007d374   116 FUNC    WEAK   DEFAULT   15 _ZNKSt6__ndk112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE4findEwm
+   937: 000000000007f0e0   356 FUNC    GLOBAL DEFAULT   15 _ZNSt6__ndk15stoldERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPm
+   938: 00000000000a8680    80 OBJECT  GLOBAL DEFAULT   18 _ZTVN10__cxxabiv117__class_type_infoE
+   939: 00000000000a8478    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPg
+   940: 000000000003d7a0    80 FUNC    GLOBAL DEFAULT   15 _ZN20ICBodyFatAlgorithmN216getFreeFatWeightEdiidii
+   941: 00000000000480e4   536 FUNC    GLOBAL DEFAULT   15 _ZN23ICBodyFatAlgorithmWLA3518__getMusclePercentEfiiffii
+   942: 00000000000a7f78    32 OBJECT  GLOBAL DEFAULT   18 _ZTIPh
+--- UNDEFINED IMPORTS (FIRST 120) ---
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_finalize@LIBC (2)
+     2: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_atexit@LIBC (2)
+     3: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fmodf@LIBC (3)
+     4: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pow@LIBC (3)
+     5: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __stack_chk_fail@LIBC (2)
+     6: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fmod@LIBC (3)
+     7: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND memcpy@LIBC (2)
+     8: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND memset@LIBC (2)
+     9: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND malloc@LIBC (2)
+    10: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND free@LIBC (2)
+    11: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND memmove@LIBC (2)
+    12: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND calloc@LIBC (2)
+    13: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND memcmp@LIBC (2)
+    14: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strlen@LIBC (2)
+    15: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __vsprintf_chk@LIBC (2)
+    16: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND time@LIBC (2)
+    17: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND srand@LIBC (2)
+    18: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND memchr@LIBC (2)
+    19: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND wcslen@LIBC (2)
+    20: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND wmemchr@LIBC (2)
+    21: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND wmemcmp@LIBC (2)
+    22: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __errno@LIBC (2)
+    23: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strtol@LIBC (2)
+    24: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strtoul@LIBC (2)
+    25: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strtoll@LIBC (2)
+    26: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strtoull@LIBC (2)
+    27: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strtof@LIBC (2)
+    28: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strtod@LIBC (2)
+    29: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strtold@LIBC (2)
+    30: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND wcstol@LIBC (2)
+    31: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND wcstoul@LIBC (2)
+    32: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND wcstoll@LIBC (2)
+    33: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND wcstoull@LIBC (2)
+    34: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND wcstof@LIBC (2)
+    35: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND wcstod@LIBC (2)
+    36: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND wcstold@LIBC (2)
+    37: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND snprintf@LIBC (2)
+    38: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND swprintf@LIBC (2)
+    39: 0000000000000000     0 OBJECT  GLOBAL DEFAULT  UND __sF@LIBC (2)
+    40: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fwrite@LIBC (2)
+    41: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND vfprintf@LIBC (2)
+    42: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fputc@LIBC (2)
+    43: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND vasprintf@LIBC (2)
+    44: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND android_set_abort_message@LIBC (2)
+    45: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND openlog@LIBC (2)
+    46: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND syslog@LIBC (2)
+    47: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND closelog@LIBC (2)
+    48: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND abort@LIBC (2)
+    49: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strcmp@LIBC (2)
+    50: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND realloc@LIBC (2)
+    51: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND posix_memalign@LIBC (2)
+    52: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_lock@LIBC (2)
+    53: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_unlock@LIBC (2)
+    54: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_getspecific@LIBC (2)
+    55: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_once@LIBC (2)
+    56: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_setspecific@LIBC (2)
+    57: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_key_delete@LIBC (2)
+    58: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_key_create@LIBC (2)
+    59: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND getauxval@LIBC (2)
+    60: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __system_property_get@LIBC (2)
+    61: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strncmp@LIBC (2)
+    62: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fprintf@LIBC (2)
+    63: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fflush@LIBC (2)
+    64: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_wrlock@LIBC (2)
+    65: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_unlock@LIBC (2)
+    66: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND dl_iterate_phdr@LIBC (4)
+    67: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_rdlock@LIBC (2)
+    68: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND syscall@LIBC (2)
+--- DEMANGLED DYNSYMS (DEFINED) ---
+00000000000705c4 T JNI_OnLoad
+00000000000706e8 T Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1calc
+0000000000074e74 T Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1calc_1other
+00000000000705e8 T Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getBMI
+0000000000070658 T Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getBMR
+00000000000705f8 T Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getBodyFatPercent
+0000000000070670 T Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getBoneMass
+0000000000070688 T Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getMoisturePercent
+0000000000070640 T Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getMusclePercent
+00000000000706a0 T Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getPhysicalAge
+00000000000706b8 T Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getProtein
+00000000000706d0 T Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getSkeletalMuscle
+0000000000070610 T Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getSubcutaneousFatPercent
+0000000000070628 T Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getVisceralFat
+0000000000079480 T Java_com_icomon_others_ICLZ4Alg_native_1compress
+000000000005f8b8 T LZ4HC_searchExtDict
+0000000000064044 T LZ4_attach_HC_dictionary
+0000000000056a98 T LZ4_attach_dictionary
+000000000005f590 T LZ4_compress
+0000000000051984 T LZ4_compressBound
+00000000000643c0 T LZ4_compressHC
+0000000000064528 T LZ4_compressHC2
+0000000000064b4c T LZ4_compressHC2_continue
+00000000000645e4 T LZ4_compressHC2_limitedOutput
+0000000000064ba4 T LZ4_compressHC2_limitedOutput_continue
+000000000006486c T LZ4_compressHC2_limitedOutput_withStateHC
+00000000000647c4 T LZ4_compressHC2_withStateHC
+00000000000648f8 T LZ4_compressHC_continue
+0000000000064478 T LZ4_compressHC_limitedOutput
+0000000000064990 T LZ4_compressHC_limitedOutput_continue
+000000000006473c T LZ4_compressHC_limitedOutput_withStateHC
+0000000000064698 T LZ4_compressHC_withStateHC
+0000000000063c2c T LZ4_compress_HC
+0000000000064054 T LZ4_compress_HC_continue
+000000000006430c T LZ4_compress_HC_continue_destSize
+0000000000063ce0 T LZ4_compress_HC_destSize
+0000000000063b3c T LZ4_compress_HC_extStateHC
+000000000005fb74 T LZ4_compress_HC_extStateHC_fastReset
+000000000005f664 T LZ4_compress_continue
+0000000000055454 T LZ4_compress_default
+0000000000056464 T LZ4_compress_destSize
+00000000000554b8 T LZ4_compress_destSize_extState
+00000000000553f0 T LZ4_compress_fast
+0000000000056ad0 T LZ4_compress_fast_continue
+00000000000519bc T LZ4_compress_fast_extState
+0000000000053120 T LZ4_compress_fast_extState_fastReset
+0000000000059d38 T LZ4_compress_forceExtDict
+000000000005f52c T LZ4_compress_limitedOutput
+000000000005f65c T LZ4_compress_limitedOutput_continue
+000000000005f61c T LZ4_compress_limitedOutput_withState
+000000000005f624 T LZ4_compress_withState
+000000000005f87c T LZ4_create
+0000000000064adc T LZ4_createHC
+00000000000564c8 T LZ4_createStream
+000000000005d2e8 T LZ4_createStreamDecode
+0000000000063e20 T LZ4_createStreamHC
+000000000005d330 T LZ4_decoderRingBufferSize
+000000000005bac4 T LZ4_decompress_fast
+000000000005e1f0 T LZ4_decompress_fast_continue
+000000000005f340 T LZ4_decompress_fast_usingDict
+000000000005c248 T LZ4_decompress_fast_withPrefix64k
+000000000005af74 T LZ4_decompress_safe
+000000000005d354 T LZ4_decompress_safe_continue
+000000000005c3fc T LZ4_decompress_safe_forceExtDict
+000000000005b548 T LZ4_decompress_safe_partial
+000000000005cba0 T LZ4_decompress_safe_partial_forceExtDict
+000000000005e874 T LZ4_decompress_safe_partial_usingDict
+000000000005e83c T LZ4_decompress_safe_usingDict
+000000000005bc78 T LZ4_decompress_safe_withPrefix64k
+0000000000063ed4 T LZ4_favorDecompressionSpeed
+0000000000064b30 T LZ4_freeHC
+0000000000056588 T LZ4_freeStream
+000000000005d2f4 T LZ4_freeStreamDecode
+0000000000063e54 T LZ4_freeStreamHC
+00000000000530f4 T LZ4_initStream
+0000000000063bc8 T LZ4_initStreamHC
+0000000000056770 T LZ4_loadDict
+0000000000063eec T LZ4_loadDictHC
+00000000000568e8 T LZ4_loadDictSlow
+00000000000565a4 T LZ4_loadDict_internal
+00000000000564fc T LZ4_resetStream
+0000000000063e70 T LZ4_resetStreamHC
+000000000005fcd8 T LZ4_resetStreamHC_fast
+000000000005f85c T LZ4_resetStreamState
+0000000000064a28 T LZ4_resetStreamStateHC
+0000000000056508 T LZ4_resetStream_fast
+000000000005af08 T LZ4_saveDict
+0000000000064314 T LZ4_saveDictHC
+0000000000063df8 T LZ4_setCompressionLevel
+000000000005d310 T LZ4_setStreamDecode
+00000000000519b4 T LZ4_sizeofState
+000000000005fb68 T LZ4_sizeofStateHC
+000000000005f854 T LZ4_sizeofStreamState
+0000000000064a1c T LZ4_sizeofStreamStateHC
+000000000005f8b0 T LZ4_slideInputBuffer
+0000000000064bf4 T LZ4_slideInputBufferHC
+000000000005f69c T LZ4_uncompress
+000000000005f850 T LZ4_uncompress_unknownOutputSize
+0000000000051970 T LZ4_versionNumber
+0000000000051978 T LZ4_versionString
+000000000004f6a4 T predict(ICWLA43_user_param*)
+0000000000035420 T ICAlgCommon::predictWHR(__ICBodyFatAlgorithmParams__*, float)
+0000000000035250 T ICAlgCommon::imp_mul_bmi(float*, float, unsigned char, float*)
+00000000000361e4 T ICAlgCommon::getArmBalance(float, float)
+0000000000036214 T ICAlgCommon::getLegBalance(float, float)
+00000000000356a8 T ICAlgCommon::predict_param(user_param*, result*)
+0000000000034c40 T ICAlgCommon::getPhysicalAge(int, float, int)
+0000000000033920 T ICAlgCommon::getStandardBFM(int, int, int, int)
+0000000000032fe8 T ICAlgCommon::getStandardBMI(int, int, int, int)
+0000000000034af4 T ICAlgCommon::getStandardBMR(int, int, int, int)
+000000000003398c T ICAlgCommon::getStandardFFM(int, int, int, int)
+00000000000339f8 T ICAlgCommon::getStandardSMM(int, int, int)
+00000000000351c4 T ICAlgCommon::height_div_imp(float*, float, unsigned char, float*)
+0000000000035138 T ICAlgCommon::imp_div_height(float*, float, unsigned char, float*)
+0000000000034de8 T ICAlgCommon::getBodyType_570(int, float, float)
+00000000000338c0 T ICAlgCommon::getStandardBMI2(int, int, int, int)
+000000000003537c T ICAlgCommon::VectorDotProduct(double*, double*, unsigned char)
+00000000000338e4 T ICAlgCommon::getStandardWeight(int, int, int, int)
+0000000000036244 T ICAlgCommon::getArmAndLegBalance(float, float, float, float)
+0000000000032fa8 T ICAlgCommon::getStandardBMILower(int)
+0000000000032fc8 T ICAlgCommon::getStandardBMIUpper(int)
+0000000000032e70 T ICAlgCommon::ceil(float)
+0000000000032efc T ICAlgCommon::ceil2(float, int)
+0000000000034b84 T ICAlgCommon::getSMI(int, float, float)
+0000000000035640 T ICAlgCommon::calcWHR(__ICBodyFatAlgorithmParams__*, float)
+00000000000352d8 T ICAlgCommon::imp_sum(float*, unsigned char)
+0000000000034a08 T ICAlgCommon::getScore(int, float, int, int, float, int)
+0000000000036150 T ICAlgCommon::calcWLA39(user_param*, result*)
+0000000000038950 T ICBodyFatAlgorithm::calc_other(double, int, int, int, int, double, int)
+0000000000036d20 T ICBodyFatAlgorithm::getProtein(double, int, int, double, double, int, __ICBodyFatAlgorithmType__, int)
+000000000003633c T ICBodyFatAlgorithm::getBodyType(int, double, double)
+0000000000036ad8 T ICBodyFatAlgorithm::getBoneMass(double, int, int, double, double, int, __ICBodyFatAlgorithmType__, int)
+0000000000036c7c T ICBodyFatAlgorithm::getPhysicalAge(double, int, int, double, double, int, __ICBodyFatAlgorithmType__, int)
+00000000000368b0 T ICBodyFatAlgorithm::getVisceralFat(double, int, int, double, double, int, __ICBodyFatAlgorithmType__, int)
+0000000000036978 T ICBodyFatAlgorithm::getMusclePercent(double, int, int, double, double, int, __ICBodyFatAlgorithmType__, int)
+0000000000036738 T ICBodyFatAlgorithm::getBodyFatPercent(double, int, int, double, double, int, __ICBodyFatAlgorithmType__, int)
+0000000000036ddc T ICBodyFatAlgorithm::getSkeletalMuscle(double, int, int, double, double, int, __ICBodyFatAlgorithmType__, int)
+0000000000036bc0 T ICBodyFatAlgorithm::getMoisturePercent(double, int, int, double, double, int, __ICBodyFatAlgorithmType__, int)
+00000000000367f4 T ICBodyFatAlgorithm::getSubcutaneousFatPercent(double, int, int, double, double, int, __ICBodyFatAlgorithmType__, int)
+0000000000036e98 T ICBodyFatAlgorithm::calc(__ICBodyFatAlgorithmParams__)
+00000000000362a0 T ICBodyFatAlgorithm::ceil(double)
+00000000000366ac T ICBodyFatAlgorithm::getBMI(double, int, __ICBodyFatAlgorithmType__, int)
+0000000000036a34 T ICBodyFatAlgorithm::getBMR(double, int, int, double, double, int, __ICBodyFatAlgorithmType__, int)
+0000000000036698 T ICBodyFatAlgorithm::getImp(double, __ICBodyFatAlgorithmType__, int)
+000000000003c9f0 T ICBodyFatAlgorithmN1::getProtein(double, int, int, double, int, int)
+000000000003c260 T ICBodyFatAlgorithmN1::getBoneMass(double, int, int, double, int, int)
+000000000003bb30 T ICBodyFatAlgorithmN1::sub_1002A747C(double)
+000000000003ba8c T ICBodyFatAlgorithmN1::sub_1002A751C(int, double)
+000000000003b954 T ICBodyFatAlgorithmN1::sub_1002A75C4(int, int, double)
+000000000003c498 T ICBodyFatAlgorithmN1::getPhysicalAge(double, int, int, double, int, int)
+000000000003c030 T ICBodyFatAlgorithmN1::getVisceralFat(double, int, int, double, int, int)
+000000000003bf30 T ICBodyFatAlgorithmN1::getFreeFatWeight(double, int, int, double, int, int)
+000000000003c1c0 T ICBodyFatAlgorithmN1::getMusclePercent(double, int, int, double, int, int)
+000000000003bd34 T ICBodyFatAlgorithmN1::getBodyFatPercent(double, int, int, double, int, int)
+000000000003caf8 T ICBodyFatAlgorithmN1::getSkeletalMuscle(double, int, int, double, int, int)
+000000000003c3d4 T ICBodyFatAlgorithmN1::getMoisturePercent(double, int, int, double, int, int)
+000000000003bf80 T ICBodyFatAlgorithmN1::getSubcutaneousFatPercent(double, int, int, double, int, int)
+000000000003cbac T ICBodyFatAlgorithmN1::calc(__ICBodyFatAlgorithmParams__)
+000000000003bbe0 T ICBodyFatAlgorithmN1::ceil(double)
+000000000003bc7c T ICBodyFatAlgorithmN1::getBMI(double, int)
+000000000003c2ec T ICBodyFatAlgorithmN1::getBMR(double, int, int, double, int, int)
+000000000003e264 T ICBodyFatAlgorithmN2::getProtein(double, int, int, double, int, int)
+000000000003dad4 T ICBodyFatAlgorithmN2::getBoneMass(double, int, int, double, int, int)
+000000000003d33c T ICBodyFatAlgorithmN2::sub_1002A747C(double)
+000000000003d298 T ICBodyFatAlgorithmN2::sub_1002A751C(int, double)
+000000000003d160 T ICBodyFatAlgorithmN2::sub_1002A75C4(int, int, double)
+000000000003dd0c T ICBodyFatAlgorithmN2::getPhysicalAge(double, int, int, double, int, int)
+000000000003d8a0 T ICBodyFatAlgorithmN2::getVisceralFat(double, int, int, double, int, int)
+000000000003d7a0 T ICBodyFatAlgorithmN2::getFreeFatWeight(double, int, int, double, int, int)
+000000000003da34 T ICBodyFatAlgorithmN2::getMusclePercent(double, int, int, double, int, int)
+000000000003d544 T ICBodyFatAlgorithmN2::getBodyFatPercent(double, int, int, double, int, int)
+000000000003e36c T ICBodyFatAlgorithmN2::getSkeletalMuscle(double, int, int, double, int, int)
+000000000003dc48 T ICBodyFatAlgorithmN2::getMoisturePercent(double, int, int, double, int, int)
+000000000003d7f0 T ICBodyFatAlgorithmN2::getSubcutaneousFatPercent(double, int, int, double, int, int)
+000000000003e878 T ICBodyFatAlgorithmN2::calc(__ICBodyFatAlgorithmParams__)
+000000000003d3ec T ICBodyFatAlgorithmN2::ceil(double)
+000000000003d488 T ICBodyFatAlgorithmN2::getBMI(double, int)
+000000000003db60 T ICBodyFatAlgorithmN2::getBMR(double, int, int, double, int, int)
+000000000003e420 T ICBodyFatAlgorithmN2::getScore(double, int, int, double, int, int)
+000000000003abd8 T ICBodyFatAlgorithmInter::getProtein(double, int, int, double, int, int)
+000000000003a528 T ICBodyFatAlgorithmInter::getBoneMass(double, int, int, double, int, int)
+000000000003a8ac T ICBodyFatAlgorithmInter::getPhysicalAge(double, int, int, double, int, int)
+000000000003a064 T ICBodyFatAlgorithmInter::getVisceralFat(double, int, int, double, int, int)
+000000000003a210 T ICBodyFatAlgorithmInter::getMusclePercent(double, int, int, double, int, int)
+0000000000039c30 T ICBodyFatAlgorithmInter::getBodyFatPercent(double, int, int, double, int, int)
+000000000003ad7c T ICBodyFatAlgorithmInter::getSkeletalMuscle(double, int, int, double, int, int)
+000000000003a5f0 T ICBodyFatAlgorithmInter::getMoisturePercent(double, int, int, double, int, int)
+0000000000039fb4 T ICBodyFatAlgorithmInter::getSubcutaneousFatPercent(double, int, int, double, int, int)
+000000000003ada8 T ICBodyFatAlgorithmInter::calc(__ICBodyFatAlgorithmParams__)
+0000000000039adc T ICBodyFatAlgorithmInter::ceil(float)
+0000000000039b70 T ICBodyFatAlgorithmInter::getBMI(double, int)
+000000000003a2c0 T ICBodyFatAlgorithmInter::getBMR(double, int, int, double, int, int)
+0000000000039b68 T ICBodyFatAlgorithmInter::getImp(double)
+000000000003fe68 T ICBodyFatAlgorithmWLA07::getProtein(float, int, int, float, float, int, int)
+000000000003ef50 T ICBodyFatAlgorithmWLA07::getBiaParam(int, float, int, int, int, float)
+000000000003faa4 T ICBodyFatAlgorithmWLA07::getBoneMass(float, int, int, float, float, int, int)
+000000000003fdb8 T ICBodyFatAlgorithmWLA07::getPhysicalAge(float, int, int, float, float, int, int)
+000000000003f558 T ICBodyFatAlgorithmWLA07::getVisceralFat(float, int, int, float, float, int, int)
+000000000003f7e0 T ICBodyFatAlgorithmWLA07::getFreeFatWeight(float, int, int, float, float, int, int)
+000000000003f9a4 T ICBodyFatAlgorithmWLA07::getMusclePercent(float, int, int, float, float, int, int)
+--- STRINGS (FILTERED PROTOCOL/ALGO/JNI/LOG) ---
+_ZN11ICAlgCommon4ceilEf
+_ZN11ICAlgCommon5ceil2Efi
+_ZN11ICAlgCommon19getStandardBMILowerEi
+_ZN11ICAlgCommon19getStandardBMIUpperEi
+_ZN11ICAlgCommon14getStandardBMIEiiii
+_ZN11ICAlgCommon15getStandardBMI2Eiiii
+_ZN11ICAlgCommon17getStandardWeightEiiii
+_ZN11ICAlgCommon14getStandardBFMEiiii
+_ZN11ICAlgCommon14getStandardFFMEiiii
+_ZN11ICAlgCommon14getStandardSMMEiii
+_ZN11ICAlgCommon8getScoreEifiifi
+_ZN11ICAlgCommon14getStandardBMREiiii
+_ZN11ICAlgCommon6getSMIEiff
+_ZN11ICAlgCommon14getPhysicalAgeEifi
+_ZN11ICAlgCommon15getBodyType_570Eiff
+_ZN11ICAlgCommon14imp_div_heightEPffhS0_
+_ZN11ICAlgCommon14height_div_impEPffhS0_
+_ZN11ICAlgCommon11imp_mul_bmiEPffhS0_
+_ZN11ICAlgCommon7imp_sumEPfh
+_ZN11ICAlgCommon16VectorDotProductEPdS0_h
+_ZN11ICAlgCommon10predictWHREP28__ICBodyFatAlgorithmParams__f
+__stack_chk_fail
+_ZN11ICAlgCommon7calcWHREP28__ICBodyFatAlgorithmParams__f
+_ZN11ICAlgCommon13predict_paramEP10user_paramP6result
+_ZN11ICAlgCommon9calcWLA39EP10user_paramP6result
+_ZN11ICAlgCommon13getArmBalanceEff
+_ZN11ICAlgCommon13getLegBalanceEff
+_ZN11ICAlgCommon19getArmAndLegBalanceEffff
+_ZN18ICBodyFatAlgorithm4ceilEd
+_ZN18ICBodyFatAlgorithm11getBodyTypeEidd
+_ZN18ICBodyFatAlgorithm6getImpEd26__ICBodyFatAlgorithmType__i
+_ZN23ICBodyFatAlgorithmInter6getImpEd
+_ZN18ICBodyFatAlgorithm6getBMIEdi26__ICBodyFatAlgorithmType__i
+_ZN20ICBodyFatAlgorithmN16getBMIEdi
+_ZN23ICBodyFatAlgorithmWLA076getBMIEfi
+_ZN23ICBodyFatAlgorithmWLA074ceilEf
+_ZN23ICBodyFatAlgorithmInter6getBMIEdi
+_ZN23ICBodyFatAlgorithmInter4ceilEf
+_ZN20ICBodyFatAlgorithmN26getBMIEdi
+_ZN18ICBodyFatAlgorithm17getBodyFatPercentEdiiddi26__ICBodyFatAlgorithmType__i
+_ZN20ICBodyFatAlgorithmN117getBodyFatPercentEdiidii
+_ZN20ICBodyFatAlgorithmN14ceilEd
+_ZN23ICBodyFatAlgorithmWLA0717getBodyFatPercentEfiiffii
+_ZN23ICBodyFatAlgorithmInter17getBodyFatPercentEdiidii
+_ZN20ICBodyFatAlgorithmN217getBodyFatPercentEdiidii
+_ZN20ICBodyFatAlgorithmN24ceilEd
+_ZN18ICBodyFatAlgorithm25getSubcutaneousFatPercentEdiiddi26__ICBodyFatAlgorithmType__i
+_ZN20ICBodyFatAlgorithmN125getSubcutaneousFatPercentEdiidii
+_ZN23ICBodyFatAlgorithmWLA0725getSubcutaneousFatPercentEfiiffii
+_ZN23ICBodyFatAlgorithmInter25getSubcutaneousFatPercentEdiidii
+_ZN20ICBodyFatAlgorithmN225getSubcutaneousFatPercentEdiidii
+_ZN18ICBodyFatAlgorithm14getVisceralFatEdiiddi26__ICBodyFatAlgorithmType__i
+_ZN20ICBodyFatAlgorithmN114getVisceralFatEdiidii
+_ZN23ICBodyFatAlgorithmWLA0714getVisceralFatEfiiffii
+_ZN23ICBodyFatAlgorithmInter14getVisceralFatEdiidii
+_ZN20ICBodyFatAlgorithmN214getVisceralFatEdiidii
+_ZN18ICBodyFatAlgorithm16getMusclePercentEdiiddi26__ICBodyFatAlgorithmType__i
+_ZN20ICBodyFatAlgorithmN116getMusclePercentEdiidii
+_ZN23ICBodyFatAlgorithmWLA0716getMusclePercentEfiiffii
+_ZN23ICBodyFatAlgorithmInter16getMusclePercentEdiidii
+_ZN20ICBodyFatAlgorithmN216getMusclePercentEdiidii
+_ZN18ICBodyFatAlgorithm6getBMREdiiddi26__ICBodyFatAlgorithmType__i
+_ZN20ICBodyFatAlgorithmN16getBMREdiidii
+_ZN23ICBodyFatAlgorithmWLA076getBMREfiiffii
+_ZN23ICBodyFatAlgorithmInter6getBMREdiidii
+_ZN20ICBodyFatAlgorithmN26getBMREdiidii
+_ZN18ICBodyFatAlgorithm11getBoneMassEdiiddi26__ICBodyFatAlgorithmType__i
+_ZN20ICBodyFatAlgorithmN111getBoneMassEdiidii
+_ZN23ICBodyFatAlgorithmWLA0711getBoneMassEfiiffii
+_ZN23ICBodyFatAlgorithmInter11getBoneMassEdiidii
+_ZN20ICBodyFatAlgorithmN211getBoneMassEdiidii
+_ZN18ICBodyFatAlgorithm18getMoisturePercentEdiiddi26__ICBodyFatAlgorithmType__i
+_ZN20ICBodyFatAlgorithmN118getMoisturePercentEdiidii
+_ZN23ICBodyFatAlgorithmWLA0718getMoisturePercentEfiiffii
+_ZN23ICBodyFatAlgorithmInter18getMoisturePercentEdiidii
+_ZN20ICBodyFatAlgorithmN218getMoisturePercentEdiidii
+_ZN18ICBodyFatAlgorithm14getPhysicalAgeEdiiddi26__ICBodyFatAlgorithmType__i
+_ZN20ICBodyFatAlgorithmN114getPhysicalAgeEdiidii
+_ZN23ICBodyFatAlgorithmWLA0714getPhysicalAgeEfiiffii
+_ZN23ICBodyFatAlgorithmInter14getPhysicalAgeEdiidii
+_ZN20ICBodyFatAlgorithmN214getPhysicalAgeEdiidii
+_ZN18ICBodyFatAlgorithm10getProteinEdiiddi26__ICBodyFatAlgorithmType__i
+_ZN20ICBodyFatAlgorithmN110getProteinEdiidii
+_ZN23ICBodyFatAlgorithmWLA0710getProteinEfiiffii
+_ZN23ICBodyFatAlgorithmInter10getProteinEdiidii
+_ZN20ICBodyFatAlgorithmN210getProteinEdiidii
+_ZN18ICBodyFatAlgorithm17getSkeletalMuscleEdiiddi26__ICBodyFatAlgorithmType__i
+_ZN20ICBodyFatAlgorithmN117getSkeletalMuscleEdiidii
+_ZN23ICBodyFatAlgorithmWLA0717getSkeletalMuscleEfiiffii
+_ZN23ICBodyFatAlgorithmInter17getSkeletalMuscleEdiidii
+_ZN20ICBodyFatAlgorithmN217getSkeletalMuscleEdiidii
+_ZN18ICBodyFatAlgorithm4calcE28__ICBodyFatAlgorithmParams__
+_ZN23ICBodyFatAlgorithmWLA254calcE28__ICBodyFatAlgorithmParams__
+_ZN23ICBodyFatAlgorithmWLA434calcE28__ICBodyFatAlgorithmParams__
+_ZN20ICBodyFatAlgorithmN14calcE28__ICBodyFatAlgorithmParams__
+_ZN23ICBodyFatAlgorithmWLA354calcE28__ICBodyFatAlgorithmParams__
+_ZN23ICBodyFatAlgorithmInter4calcE28__ICBodyFatAlgorithmParams__
+_ZN23ICBodyFatAlgorithmWLA344calcE28__ICBodyFatAlgorithmParams__
+_ZN20ICBodyFatAlgorithmN24calcE28__ICBodyFatAlgorithmParams__
+_ZN23ICBodyFatAlgorithmWLA364calcE28__ICBodyFatAlgorithmParams__
+_ZN23ICBodyFatAlgorithmWLA074calcE28__ICBodyFatAlgorithmParams__
+_ZN23ICBodyFatAlgorithmWLA374calcE28__ICBodyFatAlgorithmParams__
+_ZN18ICBodyFatAlgorithm10calc_otherEdiiiidi
+_ZN20ICBodyFatAlgorithmN113sub_1002A75C4Eiid
+_ZN20ICBodyFatAlgorithmN113sub_1002A751CEid
+_ZN20ICBodyFatAlgorithmN113sub_1002A747CEd
+_ZN20ICBodyFatAlgorithmN116getFreeFatWeightEdiidii
+_ZN20ICBodyFatAlgorithmN213sub_1002A75C4Eiid
+_ZN20ICBodyFatAlgorithmN213sub_1002A751CEid
+_ZN20ICBodyFatAlgorithmN213sub_1002A747CEd
+_ZN20ICBodyFatAlgorithmN216getFreeFatWeightEdiidii
+_ZN20ICBodyFatAlgorithmN28getScoreEdiidii
+_ZN23ICBodyFatAlgorithmWLA076getImpEff
+_ZN23ICBodyFatAlgorithmWLA0711getBiaParamEifiiif
+_ZN23ICBodyFatAlgorithmWLA078getScoreEfiiffii
+_ZN23ICBodyFatAlgorithmWLA0718__getMusclePercentEfiiffii
+_ZN23ICBodyFatAlgorithmWLA0716getFreeFatWeightEfiiffii
+_ZN23ICBodyFatAlgorithmWLA254ceilEd
+_ZN23ICBodyFatAlgorithmWLA256getBMIEid
+_ZN23ICBodyFatAlgorithmWLA2514getPhysicalAgeEidi
+_ZN23ICBodyFatAlgorithmWLA2515getPhysicalAge2Eii
+_ZN23ICBodyFatAlgorithmWLA2511getBodyTypeE28__ICBodyFatAlgorithmParams__
+_ZN23ICBodyFatAlgorithmWLA2511getBodyTypeEidd
+_ZN23ICBodyFatAlgorithmWLA2515getBodyType_570Eidd
+_ZN23ICBodyFatAlgorithmWLA344ceilEd
+_ZN23ICBodyFatAlgorithmWLA346getBMIEid
+_ZN23ICBodyFatAlgorithmWLA3414getPhysicalAgeEidi
+_ZN23ICBodyFatAlgorithmWLA3415getPhysicalAge2Eii
+_ZN23ICBodyFatAlgorithmWLA3411getBodyTypeE28__ICBodyFatAlgorithmParams__
+_ZN23ICBodyFatAlgorithmWLA3411getBodyTypeEidd
+_ZN23ICBodyFatAlgorithmWLA3415getBodyType_570Eidd
+_ZN23ICBodyFatAlgorithmWLA3414imp_div_heightEPffhS0_
+_ZN23ICBodyFatAlgorithmWLA3414height_div_impEPffhS0_
+_ZN23ICBodyFatAlgorithmWLA3411imp_mul_bmiEPffhS0_
+_ZN23ICBodyFatAlgorithmWLA347imp_sumEPfh
+_ZN23ICBodyFatAlgorithmWLA346calcBFEP28__ICBodyFatAlgorithmParams__f
+_ZN23ICBodyFatAlgorithmWLA354ceilEf
+_ZN23ICBodyFatAlgorithmWLA356getImpEff
+_ZN23ICBodyFatAlgorithmWLA356getBMIEfi
+_ZN23ICBodyFatAlgorithmWLA3511getBiaParamEifiiif
+_ZN23ICBodyFatAlgorithmWLA358getScoreEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3518__getMusclePercentEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3517getBodyFatPercentEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3514getVisceralFatEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3516getFreeFatWeightEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3525getSubcutaneousFatPercentEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3516getMusclePercentEfiiffii
+_ZN23ICBodyFatAlgorithmWLA356getBMREfiiffii
+_ZN23ICBodyFatAlgorithmWLA3511getBoneMassEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3518getMoisturePercentEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3514getPhysicalAgeEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3510getProteinEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3517getSkeletalMuscleEfiiffii
+_ZN23ICBodyFatAlgorithmWLA364ceilEf
+_ZN23ICBodyFatAlgorithmWLA366getImpEff
+_ZN23ICBodyFatAlgorithmWLA366getBMIEfi
+_ZN23ICBodyFatAlgorithmWLA3611getBiaParamEifiiif
+_ZN23ICBodyFatAlgorithmWLA368getScoreEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3618__getMusclePercentEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3617getBodyFatPercentEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3614getVisceralFatEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3616getFreeFatWeightEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3625getSubcutaneousFatPercentEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3616getMusclePercentEfiiffii
+_ZN23ICBodyFatAlgorithmWLA366getBMREfiiffii
+_ZN23ICBodyFatAlgorithmWLA3611getBoneMassEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3618getMoisturePercentEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3614getPhysicalAgeEfiiffiif
+_ZN23ICBodyFatAlgorithmWLA3610getProteinEfiiffii
+_ZN23ICBodyFatAlgorithmWLA3617getSkeletalMuscleEfiiffii
+_ZN23ICBodyFatAlgorithmWLA374ceilEd
+_ZN23ICBodyFatAlgorithmWLA376getBMIEid
+_ZN23ICBodyFatAlgorithmWLA3714getPhysicalAgeEidi
+_ZN23ICBodyFatAlgorithmWLA3715getPhysicalAge2Eii
+_ZN23ICBodyFatAlgorithmWLA3711getBodyTypeE28__ICBodyFatAlgorithmParams__
+_ZN23ICBodyFatAlgorithmWLA3711getBodyTypeEidd
+_ZN23ICBodyFatAlgorithmWLA3715getBodyType_570Eidd
+_ZN23ICBodyFatAlgorithmWLA376calcBFEP28__ICBodyFatAlgorithmParams__f
+_ZN23ICBodyFatAlgorithmWLA434ceilEd
+_ZN23ICBodyFatAlgorithmWLA436getBMIEid
+_ZN23ICBodyFatAlgorithmWLA4314getPhysicalAgeEidi
+_ZN23ICBodyFatAlgorithmWLA4315getPhysicalAge2Eii
+_ZN23ICBodyFatAlgorithmWLA4311getBodyTypeE28__ICBodyFatAlgorithmParams__
+_ZN23ICBodyFatAlgorithmWLA4311getBodyTypeEidd
+_ZN23ICBodyFatAlgorithmWLA4315getBodyType_570Eidd
+_Z7predictP18ICWLA43_user_param
+_ZN23ICBodyFatAlgorithmWLA436calcBFEP28__ICBodyFatAlgorithmParams__f
+LZ4_versionNumber
+LZ4_versionString
+LZ4_attach_dictionary
+calloc
+LZ4_attach_HC_dictionary
+_ZN7_JNIEnv16CallObjectMethodEP8_jobjectP10_jmethodIDz
+_ZN6icomon9algorithm11ICJNIHelper15createArrayListEP7_JNIEnv
+_ZN7_JNIEnv17CallBooleanMethodEP8_jobjectP10_jmethodIDz
+_ZN7_JNIEnv15CallFloatMethodEP8_jobjectP10_jmethodIDz
+_ZN7_JNIEnv16CallDoubleMethodEP8_jobjectP10_jmethodIDz
+_ZN7_JNIEnv13CallIntMethodEP8_jobjectP10_jmethodIDz
+_ZNSt6__ndk16vectorIN6icomon9algorithm7ICValueENS_9allocatorIS3_EEE21__push_back_slow_pathIRKS3_EEPS3_OT_
+_ZN6icomon9algorithm7ICValueC1ENSt6__ndk16vectorIS1_NS2_9allocatorIS1_EEEE
+_ZN7_JNIEnv14CallLongMethodEP8_jobjectP10_jmethodIDz
+_ZN6icomon9algorithm7ICValueC1ENSt6__ndk112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+_ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE16__construct_nodeIJRKNS_21piecewise_construct_tENS_5tupleIJRKS7_EEENSM_IJEEEEEENS_10unique_ptrINS_11__tree_nodeISB_PvEENS_22__tree_node_destructorINS5_ISU_EEEEEEDpOT_
+_ZNSt6__ndk16vectorIN6icomon9algorithm7ICValueENS_9allocatorIS3_EEE18__assign_with_sizeB8ne190000IPS3_S8_EEvT_T0_l
+_ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE14__assign_multiINS_21__tree_const_iteratorISB_PNS_11__tree_nodeISB_PvEElEEEEvT_SP_
+_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_
+_ZN6icomon9algorithm7ICValueC1ENSt6__ndk13mapINS2_12basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEES1_NS2_4lessIS9_EENS7_INS2_4pairIKS9_S1_EEEEEE
+__cxa_allocate_exception
+_ZTISt12length_error
+_ZNSt12length_errorD1Ev
+_ZNSt11logic_errorC2EPKc
+_ZTVSt12length_error
+_ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE15__emplace_multiIJRKNS_4pairIKS7_SA_EEEEENS_15__tree_iteratorISB_PNS_11__tree_nodeISB_PvEElEEDpOT_
+_ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE16__construct_nodeIJRKNS_4pairIKS7_SA_EEEEENS_10unique_ptrINS_11__tree_nodeISB_PvEENS_22__tree_node_destructorINS5_ISR_EEEEEEDpOT_
+_ZN7_JNIEnv19CallStaticIntMethodEP7_jclassP10_jmethodIDz
+_ZN7_JNIEnv22CallStaticObjectMethodEP7_jclassP10_jmethodIDz
+_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6assignEPKc
+_ZN6icomon9algorithm7ICValueC2ENSt6__ndk112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+_ZN6icomon9algorithm7ICValueC2ENSt6__ndk16vectorIS1_NS2_9allocatorIS1_EEEE
+_ZN6icomon9algorithm7ICValueC2ENSt6__ndk13mapINS2_12basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEES1_NS2_4lessIS9_EENS7_INS2_4pairIKS9_S1_EEEEEE
+_ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE30__emplace_hint_unique_key_argsIS7_JRKNS_4pairIKS7_SA_EEEEENSJ_INS_15__tree_iteratorISB_PNS_11__tree_nodeISB_PvEElEEbEENS_21__tree_const_iteratorISB_SS_lEERKT_DpOT0_
+_ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE12__find_equalIS7_EERPNS_16__tree_node_baseIPvEENS_21__tree_const_iteratorISB_PNS_11__tree_nodeISB_SK_EElEERPNS_15__tree_end_nodeISM_EESN_RKT_
+_ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE12__find_equalIS7_EERPNS_16__tree_node_baseIPvEERPNS_15__tree_end_nodeISM_EERKT_
+Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getBMI
+Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getBodyFatPercent
+Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getSubcutaneousFatPercent
+Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getVisceralFat
+Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getMusclePercent
+Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getBMR
+Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getBoneMass
+Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getMoisturePercent
+Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getPhysicalAge
+Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getProtein
+Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1getSkeletalMuscle
+Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1calc
+_ZNSt6__ndk16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueEEENS_19__map_value_compareIS7_SB_NS_4lessIS7_EELb1EEENS5_ISB_EEE25__emplace_unique_key_argsIS7_JRKNS_21piecewise_construct_tENS_5tupleIJOS7_EEENSM_IJEEEEEENS_4pairINS_15__tree_iteratorISB_PNS_11__tree_nodeISB_PvEElEEbEERKT_DpOT0_
+_ZNSt6__ndk13mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN6icomon9algorithm7ICValueENS_4lessIS6_EENS4_INS_4pairIKS6_S9_EEEEE6insertB8ne190000INS_20__map_const_iteratorINS_21__tree_const_iteratorINS_12__value_typeIS6_S9_EEPNS_11__tree_nodeISL_PvEElEEEEEEvT_SS_
+Java_com_icomon_icbodyfatalgorithms_ICBodyFatAlgorithms_native_1calc_1other
+Java_com_icomon_others_ICLZ4Alg_native_1compress
+_ZNSt11logic_errorC2ERKNSt6__ndk112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE
+_ZTVSt11logic_error
+_ZNSt11logic_errorC2ERKS_
+_ZNSt11logic_erroraSERKS_
+_ZNSt13runtime_errorC2ERKNSt6__ndk112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE
+_ZTVSt13runtime_error
+_ZNSt13runtime_errorC2EPKc
+_ZNSt13runtime_errorC2ERKS_
+_ZNSt13runtime_erroraSERKS_
+_ZNSt6__ndk121__throw_runtime_errorEPKc
+_ZNSt13runtime_errorC1EPKc

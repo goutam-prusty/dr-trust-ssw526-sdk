@@ -34,6 +34,7 @@ captures/**
 analysis/jadx/
 analysis/apktool/
 analysis/native-libraries/*.so
+analysis/native-libraries/**/*.so
 analysis/runtime/
 *.log
 

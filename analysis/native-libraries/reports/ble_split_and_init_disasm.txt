@@ -1,0 +1,3661 @@
+=== libICBleProtocol.so :: _ZN6icomon8protocol20ICBleProtocolFactory4initEv @ 0x948f8 (size=4492, shown=4492B) ===
+  0x0948f8: stp      x29, x30, [sp, #-0x40]!
+  0x0948fc: str      x23, [sp, #0x10]
+  0x094900: stp      x22, x21, [sp, #0x20]
+  0x094904: stp      x20, x19, [sp, #0x30]
+  0x094908: mov      x29, sp
+  0x09490c: adrp     x19, #0x1cd000
+  0x094910: ldr      x19, [x19, #0xf60]  ; GOT[0x1cdf60] -> _ZN6icomon8protocol20ICBleProtocolFactory10m_sParsersE
+  0x094914: mov      x20, x19
+  0x094918: mov      x0, x19
+  0x09491c: ldr      x1, [x20, #8]!
+  0x094920: bl       #0x9d930
+  0x094924: mov      w0, #0x38
+  0x094928: str      x20, [x19]
+  0x09492c: str      xzr, [x19, #0x10]
+  0x094930: str      xzr, [x20]
+  0x094934: bl       #0x1c2850  ; -> _Znwm
+  0x094938: mov      x20, x0
+  0x09493c: bl       #0x1c2860  ; -> _ZN6icomon8protocol18ICBleScaleProtocolC1Ev
+  0x094940: mov      x22, x19
+  0x094944: ldr      x8, [x22, #8]!
+  0x094948: cbnz     x8, #0x94960
+  0x09494c: mov      x21, x22
+  0x094950: b        #0x94984
+  0x094954: ldr      x8, [x21]
+  0x094958: mov      x22, x21
+  0x09495c: cbz      x8, #0x94984
+  0x094960: mov      x21, x8
+  0x094964: ldr      w8, [x8, #0x20]
+  0x094968: cmp      w8, #0x65
+  0x09496c: b.ge     #0x94954
+  0x094970: cmp      w8, #0x64
+  0x094974: b.eq     #0x949d8
+  0x094978: ldr      x8, [x21, #8]
+  0x09497c: cbnz     x8, #0x94960
+  0x094980: add      x22, x21, #8
+  0x094984: mov      w0, #0x30
+  0x094988: mov      x23, x21
+  0x09498c: bl       #0x1c2850  ; -> _Znwm
+  0x094990: str      xzr, [x0, #0x28]
+  0x094994: mov      x21, x0
+  0x094998: mov      w9, #0x64
+  0x09499c: stp      xzr, xzr, [x0]
+  0x0949a0: mov      x1, x0
+  0x0949a4: str      x23, [x0, #0x10]
+  0x0949a8: str      x0, [x22]
+  0x0949ac: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x0949b0: str      w9, [x0, #0x20]
+  0x0949b4: ldr      x8, [x8]
+  0x0949b8: cbz      x8, #0x949c4
+  0x0949bc: str      x8, [x19]
+  0x0949c0: ldr      x1, [x22]
+  0x0949c4: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x0949c8: bl       #0x9d470
+  0x0949cc: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x0949d0: add      x8, x8, #1
+  0x0949d4: str      x8, [x19, #0x10]
+  0x0949d8: mov      w0, #0x38
+  0x0949dc: str      x20, [x21, #0x28]
+  0x0949e0: bl       #0x1c2850  ; -> _Znwm
+  0x0949e4: mov      x20, x0
+  0x0949e8: bl       #0x1c2870  ; -> _ZN6icomon8protocol27ICBleBroadcastScaleProtocolC1Ev
+  0x0949ec: mov      x22, x19
+  0x0949f0: ldr      x8, [x22, #8]!
+  0x0949f4: cbnz     x8, #0x94a0c
+  0x0949f8: mov      x21, x22
+  0x0949fc: b        #0x94a30
+  0x094a00: ldr      x8, [x21]
+  0x094a04: mov      x22, x21
+  0x094a08: cbz      x8, #0x94a30
+  0x094a0c: mov      x21, x8
+  0x094a10: ldr      w8, [x8, #0x20]
+  0x094a14: cmp      w8, #0x66
+  0x094a18: b.ge     #0x94a00
+  0x094a1c: cmp      w8, #0x65
+  0x094a20: b.eq     #0x94a84
+  0x094a24: ldr      x8, [x21, #8]
+  0x094a28: cbnz     x8, #0x94a0c
+  0x094a2c: add      x22, x21, #8
+  0x094a30: mov      w0, #0x30
+  0x094a34: mov      x23, x21
+  0x094a38: bl       #0x1c2850  ; -> _Znwm
+  0x094a3c: str      xzr, [x0, #0x28]
+  0x094a40: mov      x21, x0
+  0x094a44: mov      w9, #0x65
+  0x094a48: stp      xzr, xzr, [x0]
+  0x094a4c: mov      x1, x0
+  0x094a50: str      x23, [x0, #0x10]
+  0x094a54: str      x0, [x22]
+  0x094a58: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x094a5c: str      w9, [x0, #0x20]
+  0x094a60: ldr      x8, [x8]
+  0x094a64: cbz      x8, #0x94a70
+  0x094a68: str      x8, [x19]
+  0x094a6c: ldr      x1, [x22]
+  0x094a70: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x094a74: bl       #0x9d470
+  0x094a78: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x094a7c: add      x8, x8, #1
+  0x094a80: str      x8, [x19, #0x10]
+  0x094a84: mov      w0, #0x38
+  0x094a88: str      x20, [x21, #0x28]
+  0x094a8c: bl       #0x1c2850  ; -> _Znwm
+  0x094a90: mov      x20, x0
+  0x094a94: bl       #0x1c2880  ; -> _ZN6icomon8protocol31ICBleBroadcastScaleBM15ProtocolC1Ev
+  0x094a98: mov      x22, x19
+  0x094a9c: ldr      x8, [x22, #8]!
+  0x094aa0: cbnz     x8, #0x94ab8
+  0x094aa4: mov      x21, x22
+  0x094aa8: b        #0x94adc
+  0x094aac: ldr      x8, [x21]
+  0x094ab0: mov      x22, x21
+  0x094ab4: cbz      x8, #0x94adc
+  0x094ab8: mov      x21, x8
+  0x094abc: ldr      w8, [x8, #0x20]
+  0x094ac0: cmp      w8, #0x67
+  0x094ac4: b.ge     #0x94aac
+  0x094ac8: cmp      w8, #0x66
+  0x094acc: b.eq     #0x94b30
+  0x094ad0: ldr      x8, [x21, #8]
+  0x094ad4: cbnz     x8, #0x94ab8
+  0x094ad8: add      x22, x21, #8
+  0x094adc: mov      w0, #0x30
+  0x094ae0: mov      x23, x21
+  0x094ae4: bl       #0x1c2850  ; -> _Znwm
+  0x094ae8: str      xzr, [x0, #0x28]
+  0x094aec: mov      x21, x0
+  0x094af0: mov      w9, #0x66
+  0x094af4: stp      xzr, xzr, [x0]
+  0x094af8: mov      x1, x0
+  0x094afc: str      x23, [x0, #0x10]
+  0x094b00: str      x0, [x22]
+  0x094b04: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x094b08: str      w9, [x0, #0x20]
+  0x094b0c: ldr      x8, [x8]
+  0x094b10: cbz      x8, #0x94b1c
+  0x094b14: str      x8, [x19]
+  0x094b18: ldr      x1, [x22]
+  0x094b1c: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x094b20: bl       #0x9d470
+  0x094b24: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x094b28: add      x8, x8, #1
+  0x094b2c: str      x8, [x19, #0x10]
+  0x094b30: mov      w0, #0x38
+  0x094b34: str      x20, [x21, #0x28]
+  0x094b38: bl       #0x1c2850  ; -> _Znwm
+  0x094b3c: mov      x20, x0
+  0x094b40: bl       #0x1c2890  ; -> _ZN6icomon8protocol20ICBleScaleAEProtocolC1Ev
+  0x094b44: mov      x22, x19
+  0x094b48: ldr      x8, [x22, #8]!
+  0x094b4c: cbnz     x8, #0x94b64
+  0x094b50: mov      x21, x22
+  0x094b54: b        #0x94b88
+  0x094b58: ldr      x8, [x21]
+  0x094b5c: mov      x22, x21
+  0x094b60: cbz      x8, #0x94b88
+  0x094b64: mov      x21, x8
+  0x094b68: ldr      w8, [x8, #0x20]
+  0x094b6c: cmp      w8, #0x68
+  0x094b70: b.ge     #0x94b58
+  0x094b74: cmp      w8, #0x67
+  0x094b78: b.eq     #0x94bdc
+  0x094b7c: ldr      x8, [x21, #8]
+  0x094b80: cbnz     x8, #0x94b64
+  0x094b84: add      x22, x21, #8
+  0x094b88: mov      w0, #0x30
+  0x094b8c: mov      x23, x21
+  0x094b90: bl       #0x1c2850  ; -> _Znwm
+  0x094b94: str      xzr, [x0, #0x28]
+  0x094b98: mov      x21, x0
+  0x094b9c: mov      w9, #0x67
+  0x094ba0: stp      xzr, xzr, [x0]
+  0x094ba4: mov      x1, x0
+  0x094ba8: str      x23, [x0, #0x10]
+  0x094bac: str      x0, [x22]
+  0x094bb0: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x094bb4: str      w9, [x0, #0x20]
+  0x094bb8: ldr      x8, [x8]
+  0x094bbc: cbz      x8, #0x94bc8
+  0x094bc0: str      x8, [x19]
+  0x094bc4: ldr      x1, [x22]
+  0x094bc8: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x094bcc: bl       #0x9d470
+  0x094bd0: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x094bd4: add      x8, x8, #1
+  0x094bd8: str      x8, [x19, #0x10]
+  0x094bdc: mov      w0, #0x38
+  0x094be0: str      x20, [x21, #0x28]
+  0x094be4: bl       #0x1c2850  ; -> _Znwm
+  0x094be8: mov      x20, x0
+  0x094bec: bl       #0x1c28a0  ; -> _ZN6icomon8protocol20ICBleScaleA4ProtocolC1Ev
+  0x094bf0: mov      x22, x19
+  0x094bf4: ldr      x8, [x22, #8]!
+  0x094bf8: cbnz     x8, #0x94c10
+  0x094bfc: mov      x21, x22
+  0x094c00: b        #0x94c34
+  0x094c04: ldr      x8, [x21]
+  0x094c08: mov      x22, x21
+  0x094c0c: cbz      x8, #0x94c34
+  0x094c10: mov      x21, x8
+  0x094c14: ldr      w8, [x8, #0x20]
+  0x094c18: cmp      w8, #0x69
+  0x094c1c: b.ge     #0x94c04
+  0x094c20: cmp      w8, #0x68
+  0x094c24: b.eq     #0x94c88
+  0x094c28: ldr      x8, [x21, #8]
+  0x094c2c: cbnz     x8, #0x94c10
+  0x094c30: add      x22, x21, #8
+  0x094c34: mov      w0, #0x30
+  0x094c38: mov      x23, x21
+  0x094c3c: bl       #0x1c2850  ; -> _Znwm
+  0x094c40: str      xzr, [x0, #0x28]
+  0x094c44: mov      x21, x0
+  0x094c48: mov      w9, #0x68
+  0x094c4c: stp      xzr, xzr, [x0]
+  0x094c50: mov      x1, x0
+  0x094c54: str      x23, [x0, #0x10]
+  0x094c58: str      x0, [x22]
+  0x094c5c: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x094c60: str      w9, [x0, #0x20]
+  0x094c64: ldr      x8, [x8]
+  0x094c68: cbz      x8, #0x94c74
+  0x094c6c: str      x8, [x19]
+  0x094c70: ldr      x1, [x22]
+  0x094c74: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x094c78: bl       #0x9d470
+  0x094c7c: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x094c80: add      x8, x8, #1
+  0x094c84: str      x8, [x19, #0x10]
+  0x094c88: mov      w0, #0x38
+  0x094c8c: str      x20, [x21, #0x28]
+  0x094c90: bl       #0x1c2850  ; -> _Znwm
+  0x094c94: mov      x20, x0
+  0x094c98: bl       #0x1c28b0  ; -> _ZN6icomon8protocol21ICBleScaleNewProtocolC1Ev
+  0x094c9c: mov      x22, x19
+  0x094ca0: ldr      x8, [x22, #8]!
+  0x094ca4: cbnz     x8, #0x94cbc
+  0x094ca8: mov      x21, x22
+  0x094cac: b        #0x94ce0
+  0x094cb0: ldr      x8, [x21]
+  0x094cb4: mov      x22, x21
+  0x094cb8: cbz      x8, #0x94ce0
+  0x094cbc: mov      x21, x8
+  0x094cc0: ldr      w8, [x8, #0x20]
+  0x094cc4: cmp      w8, #0x6a
+  0x094cc8: b.ge     #0x94cb0
+  0x094ccc: cmp      w8, #0x69
+  0x094cd0: b.eq     #0x94d34
+  0x094cd4: ldr      x8, [x21, #8]
+  0x094cd8: cbnz     x8, #0x94cbc
+  0x094cdc: add      x22, x21, #8
+  0x094ce0: mov      w0, #0x30
+  0x094ce4: mov      x23, x21
+  0x094ce8: bl       #0x1c2850  ; -> _Znwm
+  0x094cec: str      xzr, [x0, #0x28]
+  0x094cf0: mov      x21, x0
+  0x094cf4: mov      w9, #0x69
+  0x094cf8: stp      xzr, xzr, [x0]
+  0x094cfc: mov      x1, x0
+  0x094d00: str      x23, [x0, #0x10]
+  0x094d04: str      x0, [x22]
+  0x094d08: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x094d0c: str      w9, [x0, #0x20]
+  0x094d10: ldr      x8, [x8]
+  0x094d14: cbz      x8, #0x94d20
+  0x094d18: str      x8, [x19]
+  0x094d1c: ldr      x1, [x22]
+  0x094d20: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x094d24: bl       #0x9d470
+  0x094d28: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x094d2c: add      x8, x8, #1
+  0x094d30: str      x8, [x19, #0x10]
+  0x094d34: mov      w0, #0x38
+  0x094d38: str      x20, [x21, #0x28]
+  0x094d3c: bl       #0x1c2850  ; -> _Znwm
+  0x094d40: mov      x20, x0
+  0x094d44: bl       #0x1c28c0  ; -> _ZN6icomon8protocol20ICBleScale27ProtocolC1Ev
+  0x094d48: mov      x22, x19
+  0x094d4c: ldr      x8, [x22, #8]!
+  0x094d50: cbnz     x8, #0x94d68
+  0x094d54: mov      x21, x22
+  0x094d58: b        #0x94d8c
+  0x094d5c: ldr      x8, [x21]
+  0x094d60: mov      x22, x21
+  0x094d64: cbz      x8, #0x94d8c
+  0x094d68: mov      x21, x8
+  0x094d6c: ldr      w8, [x8, #0x20]
+  0x094d70: cmp      w8, #0x6b
+  0x094d74: b.ge     #0x94d5c
+  0x094d78: cmp      w8, #0x6a
+  0x094d7c: b.eq     #0x94de0
+  0x094d80: ldr      x8, [x21, #8]
+  0x094d84: cbnz     x8, #0x94d68
+  0x094d88: add      x22, x21, #8
+  0x094d8c: mov      w0, #0x30
+  0x094d90: mov      x23, x21
+  0x094d94: bl       #0x1c2850  ; -> _Znwm
+  0x094d98: str      xzr, [x0, #0x28]
+  0x094d9c: mov      x21, x0
+  0x094da0: mov      w9, #0x6a
+  0x094da4: stp      xzr, xzr, [x0]
+  0x094da8: mov      x1, x0
+  0x094dac: str      x23, [x0, #0x10]
+  0x094db0: str      x0, [x22]
+  0x094db4: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x094db8: str      w9, [x0, #0x20]
+  0x094dbc: ldr      x8, [x8]
+  0x094dc0: cbz      x8, #0x94dcc
+  0x094dc4: str      x8, [x19]
+  0x094dc8: ldr      x1, [x22]
+  0x094dcc: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x094dd0: bl       #0x9d470
+  0x094dd4: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x094dd8: add      x8, x8, #1
+  0x094ddc: str      x8, [x19, #0x10]
+  0x094de0: mov      w0, #0x38
+  0x094de4: str      x20, [x21, #0x28]
+  0x094de8: bl       #0x1c2850  ; -> _Znwm
+  0x094dec: mov      x20, x0
+  0x094df0: bl       #0x1c28d0  ; -> _ZN6icomon8protocol22ICBleScaleWyzeProtocolC1Ev
+  0x094df4: mov      x22, x19
+  0x094df8: ldr      x8, [x22, #8]!
+  0x094dfc: cbnz     x8, #0x94e14
+  0x094e00: mov      x21, x22
+  0x094e04: b        #0x94e38
+  0x094e08: ldr      x8, [x21]
+  0x094e0c: mov      x22, x21
+  0x094e10: cbz      x8, #0x94e38
+  0x094e14: mov      x21, x8
+  0x094e18: ldr      w8, [x8, #0x20]
+  0x094e1c: cmp      w8, #0x71
+  0x094e20: b.ge     #0x94e08
+  0x094e24: cmp      w8, #0x70
+  0x094e28: b.eq     #0x94e8c
+  0x094e2c: ldr      x8, [x21, #8]
+  0x094e30: cbnz     x8, #0x94e14
+  0x094e34: add      x22, x21, #8
+  0x094e38: mov      w0, #0x30
+  0x094e3c: mov      x23, x21
+  0x094e40: bl       #0x1c2850  ; -> _Znwm
+  0x094e44: str      xzr, [x0, #0x28]
+  0x094e48: mov      x21, x0
+  0x094e4c: mov      w9, #0x70
+  0x094e50: stp      xzr, xzr, [x0]
+  0x094e54: mov      x1, x0
+  0x094e58: str      x23, [x0, #0x10]
+  0x094e5c: str      x0, [x22]
+  0x094e60: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x094e64: str      w9, [x0, #0x20]
+  0x094e68: ldr      x8, [x8]
+  0x094e6c: cbz      x8, #0x94e78
+  0x094e70: str      x8, [x19]
+  0x094e74: ldr      x1, [x22]
+  0x094e78: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x094e7c: bl       #0x9d470
+  0x094e80: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x094e84: add      x8, x8, #1
+  0x094e88: str      x8, [x19, #0x10]
+  0x094e8c: mov      w0, #0x38
+  0x094e90: str      x20, [x21, #0x28]
+  0x094e94: bl       #0x1c2850  ; -> _Znwm
+  0x094e98: mov      x20, x0
+  0x094e9c: bl       #0x1c28e0  ; -> _ZN6icomon8protocol18ICBleRulerProtocolC1Ev
+  0x094ea0: mov      x22, x19
+  0x094ea4: ldr      x8, [x22, #8]!
+  0x094ea8: cbnz     x8, #0x94ec0
+  0x094eac: mov      x21, x22
+  0x094eb0: b        #0x94ee4
+  0x094eb4: ldr      x8, [x21]
+  0x094eb8: mov      x22, x21
+  0x094ebc: cbz      x8, #0x94ee4
+  0x094ec0: mov      x21, x8
+  0x094ec4: ldr      w8, [x8, #0x20]
+  0x094ec8: cmp      w8, #0xc9
+  0x094ecc: b.ge     #0x94eb4
+  0x094ed0: cmp      w8, #0xc8
+  0x094ed4: b.eq     #0x94f38
+  0x094ed8: ldr      x8, [x21, #8]
+  0x094edc: cbnz     x8, #0x94ec0
+  0x094ee0: add      x22, x21, #8
+  0x094ee4: mov      w0, #0x30
+  0x094ee8: mov      x23, x21
+  0x094eec: bl       #0x1c2850  ; -> _Znwm
+  0x094ef0: str      xzr, [x0, #0x28]
+  0x094ef4: mov      x21, x0
+  0x094ef8: mov      w9, #0xc8
+  0x094efc: stp      xzr, xzr, [x0]
+  0x094f00: mov      x1, x0
+  0x094f04: str      x23, [x0, #0x10]
+  0x094f08: str      x0, [x22]
+  0x094f0c: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x094f10: str      w9, [x0, #0x20]
+  0x094f14: ldr      x8, [x8]
+  0x094f18: cbz      x8, #0x94f24
+  0x094f1c: str      x8, [x19]
+  0x094f20: ldr      x1, [x22]
+  0x094f24: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x094f28: bl       #0x9d470
+  0x094f2c: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x094f30: add      x8, x8, #1
+  0x094f34: str      x8, [x19, #0x10]
+  0x094f38: mov      w0, #0x38
+  0x094f3c: str      x20, [x21, #0x28]
+  0x094f40: bl       #0x1c2850  ; -> _Znwm
+  0x094f44: mov      x20, x0
+  0x094f48: bl       #0x1c28f0  ; -> _ZN6icomon8protocol21ICBleRulerGEMProtocolC1Ev
+  0x094f4c: mov      x22, x19
+  0x094f50: ldr      x8, [x22, #8]!
+  0x094f54: cbnz     x8, #0x94f6c
+  0x094f58: mov      x21, x22
+  0x094f5c: b        #0x94f90
+  0x094f60: ldr      x8, [x21]
+  0x094f64: mov      x22, x21
+  0x094f68: cbz      x8, #0x94f90
+  0x094f6c: mov      x21, x8
+  0x094f70: ldr      w8, [x8, #0x20]
+  0x094f74: cmp      w8, #0xca
+  0x094f78: b.ge     #0x94f60
+  0x094f7c: cmp      w8, #0xc9
+  0x094f80: b.eq     #0x94fe4
+  0x094f84: ldr      x8, [x21, #8]
+  0x094f88: cbnz     x8, #0x94f6c
+  0x094f8c: add      x22, x21, #8
+  0x094f90: mov      w0, #0x30
+  0x094f94: mov      x23, x21
+  0x094f98: bl       #0x1c2850  ; -> _Znwm
+  0x094f9c: str      xzr, [x0, #0x28]
+  0x094fa0: mov      x21, x0
+  0x094fa4: mov      w9, #0xc9
+  0x094fa8: stp      xzr, xzr, [x0]
+  0x094fac: mov      x1, x0
+  0x094fb0: str      x23, [x0, #0x10]
+  0x094fb4: str      x0, [x22]
+  0x094fb8: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x094fbc: str      w9, [x0, #0x20]
+  0x094fc0: ldr      x8, [x8]
+  0x094fc4: cbz      x8, #0x94fd0
+  0x094fc8: str      x8, [x19]
+  0x094fcc: ldr      x1, [x22]
+  0x094fd0: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x094fd4: bl       #0x9d470
+  0x094fd8: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x094fdc: add      x8, x8, #1
+  0x094fe0: str      x8, [x19, #0x10]
+  0x094fe4: mov      w0, #0x38
+  0x094fe8: str      x20, [x21, #0x28]
+  0x094fec: bl       #0x1c2850  ; -> _Znwm
+  0x094ff0: mov      x20, x0
+  0x094ff4: bl       #0x1c2900  ; -> _ZN6icomon8protocol25ICBleRulerGeneralProtocolC1Ev
+  0x094ff8: mov      x22, x19
+  0x094ffc: ldr      x8, [x22, #8]!
+  0x095000: cbnz     x8, #0x95018
+  0x095004: mov      x21, x22
+  0x095008: b        #0x9503c
+  0x09500c: ldr      x8, [x21]
+  0x095010: mov      x22, x21
+  0x095014: cbz      x8, #0x9503c
+  0x095018: mov      x21, x8
+  0x09501c: ldr      w8, [x8, #0x20]
+  0x095020: cmp      w8, #0xcb
+  0x095024: b.ge     #0x9500c
+  0x095028: cmp      w8, #0xca
+  0x09502c: b.eq     #0x95090
+  0x095030: ldr      x8, [x21, #8]
+  0x095034: cbnz     x8, #0x95018
+  0x095038: add      x22, x21, #8
+  0x09503c: mov      w0, #0x30
+  0x095040: mov      x23, x21
+  0x095044: bl       #0x1c2850  ; -> _Znwm
+  0x095048: str      xzr, [x0, #0x28]
+  0x09504c: mov      x21, x0
+  0x095050: mov      w9, #0xca
+  0x095054: stp      xzr, xzr, [x0]
+  0x095058: mov      x1, x0
+  0x09505c: str      x23, [x0, #0x10]
+  0x095060: str      x0, [x22]
+  0x095064: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x095068: str      w9, [x0, #0x20]
+  0x09506c: ldr      x8, [x8]
+  0x095070: cbz      x8, #0x9507c
+  0x095074: str      x8, [x19]
+  0x095078: ldr      x1, [x22]
+  0x09507c: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x095080: bl       #0x9d470
+  0x095084: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x095088: add      x8, x8, #1
+  0x09508c: str      x8, [x19, #0x10]
+  0x095090: mov      w0, #0x38
+  0x095094: str      x20, [x21, #0x28]
+  0x095098: bl       #0x1c2850  ; -> _Znwm
+  0x09509c: mov      x20, x0
+  0x0950a0: bl       #0x1c2910  ; -> _ZN6icomon8protocol25ICBleBalanceScaleProtocolC1Ev
+  0x0950a4: mov      x22, x19
+  0x0950a8: ldr      x8, [x22, #8]!
+  0x0950ac: cbnz     x8, #0x950c4
+  0x0950b0: mov      x21, x22
+  0x0950b4: b        #0x950e8
+  0x0950b8: ldr      x8, [x21]
+  0x0950bc: mov      x22, x21
+  0x0950c0: cbz      x8, #0x950e8
+  0x0950c4: mov      x21, x8
+  0x0950c8: ldr      w8, [x8, #0x20]
+  0x0950cc: cmp      w8, #0x6e
+  0x0950d0: b.ge     #0x950b8
+  0x0950d4: cmp      w8, #0x6d
+  0x0950d8: b.eq     #0x9513c
+  0x0950dc: ldr      x8, [x21, #8]
+  0x0950e0: cbnz     x8, #0x950c4
+  0x0950e4: add      x22, x21, #8
+  0x0950e8: mov      w0, #0x30
+  0x0950ec: mov      x23, x21
+  0x0950f0: bl       #0x1c2850  ; -> _Znwm
+  0x0950f4: str      xzr, [x0, #0x28]
+  0x0950f8: mov      x21, x0
+  0x0950fc: mov      w9, #0x6d
+  0x095100: stp      xzr, xzr, [x0]
+  0x095104: mov      x1, x0
+  0x095108: str      x23, [x0, #0x10]
+  0x09510c: str      x0, [x22]
+  0x095110: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x095114: str      w9, [x0, #0x20]
+  0x095118: ldr      x8, [x8]
+  0x09511c: cbz      x8, #0x95128
+  0x095120: str      x8, [x19]
+  0x095124: ldr      x1, [x22]
+  0x095128: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x09512c: bl       #0x9d470
+  0x095130: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x095134: add      x8, x8, #1
+  0x095138: str      x8, [x19, #0x10]
+  0x09513c: mov      w0, #0x38
+  0x095140: str      x20, [x21, #0x28]
+  0x095144: bl       #0x1c2850  ; -> _Znwm
+  0x095148: mov      x20, x0
+  0x09514c: bl       #0x1c2920  ; -> _ZN6icomon8protocol25ICBleKitchenScaleProtocolC1Ev
+  0x095150: mov      x22, x19
+  0x095154: ldr      x8, [x22, #8]!
+  0x095158: cbnz     x8, #0x95170
+  0x09515c: mov      x21, x22
+  0x095160: b        #0x95194
+  0x095164: ldr      x8, [x21]
+  0x095168: mov      x22, x21
+  0x09516c: cbz      x8, #0x95194
+  0x095170: mov      x21, x8
+  0x095174: ldr      w8, [x8, #0x20]
+  0x095178: cmp      w8, #0x6f
+  0x09517c: b.ge     #0x95164
+  0x095180: cmp      w8, #0x6e
+  0x095184: b.eq     #0x951e8
+  0x095188: ldr      x8, [x21, #8]
+  0x09518c: cbnz     x8, #0x95170
+  0x095190: add      x22, x21, #8
+  0x095194: mov      w0, #0x30
+  0x095198: mov      x23, x21
+  0x09519c: bl       #0x1c2850  ; -> _Znwm
+  0x0951a0: str      xzr, [x0, #0x28]
+  0x0951a4: mov      x21, x0
+  0x0951a8: mov      w9, #0x6e
+  0x0951ac: stp      xzr, xzr, [x0]
+  0x0951b0: mov      x1, x0
+  0x0951b4: str      x23, [x0, #0x10]
+  0x0951b8: str      x0, [x22]
+  0x0951bc: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x0951c0: str      w9, [x0, #0x20]
+  0x0951c4: ldr      x8, [x8]
+  0x0951c8: cbz      x8, #0x951d4
+  0x0951cc: str      x8, [x19]
+  0x0951d0: ldr      x1, [x22]
+  0x0951d4: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x0951d8: bl       #0x9d470
+  0x0951dc: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x0951e0: add      x8, x8, #1
+  0x0951e4: str      x8, [x19, #0x10]
+  0x0951e8: mov      w0, #0x38
+  0x0951ec: str      x20, [x21, #0x28]
+  0x0951f0: bl       #0x1c2850  ; -> _Znwm
+  0x0951f4: mov      x20, x0
+  0x0951f8: bl       #0x1c2930  ; -> _ZN6icomon8protocol27ICBleKitchenScale40ProtocolC1Ev
+  0x0951fc: mov      x22, x19
+  0x095200: ldr      x8, [x22, #8]!
+  0x095204: cbnz     x8, #0x9521c
+  0x095208: mov      x21, x22
+  0x09520c: b        #0x95240
+  0x095210: ldr      x8, [x21]
+  0x095214: mov      x22, x21
+  0x095218: cbz      x8, #0x95240
+  0x09521c: mov      x21, x8
+  0x095220: ldr      w8, [x8, #0x20]
+  0x095224: cmp      w8, #0x70
+  0x095228: b.ge     #0x95210
+  0x09522c: cmp      w8, #0x6f
+  0x095230: b.eq     #0x95294
+  0x095234: ldr      x8, [x21, #8]
+  0x095238: cbnz     x8, #0x9521c
+  0x09523c: add      x22, x21, #8
+  0x095240: mov      w0, #0x30
+  0x095244: mov      x23, x21
+  0x095248: bl       #0x1c2850  ; -> _Znwm
+  0x09524c: str      xzr, [x0, #0x28]
+  0x095250: mov      x21, x0
+  0x095254: mov      w9, #0x6f
+  0x095258: stp      xzr, xzr, [x0]
+  0x09525c: mov      x1, x0
+  0x095260: str      x23, [x0, #0x10]
+  0x095264: str      x0, [x22]
+  0x095268: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x09526c: str      w9, [x0, #0x20]
+  0x095270: ldr      x8, [x8]
+  0x095274: cbz      x8, #0x95280
+  0x095278: str      x8, [x19]
+  0x09527c: ldr      x1, [x22]
+  0x095280: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x095284: bl       #0x9d470
+  0x095288: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x09528c: add      x8, x8, #1
+  0x095290: str      x8, [x19, #0x10]
+  0x095294: mov      w0, #0x38
+  0x095298: str      x20, [x21, #0x28]
+  0x09529c: bl       #0x1c2850  ; -> _Znwm
+  0x0952a0: mov      x20, x0
+  0x0952a4: bl       #0x1c2940  ; -> _ZN6icomon8protocol27ICBleKitchenScale42ProtocolC1Ev
+  0x0952a8: mov      x22, x19
+  0x0952ac: ldr      x8, [x22, #8]!
+  0x0952b0: cbnz     x8, #0x952c8
+  0x0952b4: mov      x21, x22
+  0x0952b8: b        #0x952ec
+  0x0952bc: ldr      x8, [x21]
+  0x0952c0: mov      x22, x21
+  0x0952c4: cbz      x8, #0x952ec
+  0x0952c8: mov      x21, x8
+  0x0952cc: ldr      w8, [x8, #0x20]
+  0x0952d0: cmp      w8, #0x72
+  0x0952d4: b.ge     #0x952bc
+  0x0952d8: cmp      w8, #0x71
+  0x0952dc: b.eq     #0x95340
+  0x0952e0: ldr      x8, [x21, #8]
+  0x0952e4: cbnz     x8, #0x952c8
+  0x0952e8: add      x22, x21, #8
+  0x0952ec: mov      w0, #0x30
+  0x0952f0: mov      x23, x21
+  0x0952f4: bl       #0x1c2850  ; -> _Znwm
+  0x0952f8: str      xzr, [x0, #0x28]
+  0x0952fc: mov      x21, x0
+  0x095300: mov      w9, #0x71
+  0x095304: stp      xzr, xzr, [x0]
+  0x095308: mov      x1, x0
+  0x09530c: str      x23, [x0, #0x10]
+  0x095310: str      x0, [x22]
+  0x095314: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x095318: str      w9, [x0, #0x20]
+  0x09531c: ldr      x8, [x8]
+  0x095320: cbz      x8, #0x9532c
+  0x095324: str      x8, [x19]
+  0x095328: ldr      x1, [x22]
+  0x09532c: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x095330: bl       #0x9d470
+  0x095334: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x095338: add      x8, x8, #1
+  0x09533c: str      x8, [x19, #0x10]
+  0x095340: mov      w0, #0x38
+  0x095344: str      x20, [x21, #0x28]
+  0x095348: bl       #0x1c2850  ; -> _Znwm
+  0x09534c: mov      x20, x0
+  0x095350: bl       #0x1c2950  ; -> _ZN6icomon8protocol25ICBleAppBroadcastProtocolC1Ev
+  0x095354: mov      x22, x19
+  0x095358: ldr      x8, [x22, #8]!
+  0x09535c: cbnz     x8, #0x95374
+  0x095360: mov      x21, x22
+  0x095364: b        #0x95398
+  0x095368: ldr      x8, [x21]
+  0x09536c: mov      x22, x21
+  0x095370: cbz      x8, #0x95398
+  0x095374: mov      x21, x8
+  0x095378: ldr      w8, [x8, #0x20]
+  0x09537c: cmp      w8, #0x191
+  0x095380: b.ge     #0x95368
+  0x095384: cmp      w8, #0x190
+  0x095388: b.eq     #0x953ec
+  0x09538c: ldr      x8, [x21, #8]
+  0x095390: cbnz     x8, #0x95374
+  0x095394: add      x22, x21, #8
+  0x095398: mov      w0, #0x30
+  0x09539c: mov      x23, x21
+  0x0953a0: bl       #0x1c2850  ; -> _Znwm
+  0x0953a4: str      xzr, [x0, #0x28]
+  0x0953a8: mov      x21, x0
+  0x0953ac: mov      w9, #0x190
+  0x0953b0: stp      xzr, xzr, [x0]
+  0x0953b4: mov      x1, x0
+  0x0953b8: str      x23, [x0, #0x10]
+  0x0953bc: str      x0, [x22]
+  0x0953c0: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x0953c4: str      w9, [x0, #0x20]
+  0x0953c8: ldr      x8, [x8]
+  0x0953cc: cbz      x8, #0x953d8
+  0x0953d0: str      x8, [x19]
+  0x0953d4: ldr      x1, [x22]
+  0x0953d8: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x0953dc: bl       #0x9d470
+  0x0953e0: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x0953e4: add      x8, x8, #1
+  0x0953e8: str      x8, [x19, #0x10]
+  0x0953ec: mov      w0, #0x38
+  0x0953f0: str      x20, [x21, #0x28]
+  0x0953f4: bl       #0x1c2850  ; -> _Znwm
+  0x0953f8: mov      x20, x0
+  0x0953fc: bl       #0x1c2960  ; -> _ZN6icomon8protocol25ICBleScaleGeneralProtocolC1Ev
+  0x095400: mov      x22, x19
+  0x095404: ldr      x8, [x22, #8]!
+  0x095408: cbnz     x8, #0x95420
+  0x09540c: mov      x21, x22
+  0x095410: b        #0x95444
+  0x095414: ldr      x8, [x21]
+  0x095418: mov      x22, x21
+  0x09541c: cbz      x8, #0x95444
+  0x095420: mov      x21, x8
+  0x095424: ldr      w8, [x8, #0x20]
+  0x095428: cmp      w8, #0x6c
+  0x09542c: b.ge     #0x95414
+  0x095430: cmp      w8, #0x6b
+  0x095434: b.eq     #0x95498
+  0x095438: ldr      x8, [x21, #8]
+  0x09543c: cbnz     x8, #0x95420
+  0x095440: add      x22, x21, #8
+  0x095444: mov      w0, #0x30
+  0x095448: mov      x23, x21
+  0x09544c: bl       #0x1c2850  ; -> _Znwm
+  0x095450: str      xzr, [x0, #0x28]
+  0x095454: mov      x21, x0
+  0x095458: mov      w9, #0x6b
+  0x09545c: stp      xzr, xzr, [x0]
+  0x095460: mov      x1, x0
+  0x095464: str      x23, [x0, #0x10]
+  0x095468: str      x0, [x22]
+  0x09546c: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x095470: str      w9, [x0, #0x20]
+  0x095474: ldr      x8, [x8]
+  0x095478: cbz      x8, #0x95484
+  0x09547c: str      x8, [x19]
+  0x095480: ldr      x1, [x22]
+  0x095484: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x095488: bl       #0x9d470
+  0x09548c: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x095490: add      x8, x8, #1
+  0x095494: str      x8, [x19, #0x10]
+  0x095498: mov      w0, #0x38
+  0x09549c: str      x20, [x21, #0x28]
+  0x0954a0: bl       #0x1c2850  ; -> _Znwm
+  0x0954a4: mov      x20, x0
+  0x0954a8: bl       #0x1c2970  ; -> _ZN6icomon8protocol27ICBleScaleGeneralProtocolV2C1Ev
+  0x0954ac: mov      x22, x19
+  0x0954b0: ldr      x8, [x22, #8]!
+  0x0954b4: cbnz     x8, #0x954cc
+  0x0954b8: mov      x21, x22
+  0x0954bc: b        #0x954f0
+  0x0954c0: ldr      x8, [x21]
+  0x0954c4: mov      x22, x21
+  0x0954c8: cbz      x8, #0x954f0
+  0x0954cc: mov      x21, x8
+  0x0954d0: ldr      w8, [x8, #0x20]
+  0x0954d4: cmp      w8, #0x6d
+  0x0954d8: b.ge     #0x954c0
+  0x0954dc: cmp      w8, #0x6c
+  0x0954e0: b.eq     #0x95544
+  0x0954e4: ldr      x8, [x21, #8]
+  0x0954e8: cbnz     x8, #0x954cc
+  0x0954ec: add      x22, x21, #8
+  0x0954f0: mov      w0, #0x30
+  0x0954f4: mov      x23, x21
+  0x0954f8: bl       #0x1c2850  ; -> _Znwm
+  0x0954fc: str      xzr, [x0, #0x28]
+  0x095500: mov      x21, x0
+  0x095504: mov      w9, #0x6c
+  0x095508: stp      xzr, xzr, [x0]
+  0x09550c: mov      x1, x0
+  0x095510: str      x23, [x0, #0x10]
+  0x095514: str      x0, [x22]
+  0x095518: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x09551c: str      w9, [x0, #0x20]
+  0x095520: ldr      x8, [x8]
+  0x095524: cbz      x8, #0x95530
+  0x095528: str      x8, [x19]
+  0x09552c: ldr      x1, [x22]
+  0x095530: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x095534: bl       #0x9d470
+  0x095538: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x09553c: add      x8, x8, #1
+  0x095540: str      x8, [x19, #0x10]
+  0x095544: mov      w0, #0x50
+  0x095548: str      x20, [x21, #0x28]
+  0x09554c: bl       #0x1c2850  ; -> _Znwm
+  0x095550: mov      x20, x0
+  0x095554: bl       #0x1c2980  ; -> _ZN6icomon8protocol16ICNrfOTAProtocolC1Ev
+  0x095558: mov      x22, x19
+  0x09555c: ldr      x8, [x22, #8]!
+  0x095560: cbnz     x8, #0x95578
+  0x095564: mov      x21, x22
+  0x095568: b        #0x9559c
+  0x09556c: ldr      x8, [x21]
+  0x095570: mov      x22, x21
+  0x095574: cbz      x8, #0x9559c
+  0x095578: mov      x21, x8
+  0x09557c: ldr      w8, [x8, #0x20]
+  0x095580: cmp      w8, #0x1f5
+  0x095584: b.ge     #0x9556c
+  0x095588: cmp      w8, #0x1f4
+  0x09558c: b.eq     #0x955f0
+  0x095590: ldr      x8, [x21, #8]
+  0x095594: cbnz     x8, #0x95578
+  0x095598: add      x22, x21, #8
+  0x09559c: mov      w0, #0x30
+  0x0955a0: mov      x23, x21
+  0x0955a4: bl       #0x1c2850  ; -> _Znwm
+  0x0955a8: str      xzr, [x0, #0x28]
+  0x0955ac: mov      x21, x0
+  0x0955b0: mov      w9, #0x1f4
+  0x0955b4: stp      xzr, xzr, [x0]
+  0x0955b8: mov      x1, x0
+  0x0955bc: str      x23, [x0, #0x10]
+  0x0955c0: str      x0, [x22]
+  0x0955c4: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x0955c8: str      w9, [x0, #0x20]
+  0x0955cc: ldr      x8, [x8]
+  0x0955d0: cbz      x8, #0x955dc
+  0x0955d4: str      x8, [x19]
+  0x0955d8: ldr      x1, [x22]
+  0x0955dc: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x0955e0: bl       #0x9d470
+  0x0955e4: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x0955e8: add      x8, x8, #1
+  0x0955ec: str      x8, [x19, #0x10]
+  0x0955f0: mov      w0, #0x50
+  0x0955f4: str      x20, [x21, #0x28]
+  0x0955f8: bl       #0x1c2850  ; -> _Znwm
+  0x0955fc: mov      x20, x0
+  0x095600: bl       #0x1c2990  ; -> _ZN6icomon8protocol19ICBaseSTOTAProtocolC1Ev
+  0x095604: mov      x22, x19
+  0x095608: ldr      x8, [x22, #8]!
+  0x09560c: cbnz     x8, #0x95624
+  0x095610: mov      x21, x22
+  0x095614: b        #0x95648
+  0x095618: ldr      x8, [x21]
+  0x09561c: mov      x22, x21
+  0x095620: cbz      x8, #0x95648
+  0x095624: mov      x21, x8
+  0x095628: ldr      w8, [x8, #0x20]
+  0x09562c: cmp      w8, #0x1f7
+  0x095630: b.ge     #0x95618
+  0x095634: cmp      w8, #0x1f6
+  0x095638: b.eq     #0x9569c
+  0x09563c: ldr      x8, [x21, #8]
+  0x095640: cbnz     x8, #0x95624
+  0x095644: add      x22, x21, #8
+  0x095648: mov      w0, #0x30
+  0x09564c: mov      x23, x21
+  0x095650: bl       #0x1c2850  ; -> _Znwm
+  0x095654: str      xzr, [x0, #0x28]
+  0x095658: mov      x21, x0
+  0x09565c: mov      w9, #0x1f6
+  0x095660: stp      xzr, xzr, [x0]
+  0x095664: mov      x1, x0
+  0x095668: str      x23, [x0, #0x10]
+  0x09566c: str      x0, [x22]
+  0x095670: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x095674: str      w9, [x0, #0x20]
+  0x095678: ldr      x8, [x8]
+  0x09567c: cbz      x8, #0x95688
+  0x095680: str      x8, [x19]
+  0x095684: ldr      x1, [x22]
+  0x095688: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x09568c: bl       #0x9d470
+  0x095690: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x095694: add      x8, x8, #1
+  0x095698: str      x8, [x19, #0x10]
+  0x09569c: mov      w0, #0x50
+  0x0956a0: str      x20, [x21, #0x28]
+  0x0956a4: bl       #0x1c2850  ; -> _Znwm
+  0x0956a8: mov      x20, x0
+  0x0956ac: bl       #0x1c29a0  ; -> _ZN6icomon8protocol17ICSkipOTAProtocolC1Ev
+  0x0956b0: mov      x22, x19
+  0x0956b4: ldr      x8, [x22, #8]!
+  0x0956b8: cbnz     x8, #0x956d0
+  0x0956bc: mov      x21, x22
+  0x0956c0: b        #0x956f4
+  0x0956c4: ldr      x8, [x21]
+  0x0956c8: mov      x22, x21
+  0x0956cc: cbz      x8, #0x956f4
+  0x0956d0: mov      x21, x8
+  0x0956d4: ldr      w8, [x8, #0x20]
+  0x0956d8: cmp      w8, #0x1f6
+  0x0956dc: b.ge     #0x956c4
+  0x0956e0: cmp      w8, #0x1f5
+  0x0956e4: b.eq     #0x95748
+  0x0956e8: ldr      x8, [x21, #8]
+  0x0956ec: cbnz     x8, #0x956d0
+  0x0956f0: add      x22, x21, #8
+  0x0956f4: mov      w0, #0x30
+  0x0956f8: mov      x23, x21
+  0x0956fc: bl       #0x1c2850  ; -> _Znwm
+  0x095700: str      xzr, [x0, #0x28]
+  0x095704: mov      x21, x0
+  0x095708: mov      w9, #0x1f5
+  0x09570c: stp      xzr, xzr, [x0]
+  0x095710: mov      x1, x0
+  0x095714: str      x23, [x0, #0x10]
+  0x095718: str      x0, [x22]
+  0x09571c: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x095720: str      w9, [x0, #0x20]
+  0x095724: ldr      x8, [x8]
+  0x095728: cbz      x8, #0x95734
+  0x09572c: str      x8, [x19]
+  0x095730: ldr      x1, [x22]
+  0x095734: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x095738: bl       #0x9d470
+  0x09573c: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x095740: add      x8, x8, #1
+  0x095744: str      x8, [x19, #0x10]
+  0x095748: mov      w0, #0x38
+  0x09574c: str      x20, [x21, #0x28]
+  0x095750: bl       #0x1c2850  ; -> _Znwm
+  0x095754: mov      x20, x0
+  0x095758: bl       #0x1c29b0  ; -> _ZN6icomon8protocol23ICBleBaseStSkipProtocolC1Ev
+  0x09575c: mov      x22, x19
+  0x095760: ldr      x8, [x22, #8]!
+  0x095764: cbnz     x8, #0x9577c
+  0x095768: mov      x21, x22
+  0x09576c: b        #0x957a0
+  0x095770: ldr      x8, [x21]
+  0x095774: mov      x22, x21
+  0x095778: cbz      x8, #0x957a0
+  0x09577c: mov      x21, x8
+  0x095780: ldr      w8, [x8, #0x20]
+  0x095784: cmp      w8, #0x12e
+  0x095788: b.ge     #0x95770
+  0x09578c: cmp      w8, #0x12d
+  0x095790: b.eq     #0x957f4
+  0x095794: ldr      x8, [x21, #8]
+  0x095798: cbnz     x8, #0x9577c
+  0x09579c: add      x22, x21, #8
+  0x0957a0: mov      w0, #0x30
+  0x0957a4: mov      x23, x21
+  0x0957a8: bl       #0x1c2850  ; -> _Znwm
+  0x0957ac: str      xzr, [x0, #0x28]
+  0x0957b0: mov      x21, x0
+  0x0957b4: mov      w9, #0x12d
+  0x0957b8: stp      xzr, xzr, [x0]
+  0x0957bc: mov      x1, x0
+  0x0957c0: str      x23, [x0, #0x10]
+  0x0957c4: str      x0, [x22]
+  0x0957c8: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x0957cc: str      w9, [x0, #0x20]
+  0x0957d0: ldr      x8, [x8]
+  0x0957d4: cbz      x8, #0x957e0
+  0x0957d8: str      x8, [x19]
+  0x0957dc: ldr      x1, [x22]
+  0x0957e0: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x0957e4: bl       #0x9d470
+  0x0957e8: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x0957ec: add      x8, x8, #1
+  0x0957f0: str      x8, [x19, #0x10]
+  0x0957f4: mov      w0, #0x38
+  0x0957f8: str      x20, [x21, #0x28]
+  0x0957fc: bl       #0x1c2850  ; -> _Znwm
+  0x095800: mov      x20, x0
+  0x095804: bl       #0x1c29c0  ; -> _ZN6icomon8protocol21ICBleJumpRopeProtocolC1Ev
+  0x095808: mov      x22, x19
+  0x09580c: ldr      x8, [x22, #8]!
+  0x095810: cbnz     x8, #0x95828
+  0x095814: mov      x21, x22
+  0x095818: b        #0x9584c
+  0x09581c: ldr      x8, [x21]
+  0x095820: mov      x22, x21
+  0x095824: cbz      x8, #0x9584c
+  0x095828: mov      x21, x8
+  0x09582c: ldr      w8, [x8, #0x20]
+  0x095830: cmp      w8, #0x12d
+  0x095834: b.ge     #0x9581c
+  0x095838: cmp      w8, #0x12c
+  0x09583c: b.eq     #0x958a0
+  0x095840: ldr      x8, [x21, #8]
+  0x095844: cbnz     x8, #0x95828
+  0x095848: add      x22, x21, #8
+  0x09584c: mov      w0, #0x30
+  0x095850: mov      x23, x21
+  0x095854: bl       #0x1c2850  ; -> _Znwm
+  0x095858: str      xzr, [x0, #0x28]
+  0x09585c: mov      x21, x0
+  0x095860: mov      w9, #0x12c
+  0x095864: stp      xzr, xzr, [x0]
+  0x095868: mov      x1, x0
+  0x09586c: str      x23, [x0, #0x10]
+  0x095870: str      x0, [x22]
+  0x095874: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x095878: str      w9, [x0, #0x20]
+  0x09587c: ldr      x8, [x8]
+  0x095880: cbz      x8, #0x9588c
+  0x095884: str      x8, [x19]
+  0x095888: ldr      x1, [x22]
+  0x09588c: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x095890: bl       #0x9d470
+  0x095894: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x095898: add      x8, x8, #1
+  0x09589c: str      x8, [x19, #0x10]
+  0x0958a0: mov      w0, #0x38
+  0x0958a4: str      x20, [x21, #0x28]
+  0x0958a8: bl       #0x1c2850  ; -> _Znwm
+  0x0958ac: mov      x20, x0
+  0x0958b0: bl       #0x1c29d0  ; -> _ZN6icomon8protocol19ICBleRopeS2ProtocolC1Ev
+  0x0958b4: mov      x22, x19
+  0x0958b8: ldr      x8, [x22, #8]!
+  0x0958bc: cbnz     x8, #0x958d4
+  0x0958c0: mov      x21, x22
+  0x0958c4: b        #0x958f8
+  0x0958c8: ldr      x8, [x21]
+  0x0958cc: mov      x22, x21
+  0x0958d0: cbz      x8, #0x958f8
+  0x0958d4: mov      x21, x8
+  0x0958d8: ldr      w8, [x8, #0x20]
+  0x0958dc: cmp      w8, #0x12f
+  0x0958e0: b.ge     #0x958c8
+  0x0958e4: cmp      w8, #0x12e
+  0x0958e8: b.eq     #0x9594c
+  0x0958ec: ldr      x8, [x21, #8]
+  0x0958f0: cbnz     x8, #0x958d4
+  0x0958f4: add      x22, x21, #8
+  0x0958f8: mov      w0, #0x30
+  0x0958fc: mov      x23, x21
+  0x095900: bl       #0x1c2850  ; -> _Znwm
+  0x095904: str      xzr, [x0, #0x28]
+  0x095908: mov      x21, x0
+  0x09590c: mov      w9, #0x12e
+  0x095910: stp      xzr, xzr, [x0]
+  0x095914: mov      x1, x0
+  0x095918: str      x23, [x0, #0x10]
+  0x09591c: str      x0, [x22]
+  0x095920: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x095924: str      w9, [x0, #0x20]
+  0x095928: ldr      x8, [x8]
+  0x09592c: cbz      x8, #0x95938
+  0x095930: str      x8, [x19]
+  0x095934: ldr      x1, [x22]
+  0x095938: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x09593c: bl       #0x9d470
+  0x095940: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x095944: add      x8, x8, #1
+  0x095948: str      x8, [x19, #0x10]
+  0x09594c: mov      w0, #0x38
+  0x095950: str      x20, [x21, #0x28]
+  0x095954: bl       #0x1c2850  ; -> _Znwm
+  0x095958: mov      x20, x0
+  0x09595c: bl       #0x1c29e0  ; -> _ZN6icomon8protocol25ICBleBaseStHWSkipProtocolC1Ev
+  0x095960: mov      x22, x19
+  0x095964: ldr      x8, [x22, #8]!
+  0x095968: cbnz     x8, #0x95980
+  0x09596c: mov      x21, x22
+  0x095970: b        #0x959a4
+  0x095974: ldr      x8, [x21]
+  0x095978: mov      x22, x21
+  0x09597c: cbz      x8, #0x959a4
+  0x095980: mov      x21, x8
+  0x095984: ldr      w8, [x8, #0x20]
+  0x095988: cmp      w8, #0x130
+  0x09598c: b.ge     #0x95974
+  0x095990: cmp      w8, #0x12f
+  0x095994: b.eq     #0x959f8
+  0x095998: ldr      x8, [x21, #8]
+  0x09599c: cbnz     x8, #0x95980
+  0x0959a0: add      x22, x21, #8
+  0x0959a4: mov      w0, #0x30
+  0x0959a8: mov      x23, x21
+  0x0959ac: bl       #0x1c2850  ; -> _Znwm
+  0x0959b0: str      xzr, [x0, #0x28]
+  0x0959b4: mov      x21, x0
+  0x0959b8: mov      w9, #0x12f
+  0x0959bc: stp      xzr, xzr, [x0]
+  0x0959c0: mov      x1, x0
+  0x0959c4: str      x23, [x0, #0x10]
+  0x0959c8: str      x0, [x22]
+  0x0959cc: ldr      x8, [x19]  ; GOT[0x1cd000] -> rel_addend_0x1b79f8
+  0x0959d0: str      w9, [x0, #0x20]
+  0x0959d4: ldr      x8, [x8]
+  0x0959d8: cbz      x8, #0x959e4
+  0x0959dc: str      x8, [x19]
+  0x0959e0: ldr      x1, [x22]
+  0x0959e4: ldr      x0, [x19, #8]  ; GOT[0x1cd008] -> rel_addend_0x1bc78c
+  0x0959e8: bl       #0x9d470
+  0x0959ec: ldr      x8, [x19, #0x10]  ; GOT[0x1cd010] -> rel_addend_0x1b7a0c
+  0x0959f0: add      x8, x8, #1
+  0x0959f4: str      x8, [x19, #0x10]
+  0x0959f8: str      x20, [x21, #0x28]
+  0x0959fc: ldp      x20, x19, [sp, #0x30]
+  0x095a00: ldr      x23, [sp, #0x10]
+  0x095a04: ldp      x22, x21, [sp, #0x20]
+  0x095a08: ldp      x29, x30, [sp], #0x40
+  0x095a0c: ret      
+  0x095a10: b        #0x95a70
+  0x095a14: b        #0x95a70
+  0x095a18: b        #0x95a70
+  0x095a1c: b        #0x95a70
+  0x095a20: b        #0x95a70
+  0x095a24: b        #0x95a70
+  0x095a28: b        #0x95a70
+  0x095a2c: b        #0x95a70
+  0x095a30: b        #0x95a70
+  0x095a34: b        #0x95a70
+  0x095a38: b        #0x95a70
+  0x095a3c: b        #0x95a70
+  0x095a40: b        #0x95a70
+  0x095a44: b        #0x95a70
+  0x095a48: b        #0x95a70
+  0x095a4c: b        #0x95a70
+  0x095a50: b        #0x95a70
+  0x095a54: b        #0x95a70
+  0x095a58: b        #0x95a70
+  0x095a5c: b        #0x95a70
+  0x095a60: b        #0x95a70
+  0x095a64: b        #0x95a70
+  0x095a68: b        #0x95a70
+  0x095a6c: b        #0x95a70
+  0x095a70: mov      x19, x0
+  0x095a74: mov      x0, x20
+  0x095a78: bl       #0x1c29f0  ; -> _ZdlPv
+  0x095a7c: mov      x0, x19
+  0x095a80: bl       #0x1be96c
+
+=== libICBleProtocol.so :: _ZN6icomon8protocol25ICBleScaleGeneralProtocol9splitDataEPcjjj @ 0x14da98 (size=832, shown=832B) ===
+  0x14da98: sub      sp, sp, #0xf0
+  0x14da9c: stp      x29, x30, [sp, #0x90]
+  0x14daa0: stp      x28, x27, [sp, #0xa0]
+  0x14daa4: stp      x26, x25, [sp, #0xb0]
+  0x14daa8: stp      x24, x23, [sp, #0xc0]
+  0x14daac: stp      x22, x21, [sp, #0xd0]
+  0x14dab0: stp      x20, x19, [sp, #0xe0]
+  0x14dab4: add      x29, sp, #0x90
+  0x14dab8: mov      x19, x8
+  0x14dabc: mrs      x8, tpidr_el0
+  0x14dac0: mov      w27, w1
+  0x14dac4: str      x8, [sp, #8]
+  0x14dac8: mov      x22, x0
+  0x14dacc: add      x0, sp, #0x48
+  0x14dad0: ldr      x8, [x8, #0x28]
+  0x14dad4: mov      w1, #0x12c
+  0x14dad8: mov      w23, w3
+  0x14dadc: mov      w28, w2
+  0x14dae0: stur     x8, [x29, #-8]
+  0x14dae4: stp      xzr, xzr, [x19]
+  0x14dae8: str      xzr, [x19, #0x10]
+  0x14daec: bl       #0x1c3130  ; -> _ZN6icomon13MStreamBufferC1Ej
+  0x14daf0: add      x0, sp, #0x48
+  0x14daf4: mov      x1, x22
+  0x14daf8: mov      w2, w27
+  0x14dafc: bl       #0x1c30c0  ; -> _ZN6icomon13MStreamBuffer5WriteEPKcj
+  0x14db00: cmp      w27, #0x11
+  0x14db04: b.lo     #0x14db2c
+  0x14db08: sub      w8, w27, #0x10
+  0x14db0c: sub      w9, w27, #1
+  0x14db10: cmp      w8, #0
+  0x14db14: csel     w8, w9, w8, lt
+  0x14db18: tst      w27, #0xf
+  0x14db1c: asr      w8, w8, #4
+  0x14db20: cinc     w8, w8, ne
+  0x14db24: add      w21, w8, #1
+  0x14db28: b        #0x14db30
+  0x14db2c: mov      w21, #1
+  0x14db30: lsl      w8, w21, #4
+  0x14db34: subs     w20, w27, w8
+  0x14db38: b.ge     #0x14db50
+  0x14db3c: add      x0, sp, #0x48
+  0x14db40: mov      w1, wzr
+  0x14db44: bl       #0x1c3070  ; -> _ZN6icomon13MStreamBuffer9WriteByteEh
+  0x14db48: adds     w20, w20, #1
+  0x14db4c: b.lo     #0x14db3c
+  0x14db50: add      x0, sp, #0x48
+  0x14db54: bl       #0x1c2a60  ; -> _ZN6icomon13MStreamBuffer6RewindEv
+  0x14db58: cmp      w21, #1
+  0x14db5c: b.lt     #0x14dcec
+  0x14db60: lsl      w8, w23, #5
+  0x14db64: mov      x20, xzr
+  0x14db68: mov      w22, wzr
+  0x14db6c: str      x19, [sp, #0x18]
+  0x14db70: stp      w21, w8, [sp, #0x10]
+  0x14db74: b        #0x14dba0
+  0x14db78: str      x23, [x20]
+  0x14db7c: str      w0, [x20, #8]
+  0x14db80: add      x20, x20, #0x10
+  0x14db84: ldr      w21, [sp, #0x10]
+  0x14db88: add      x0, sp, #0x20
+  0x14db8c: str      x20, [x19, #8]
+  0x14db90: bl       #0x1c2b70  ; -> _ZN6icomon13MStreamBufferD1Ev
+  0x14db94: add      w22, w22, #1
+  0x14db98: cmp      w21, w22
+  0x14db9c: b.eq     #0x14dcec
+  0x14dba0: add      x0, sp, #0x20
+  0x14dba4: mov      w1, #0x14
+  0x14dba8: bl       #0x1c3130  ; -> _ZN6icomon13MStreamBufferC1Ej
+  0x14dbac: add      x0, sp, #0x20
+  0x14dbb0: mov      w1, w28
+  0x14dbb4: bl       #0x1c3070  ; -> _ZN6icomon13MStreamBuffer9WriteByteEh
+  0x14dbb8: add      x0, sp, #0x20
+  0x14dbbc: mov      w1, w27
+  0x14dbc0: bl       #0x1c3070  ; -> _ZN6icomon13MStreamBuffer9WriteByteEh
+  0x14dbc4: add      x0, sp, #0x20
+  0x14dbc8: mov      w1, w22
+  0x14dbcc: bl       #0x1c3070  ; -> _ZN6icomon13MStreamBuffer9WriteByteEh
+  0x14dbd0: stp      xzr, xzr, [x29, #-0x20]
+  0x14dbd4: add      x0, sp, #0x48
+  0x14dbd8: sub      x1, x29, #0x20
+  0x14dbdc: mov      w2, #0x10
+  0x14dbe0: bl       #0x1c2a80  ; -> _ZN6icomon13MStreamBuffer4ReadEPcj
+  0x14dbe4: add      x0, sp, #0x20
+  0x14dbe8: sub      x1, x29, #0x20
+  0x14dbec: mov      w2, #0x10
+  0x14dbf0: bl       #0x1c30c0  ; -> _ZN6icomon13MStreamBuffer5WriteEPKcj
+  0x14dbf4: ldur     q0, [x29, #-0x20]
+  0x14dbf8: addv     b0, v0.16b
+  0x14dbfc: fmov     w8, s0
+  0x14dc00: and      w8, w8, #0x1f
+  0x14dc04: ldr      w9, [sp, #0x14]
+  0x14dc08: add      x0, sp, #0x20
+  0x14dc0c: orr      w1, w9, w8
+  0x14dc10: bl       #0x1c3070  ; -> _ZN6icomon13MStreamBuffer9WriteByteEh
+  0x14dc14: add      x0, sp, #0x20
+  0x14dc18: mov      w1, #1
+  0x14dc1c: bl       #0x1c30f0  ; -> _ZN6icomon13MStreamBuffer9GetBufferEb
+  0x14dc20: mov      x23, x0
+  0x14dc24: add      x0, sp, #0x20
+  0x14dc28: bl       #0x1c3110  ; -> _ZN6icomon13MStreamBuffer7GetSizeEv
+  0x14dc2c: ldr      x19, [sp, #0x18]
+  0x14dc30: ldr      x8, [x19, #0x10]
+  0x14dc34: cmp      x20, x8
+  0x14dc38: b.lo     #0x14db78
+  0x14dc3c: ldr      x24, [x19]
+  0x14dc40: sub      x25, x20, x24
+  0x14dc44: asr      x20, x25, #4
+  0x14dc48: add      x9, x20, #1
+  0x14dc4c: lsr      x10, x9, #0x3c
+  0x14dc50: cbnz     x10, #0x14dd28
+  0x14dc54: sub      x8, x8, x24
+  0x14dc58: asr      x10, x8, #3
+  0x14dc5c: cmp      x10, x9
+  0x14dc60: csel     x9, x10, x9, hi
+  0x14dc64: mov      x10, #0x7ffffffffffffff0
+  0x14dc68: cmp      x8, x10
+  0x14dc6c: mov      x8, #0xfffffffffffffff
+  0x14dc70: csel     x21, x9, x8, lo
+  0x14dc74: cbz      x21, #0x14dcac
+  0x14dc78: lsr      x8, x21, #0x3c
+  0x14dc7c: cbnz     x8, #0x14dd44
+  0x14dc80: mov      w19, w27
+  0x14dc84: mov      w27, w28
+  0x14dc88: mov      w28, w0
+  0x14dc8c: lsl      x0, x21, #4
+  0x14dc90: bl       #0x1c2850  ; -> _Znwm
+  0x14dc94: mov      x26, x0
+  0x14dc98: mov      w0, w28
+  0x14dc9c: mov      w28, w27
+  0x14dca0: mov      w27, w19
+  0x14dca4: ldr      x19, [sp, #0x18]
+  0x14dca8: b        #0x14dcb0
+  0x14dcac: mov      x26, xzr
+  0x14dcb0: add      x8, x26, x20, lsl #4
+  0x14dcb4: mov      x1, x24
+  0x14dcb8: mov      x2, x25
+  0x14dcbc: add      x21, x26, x21, lsl #4
+  0x14dcc0: str      w0, [x8, #8]
+  0x14dcc4: mov      x0, x26
+  0x14dcc8: add      x20, x8, #0x10
+  0x14dccc: str      x23, [x8]
+  0x14dcd0: bl       #0x1c2e30  ; -> memcpy
+  0x14dcd4: str      x26, [x19]
+  0x14dcd8: str      x21, [x19, #0x10]
+  0x14dcdc: cbz      x24, #0x14db84
+  0x14dce0: mov      x0, x24
+  0x14dce4: bl       #0x1c29f0  ; -> _ZdlPv
+  0x14dce8: b        #0x14db84
+  0x14dcec: add      x0, sp, #0x48
+  0x14dcf0: bl       #0x1c2b70  ; -> _ZN6icomon13MStreamBufferD1Ev
+  0x14dcf4: ldr      x8, [sp, #8]
+  0x14dcf8: ldr      x8, [x8, #0x28]
+  0x14dcfc: ldur     x9, [x29, #-8]
+  0x14dd00: cmp      x8, x9
+  0x14dd04: b.ne     #0x14ddd4
+  0x14dd08: ldp      x20, x19, [sp, #0xe0]
+  0x14dd0c: ldp      x22, x21, [sp, #0xd0]
+  0x14dd10: ldp      x24, x23, [sp, #0xc0]
+  0x14dd14: ldp      x26, x25, [sp, #0xb0]
+  0x14dd18: ldp      x28, x27, [sp, #0xa0]
+  0x14dd1c: ldp      x29, x30, [sp, #0x90]
+  0x14dd20: add      sp, sp, #0xf0
+  0x14dd24: ret      
+  0x14dd28: ldr      x8, [sp, #8]
+  0x14dd2c: ldr      x8, [x8, #0x28]
+  0x14dd30: ldur     x9, [x29, #-8]
+  0x14dd34: cmp      x8, x9
+  0x14dd38: b.ne     #0x14ddd4
+  0x14dd3c: ldr      x0, [sp, #0x18]
+  0x14dd40: bl       #0xac3d4
+  0x14dd44: ldr      x8, [sp, #8]
+  0x14dd48: ldr      x8, [x8, #0x28]
+  0x14dd4c: ldur     x9, [x29, #-8]
+  0x14dd50: cmp      x8, x9
+  0x14dd54: b.ne     #0x14ddd4
+  0x14dd58: bl       #0x9cff8
+  0x14dd5c: mov      x20, x0
+  0x14dd60: b        #0x14dda0
+  0x14dd64: mov      x20, x0
+  0x14dd68: b        #0x14dda0
+  0x14dd6c: mov      x20, x0
+  0x14dd70: b        #0x14dda0
+  0x14dd74: b        #0x14dd8c
+  0x14dd78: mov      x20, x0
+  0x14dd7c: b        #0x14dda0
+  0x14dd80: b        #0x14dd8c
+  0x14dd84: b        #0x14dd8c
+  0x14dd88: b        #0x14dd8c
+  0x14dd8c: ldr      x19, [sp, #0x18]
+  0x14dd90: b        #0x14dd94
+  0x14dd94: mov      x20, x0
+  0x14dd98: add      x0, sp, #0x20
+  0x14dd9c: bl       #0x1c2b70  ; -> _ZN6icomon13MStreamBufferD1Ev
+  0x14dda0: add      x0, sp, #0x48
+  0x14dda4: bl       #0x1c2b70  ; -> _ZN6icomon13MStreamBufferD1Ev
+  0x14dda8: ldr      x0, [x19]
+  0x14ddac: cbz      x0, #0x14ddb8
+  0x14ddb0: str      x0, [x19, #8]
+  0x14ddb4: bl       #0x1c29f0  ; -> _ZdlPv
+  0x14ddb8: ldr      x8, [sp, #8]
+  0x14ddbc: ldr      x8, [x8, #0x28]
+  0x14ddc0: ldur     x9, [x29, #-8]
+  0x14ddc4: cmp      x8, x9
+  0x14ddc8: b.ne     #0x14ddd4
+  0x14ddcc: mov      x0, x20
+  0x14ddd0: bl       #0x1be96c
+  0x14ddd4: bl       #0x1c2a10  ; -> __stack_chk_fail
+
+=== libICBleProtocol.so :: _ZN6icomon8protocol21ICBleScaleNewProtocol4initEv @ 0x16d6ec (size=2460, shown=2460B) ===
+  0x16d6ec: sub      sp, sp, #0xa0
+  0x16d6f0: stp      x29, x30, [sp, #0x40]
+  0x16d6f4: str      x27, [sp, #0x50]
+  0x16d6f8: stp      x26, x25, [sp, #0x60]
+  0x16d6fc: stp      x24, x23, [sp, #0x70]
+  0x16d700: stp      x22, x21, [sp, #0x80]
+  0x16d704: stp      x20, x19, [sp, #0x90]
+  0x16d708: add      x29, sp, #0x40
+  0x16d70c: mrs      x21, tpidr_el0
+  0x16d710: mov      x22, x0
+  0x16d714: mov      x19, x0
+  0x16d718: ldr      x8, [x21, #0x28]
+  0x16d71c: stur     x8, [x29, #-8]
+  0x16d720: ldr      x8, [x22, #0x10]!
+  0x16d724: mov      x23, x22
+  0x16d728: mov      x20, x22
+  0x16d72c: cbnz     x8, #0x16d740
+  0x16d730: b        #0x16d764
+  0x16d734: ldr      x8, [x20]
+  0x16d738: mov      x23, x20
+  0x16d73c: cbz      x8, #0x16d764
+  0x16d740: mov      x20, x8
+  0x16d744: ldr      w8, [x8, #0x20]
+  0x16d748: cmp      w8, #0xa6
+  0x16d74c: b.hs     #0x16d734
+  0x16d750: cmp      w8, #0xa5
+  0x16d754: b.eq     #0x16d7b8
+  0x16d758: ldr      x8, [x20, #8]
+  0x16d75c: cbnz     x8, #0x16d740
+  0x16d760: add      x23, x20, #8
+  0x16d764: mov      w0, #0x60
+  0x16d768: mov      x24, x20
+  0x16d76c: bl       #0x1c2850  ; -> _Znwm
+  0x16d770: mov      w8, #0xa5
+  0x16d774: str      xzr, [x0, #0x50]
+  0x16d778: mov      x20, x0
+  0x16d77c: str      w8, [x0, #0x20]
+  0x16d780: mov      x1, x0
+  0x16d784: stp      xzr, xzr, [x0]
+  0x16d788: str      x24, [x0, #0x10]
+  0x16d78c: str      x0, [x23]
+  0x16d790: ldr      x8, [x19, #8]
+  0x16d794: ldr      x8, [x8]
+  0x16d798: cbz      x8, #0x16d7a4
+  0x16d79c: str      x8, [x19, #8]
+  0x16d7a0: ldr      x1, [x23]
+  0x16d7a4: ldr      x0, [x19, #0x10]
+  0x16d7a8: bl       #0x9d470
+  0x16d7ac: ldr      x8, [x19, #0x18]
+  0x16d7b0: add      x8, x8, #1
+  0x16d7b4: str      x8, [x19, #0x18]
+  0x16d7b8: adrp     x24, #0x1ce000
+  0x16d7bc: adrp     x23, #0x1ce000
+  0x16d7c0: mov      x25, sp
+  0x16d7c4: ldr      x24, [x24, #0xdc0]  ; GOT[0x1cedc0] -> _ZN6icomon8protocol21ICBleScaleNewProtocol16decodeWeightDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x16d7c8: ldr      x23, [x23, #0xdc8]  ; GOT[0x1cedc8] -> _ZTVNSt6__ndk110__function6__funcINS_6__bindIMN6icomon8protocol21ICBleScaleNewProtocolEFNS_6vectorINS3_7ICValueENS_9allocatorIS7_EEEEPhjRNS_3mapINS_12basic_stringIcNS_11char_traitsIcEENS8_IcEEEES7_NS_4lessISH_EENS8_INS_4pairIKSH_S7_EEEEEEjEJPS5_RKNS_12placeholders4__phILi1EEERKNSU_ILi2EEERKNSU_ILi3EEERKNSU_ILi4EEEEEENS8_IS17_EEFSA_SB_jSP_jEEE
+  0x16d7cc: mov      x0, sp
+  0x16d7d0: add      x1, x20, #0x30
+  0x16d7d4: stp      xzr, x19, [sp, #0x10]
+  0x16d7d8: add      x8, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x16d7dc: str      x25, [sp, #0x20]
+  0x16d7e0: stp      x8, x24, [sp]
+  0x16d7e4: bl       #0xa72f4
+  0x16d7e8: ldr      x0, [sp, #0x20]
+  0x16d7ec: cmp      x0, x25
+  0x16d7f0: b.eq     #0x16d800
+  0x16d7f4: cbz      x0, #0x16d814
+  0x16d7f8: mov      w8, #0x28
+  0x16d7fc: b        #0x16d808
+  0x16d800: mov      w8, #0x20
+  0x16d804: mov      x0, sp
+  0x16d808: ldr      x9, [x0]
+  0x16d80c: ldr      x8, [x9, x8]
+  0x16d810: blr      x8
+  0x16d814: ldr      x8, [x22]
+  0x16d818: mov      x25, x22
+  0x16d81c: mov      x20, x22
+  0x16d820: cbnz     x8, #0x16d834
+  0x16d824: b        #0x16d858
+  0x16d828: ldr      x8, [x20]
+  0x16d82c: mov      x25, x20
+  0x16d830: cbz      x8, #0x16d858
+  0x16d834: mov      x20, x8
+  0x16d838: ldr      w8, [x8, #0x20]  ; GOT[0x1ce030] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol22encodeGetBaseAddr_0x05ERNS_7ICValueEj
+  0x16d83c: cmp      w8, #0xa7
+  0x16d840: b.hs     #0x16d828
+  0x16d844: cmp      w8, #0xa6
+  0x16d848: b.eq     #0x16d8ac
+  0x16d84c: ldr      x8, [x20, #8]
+  0x16d850: cbnz     x8, #0x16d834
+  0x16d854: add      x25, x20, #8
+  0x16d858: mov      w0, #0x60
+  0x16d85c: mov      x26, x20
+  0x16d860: bl       #0x1c2850  ; -> _Znwm
+  0x16d864: mov      w8, #0xa6
+  0x16d868: str      xzr, [x0, #0x50]
+  0x16d86c: mov      x20, x0
+  0x16d870: str      w8, [x0, #0x20]
+  0x16d874: mov      x1, x0
+  0x16d878: stp      xzr, xzr, [x0]
+  0x16d87c: str      x26, [x0, #0x10]
+  0x16d880: str      x0, [x25]
+  0x16d884: ldr      x8, [x19, #8]
+  0x16d888: ldr      x8, [x8]  ; GOT[0x1ce010] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x16d88c: cbz      x8, #0x16d898
+  0x16d890: str      x8, [x19, #8]
+  0x16d894: ldr      x1, [x25]
+  0x16d898: ldr      x0, [x19, #0x10]
+  0x16d89c: bl       #0x9d470
+  0x16d8a0: ldr      x8, [x19, #0x18]
+  0x16d8a4: add      x8, x8, #1  ; @0x1ce011
+  0x16d8a8: str      x8, [x19, #0x18]
+  0x16d8ac: adrp     x8, #0x1ce000
+  0x16d8b0: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x16d8b4: mov      x25, sp
+  0x16d8b8: ldr      x8, [x8, #0xdd0]  ; GOT[0x1cedd0] -> _ZN6icomon8protocol21ICBleScaleNewProtocol13decodeAdcDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x16d8bc: mov      x0, sp
+  0x16d8c0: add      x1, x20, #0x30
+  0x16d8c4: stp      xzr, x19, [sp, #0x10]
+  0x16d8c8: stp      x9, x8, [sp]
+  0x16d8cc: str      x25, [sp, #0x20]
+  0x16d8d0: bl       #0xa72f4
+  0x16d8d4: ldr      x0, [sp, #0x20]
+  0x16d8d8: cmp      x0, x25
+  0x16d8dc: b.eq     #0x16d8ec
+  0x16d8e0: cbz      x0, #0x16d900
+  0x16d8e4: mov      w8, #0x28
+  0x16d8e8: b        #0x16d8f4
+  0x16d8ec: mov      w8, #0x20
+  0x16d8f0: mov      x0, sp
+  0x16d8f4: ldr      x9, [x0]
+  0x16d8f8: ldr      x8, [x9, x8]
+  0x16d8fc: blr      x8
+  0x16d900: ldr      x8, [x22]
+  0x16d904: mov      x25, x22
+  0x16d908: mov      x20, x22
+  0x16d90c: cbnz     x8, #0x16d920
+  0x16d910: b        #0x16d944
+  0x16d914: ldr      x8, [x20]
+  0x16d918: mov      x25, x20
+  0x16d91c: cbz      x8, #0x16d944
+  0x16d920: mov      x20, x8
+  0x16d924: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x16d928: cmp      w8, #0xa8
+  0x16d92c: b.hs     #0x16d914
+  0x16d930: cmp      w8, #0xa7
+  0x16d934: b.eq     #0x16d998
+  0x16d938: ldr      x8, [x20, #8]
+  0x16d93c: cbnz     x8, #0x16d920
+  0x16d940: add      x25, x20, #8
+  0x16d944: mov      w0, #0x60
+  0x16d948: mov      x26, x20
+  0x16d94c: bl       #0x1c2850  ; -> _Znwm
+  0x16d950: mov      w8, #0xa7
+  0x16d954: str      xzr, [x0, #0x50]
+  0x16d958: mov      x20, x0
+  0x16d95c: str      w8, [x0, #0x20]
+  0x16d960: mov      x1, x0
+  0x16d964: stp      xzr, xzr, [x0]
+  0x16d968: str      x26, [x0, #0x10]
+  0x16d96c: str      x0, [x25]
+  0x16d970: ldr      x8, [x19, #8]
+  0x16d974: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x16d978: cbz      x8, #0x16d984
+  0x16d97c: str      x8, [x19, #8]
+  0x16d980: ldr      x1, [x25]
+  0x16d984: ldr      x0, [x19, #0x10]
+  0x16d988: bl       #0x9d470
+  0x16d98c: ldr      x8, [x19, #0x18]
+  0x16d990: add      x8, x8, #1  ; @0x1ce001
+  0x16d994: str      x8, [x19, #0x18]
+  0x16d998: adrp     x8, #0x1ce000
+  0x16d99c: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x16d9a0: mov      x25, sp
+  0x16d9a4: ldr      x8, [x8, #0xdd8]  ; GOT[0x1cedd8] -> _ZN6icomon8protocol21ICBleScaleNewProtocol15decodeOtherDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x16d9a8: mov      x0, sp
+  0x16d9ac: add      x1, x20, #0x30
+  0x16d9b0: stp      xzr, x19, [sp, #0x10]
+  0x16d9b4: stp      x9, x8, [sp]
+  0x16d9b8: str      x25, [sp, #0x20]
+  0x16d9bc: bl       #0xa72f4
+  0x16d9c0: ldr      x0, [sp, #0x20]
+  0x16d9c4: cmp      x0, x25
+  0x16d9c8: b.eq     #0x16d9d8
+  0x16d9cc: cbz      x0, #0x16d9ec
+  0x16d9d0: mov      w8, #0x28
+  0x16d9d4: b        #0x16d9e0
+  0x16d9d8: mov      w8, #0x20
+  0x16d9dc: mov      x0, sp
+  0x16d9e0: ldr      x9, [x0]
+  0x16d9e4: ldr      x8, [x9, x8]
+  0x16d9e8: blr      x8
+  0x16d9ec: ldr      x8, [x22]
+  0x16d9f0: mov      x25, x22
+  0x16d9f4: mov      x20, x22
+  0x16d9f8: cbnz     x8, #0x16da0c
+  0x16d9fc: b        #0x16da30
+  0x16da00: ldr      x8, [x20]
+  0x16da04: mov      x25, x20
+  0x16da08: cbz      x8, #0x16da30
+  0x16da0c: mov      x20, x8
+  0x16da10: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x16da14: cmp      w8, #0xa1
+  0x16da18: b.hs     #0x16da00
+  0x16da1c: cmp      w8, #0xa0
+  0x16da20: b.eq     #0x16da84
+  0x16da24: ldr      x8, [x20, #8]
+  0x16da28: cbnz     x8, #0x16da0c
+  0x16da2c: add      x25, x20, #8
+  0x16da30: mov      w0, #0x60
+  0x16da34: mov      x26, x20
+  0x16da38: bl       #0x1c2850  ; -> _Znwm
+  0x16da3c: mov      w8, #0xa0
+  0x16da40: str      xzr, [x0, #0x50]
+  0x16da44: mov      x20, x0
+  0x16da48: str      w8, [x0, #0x20]
+  0x16da4c: mov      x1, x0
+  0x16da50: stp      xzr, xzr, [x0]
+  0x16da54: str      x26, [x0, #0x10]
+  0x16da58: str      x0, [x25]
+  0x16da5c: ldr      x8, [x19, #8]
+  0x16da60: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x16da64: cbz      x8, #0x16da70
+  0x16da68: str      x8, [x19, #8]
+  0x16da6c: ldr      x1, [x25]
+  0x16da70: ldr      x0, [x19, #0x10]
+  0x16da74: bl       #0x9d470
+  0x16da78: ldr      x8, [x19, #0x18]
+  0x16da7c: add      x8, x8, #1  ; @0x1ce001
+  0x16da80: str      x8, [x19, #0x18]
+  0x16da84: adrp     x25, #0x1ce000
+  0x16da88: add      x8, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x16da8c: mov      x26, sp
+  0x16da90: ldr      x25, [x25, #0xde0]  ; GOT[0x1cede0] -> _ZN6icomon8protocol21ICBleScaleNewProtocol15decodeCoordDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x16da94: mov      x0, sp
+  0x16da98: add      x1, x20, #0x30
+  0x16da9c: stp      xzr, x19, [sp, #0x10]
+  0x16daa0: stp      x8, x25, [sp]
+  0x16daa4: str      x26, [sp, #0x20]
+  0x16daa8: bl       #0xa72f4
+  0x16daac: ldr      x0, [sp, #0x20]
+  0x16dab0: cmp      x0, x26
+  0x16dab4: b.eq     #0x16dac4
+  0x16dab8: cbz      x0, #0x16dad8
+  0x16dabc: mov      w8, #0x28
+  0x16dac0: b        #0x16dacc
+  0x16dac4: mov      w8, #0x20
+  0x16dac8: mov      x0, sp
+  0x16dacc: ldr      x9, [x0]
+  0x16dad0: ldr      x8, [x9, x8]
+  0x16dad4: blr      x8
+  0x16dad8: ldr      x8, [x22]
+  0x16dadc: mov      x26, x22
+  0x16dae0: mov      x20, x22
+  0x16dae4: cbnz     x8, #0x16daf8
+  0x16dae8: b        #0x16db1c
+  0x16daec: ldr      x8, [x20]
+  0x16daf0: mov      x26, x20
+  0x16daf4: cbz      x8, #0x16db1c
+  0x16daf8: mov      x20, x8
+  0x16dafc: ldr      w8, [x8, #0x20]  ; GOT[0x1ce030] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol22encodeGetBaseAddr_0x05ERNS_7ICValueEj
+  0x16db00: cmp      w8, #0xa5
+  0x16db04: b.hs     #0x16daec
+  0x16db08: cmp      w8, #0xa4
+  0x16db0c: b.eq     #0x16db70
+  0x16db10: ldr      x8, [x20, #8]
+  0x16db14: cbnz     x8, #0x16daf8
+  0x16db18: add      x26, x20, #8
+  0x16db1c: mov      w0, #0x60
+  0x16db20: mov      x27, x20
+  0x16db24: bl       #0x1c2850  ; -> _Znwm
+  0x16db28: mov      w8, #0xa4
+  0x16db2c: str      xzr, [x0, #0x50]
+  0x16db30: mov      x20, x0
+  0x16db34: str      w8, [x0, #0x20]
+  0x16db38: mov      x1, x0
+  0x16db3c: stp      xzr, xzr, [x0]
+  0x16db40: str      x27, [x0, #0x10]
+  0x16db44: str      x0, [x26]
+  0x16db48: ldr      x8, [x19, #8]
+  0x16db4c: ldr      x8, [x8]  ; GOT[0x1ce010] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x16db50: cbz      x8, #0x16db5c
+  0x16db54: str      x8, [x19, #8]
+  0x16db58: ldr      x1, [x26]
+  0x16db5c: ldr      x0, [x19, #0x10]
+  0x16db60: bl       #0x9d470
+  0x16db64: ldr      x8, [x19, #0x18]
+  0x16db68: add      x8, x8, #1  ; @0x1ce011
+  0x16db6c: str      x8, [x19, #0x18]
+  0x16db70: add      x8, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x16db74: mov      x0, sp
+  0x16db78: add      x1, x20, #0x30
+  0x16db7c: stp      x8, x25, [sp]
+  0x16db80: mov      x25, sp
+  0x16db84: stp      xzr, x19, [sp, #0x10]
+  0x16db88: str      x25, [sp, #0x20]
+  0x16db8c: bl       #0xa72f4
+  0x16db90: ldr      x0, [sp, #0x20]
+  0x16db94: cmp      x0, x25
+  0x16db98: b.eq     #0x16dba8
+  0x16db9c: cbz      x0, #0x16dbbc
+  0x16dba0: mov      w8, #0x28
+  0x16dba4: b        #0x16dbb0
+  0x16dba8: mov      w8, #0x20
+  0x16dbac: mov      x0, sp
+  0x16dbb0: ldr      x9, [x0]
+  0x16dbb4: ldr      x8, [x9, x8]
+  0x16dbb8: blr      x8
+  0x16dbbc: ldr      x8, [x22]
+  0x16dbc0: mov      x25, x22
+  0x16dbc4: mov      x20, x22
+  0x16dbc8: cbnz     x8, #0x16dbdc
+  0x16dbcc: b        #0x16dc00
+  0x16dbd0: ldr      x8, [x20]
+  0x16dbd4: mov      x25, x20
+  0x16dbd8: cbz      x8, #0x16dc00
+  0x16dbdc: mov      x20, x8
+  0x16dbe0: ldr      w8, [x8, #0x20]  ; GOT[0x1ce030] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol22encodeGetBaseAddr_0x05ERNS_7ICValueEj
+  0x16dbe4: cmp      w8, #0xae
+  0x16dbe8: b.hs     #0x16dbd0
+  0x16dbec: cmp      w8, #0xad
+  0x16dbf0: b.eq     #0x16dc54
+  0x16dbf4: ldr      x8, [x20, #8]
+  0x16dbf8: cbnz     x8, #0x16dbdc
+  0x16dbfc: add      x25, x20, #8
+  0x16dc00: mov      w0, #0x60
+  0x16dc04: mov      x26, x20
+  0x16dc08: bl       #0x1c2850  ; -> _Znwm
+  0x16dc0c: mov      w8, #0xad
+  0x16dc10: str      xzr, [x0, #0x50]
+  0x16dc14: mov      x20, x0
+  0x16dc18: str      w8, [x0, #0x20]
+  0x16dc1c: mov      x1, x0
+  0x16dc20: stp      xzr, xzr, [x0]
+  0x16dc24: str      x26, [x0, #0x10]
+  0x16dc28: str      x0, [x25]
+  0x16dc2c: ldr      x8, [x19, #8]
+  0x16dc30: ldr      x8, [x8]  ; GOT[0x1ce010] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x16dc34: cbz      x8, #0x16dc40
+  0x16dc38: str      x8, [x19, #8]
+  0x16dc3c: ldr      x1, [x25]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x16dc40: ldr      x0, [x19, #0x10]
+  0x16dc44: bl       #0x9d470
+  0x16dc48: ldr      x8, [x19, #0x18]
+  0x16dc4c: add      x8, x8, #1  ; @0x1ce011
+  0x16dc50: str      x8, [x19, #0x18]
+  0x16dc54: add      x8, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x16dc58: mov      x0, sp
+  0x16dc5c: add      x1, x20, #0x30
+  0x16dc60: stp      x8, x24, [sp]
+  0x16dc64: mov      x24, sp
+  0x16dc68: stp      xzr, x19, [sp, #0x10]
+  0x16dc6c: str      x24, [sp, #0x20]
+  0x16dc70: bl       #0xa72f4
+  0x16dc74: ldr      x0, [sp, #0x20]
+  0x16dc78: cmp      x0, x24
+  0x16dc7c: b.eq     #0x16dc8c
+  0x16dc80: cbz      x0, #0x16dca0
+  0x16dc84: mov      w8, #0x28
+  0x16dc88: b        #0x16dc94
+  0x16dc8c: mov      w8, #0x20
+  0x16dc90: mov      x0, sp
+  0x16dc94: ldr      x9, [x0]
+  0x16dc98: ldr      x8, [x9, x8]
+  0x16dc9c: blr      x8
+  0x16dca0: ldr      x8, [x22]
+  0x16dca4: mov      x24, x22
+  0x16dca8: mov      x20, x22
+  0x16dcac: cbnz     x8, #0x16dcc0
+  0x16dcb0: b        #0x16dce4
+  0x16dcb4: ldr      x8, [x20]
+  0x16dcb8: mov      x24, x20
+  0x16dcbc: cbz      x8, #0x16dce4
+  0x16dcc0: mov      x20, x8
+  0x16dcc4: ldr      w8, [x8, #0x20]  ; GOT[0x1ce030] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol22encodeGetBaseAddr_0x05ERNS_7ICValueEj
+  0x16dcc8: cmp      w8, #0xaa
+  0x16dccc: b.hs     #0x16dcb4
+  0x16dcd0: cmp      w8, #0xa9
+  0x16dcd4: b.eq     #0x16dd38
+  0x16dcd8: ldr      x8, [x20, #8]
+  0x16dcdc: cbnz     x8, #0x16dcc0
+  0x16dce0: add      x24, x20, #8
+  0x16dce4: mov      w0, #0x60
+  0x16dce8: mov      x25, x20
+  0x16dcec: bl       #0x1c2850  ; -> _Znwm
+  0x16dcf0: mov      w8, #0xa9
+  0x16dcf4: str      xzr, [x0, #0x50]
+  0x16dcf8: mov      x20, x0
+  0x16dcfc: str      w8, [x0, #0x20]
+  0x16dd00: mov      x1, x0
+  0x16dd04: stp      xzr, xzr, [x0]
+  0x16dd08: str      x25, [x0, #0x10]
+  0x16dd0c: str      x0, [x24]
+  0x16dd10: ldr      x8, [x19, #8]
+  0x16dd14: ldr      x8, [x8]  ; GOT[0x1ce010] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x16dd18: cbz      x8, #0x16dd24
+  0x16dd1c: str      x8, [x19, #8]
+  0x16dd20: ldr      x1, [x24]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x16dd24: ldr      x0, [x19, #0x10]
+  0x16dd28: bl       #0x9d470
+  0x16dd2c: ldr      x8, [x19, #0x18]
+  0x16dd30: add      x8, x8, #1  ; @0x1ce011
+  0x16dd34: str      x8, [x19, #0x18]
+  0x16dd38: adrp     x8, #0x1ce000
+  0x16dd3c: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x16dd40: mov      x24, sp
+  0x16dd44: ldr      x8, [x8, #0xde8]  ; GOT[0x1cede8] -> _ZN6icomon8protocol21ICBleScaleNewProtocol21decodeTemperatureDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x16dd48: mov      x0, sp
+  0x16dd4c: add      x1, x20, #0x30
+  0x16dd50: stp      xzr, x19, [sp, #0x10]
+  0x16dd54: stp      x9, x8, [sp]
+  0x16dd58: str      x24, [sp, #0x20]
+  0x16dd5c: bl       #0xa72f4
+  0x16dd60: ldr      x0, [sp, #0x20]
+  0x16dd64: cmp      x0, x24
+  0x16dd68: b.eq     #0x16dd78
+  0x16dd6c: cbz      x0, #0x16dd8c
+  0x16dd70: mov      w8, #0x28
+  0x16dd74: b        #0x16dd80
+  0x16dd78: mov      w8, #0x20
+  0x16dd7c: mov      x0, sp
+  0x16dd80: ldr      x9, [x0]
+  0x16dd84: ldr      x8, [x9, x8]
+  0x16dd88: blr      x8
+  0x16dd8c: ldr      x8, [x22]
+  0x16dd90: mov      x20, x22
+  0x16dd94: cbnz     x8, #0x16dda8
+  0x16dd98: b        #0x16ddcc
+  0x16dd9c: ldr      x8, [x20]
+  0x16dda0: mov      x22, x20
+  0x16dda4: cbz      x8, #0x16ddcc
+  0x16dda8: mov      x20, x8
+  0x16ddac: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x16ddb0: cmp      w8, #0xa9
+  0x16ddb4: b.hs     #0x16dd9c
+  0x16ddb8: cmp      w8, #0xa8
+  0x16ddbc: b.eq     #0x16de20
+  0x16ddc0: ldr      x8, [x20, #8]
+  0x16ddc4: cbnz     x8, #0x16dda8
+  0x16ddc8: add      x22, x20, #8
+  0x16ddcc: mov      w0, #0x60
+  0x16ddd0: mov      x24, x20
+  0x16ddd4: bl       #0x1c2850  ; -> _Znwm
+  0x16ddd8: mov      w8, #0xa8
+  0x16dddc: str      xzr, [x0, #0x50]
+  0x16dde0: mov      x20, x0
+  0x16dde4: str      w8, [x0, #0x20]
+  0x16dde8: mov      x1, x0
+  0x16ddec: stp      xzr, xzr, [x0]
+  0x16ddf0: str      x24, [x0, #0x10]
+  0x16ddf4: str      x0, [x22]
+  0x16ddf8: ldr      x8, [x19, #8]
+  0x16ddfc: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x16de00: cbz      x8, #0x16de0c
+  0x16de04: str      x8, [x19, #8]
+  0x16de08: ldr      x1, [x22]
+  0x16de0c: ldr      x0, [x19, #0x10]
+  0x16de10: bl       #0x9d470
+  0x16de14: ldr      x8, [x19, #0x18]
+  0x16de18: add      x8, x8, #1  ; @0x1ce001
+  0x16de1c: str      x8, [x19, #0x18]
+  0x16de20: adrp     x8, #0x1ce000
+  0x16de24: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x16de28: mov      x22, sp
+  0x16de2c: ldr      x8, [x8, #0xdf0]  ; GOT[0x1cedf0] -> _ZN6icomon8protocol21ICBleScaleNewProtocol20decodeNewHistoryDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x16de30: mov      x0, sp
+  0x16de34: add      x1, x20, #0x30
+  0x16de38: stp      xzr, x19, [sp, #0x10]
+  0x16de3c: stp      x9, x8, [sp]
+  0x16de40: str      x22, [sp, #0x20]
+  0x16de44: bl       #0xa72f4
+  0x16de48: ldr      x0, [sp, #0x20]
+  0x16de4c: cmp      x0, x22
+  0x16de50: b.eq     #0x16de60
+  0x16de54: cbz      x0, #0x16de74
+  0x16de58: mov      w8, #0x28
+  0x16de5c: b        #0x16de68
+  0x16de60: mov      w8, #0x20
+  0x16de64: mov      x0, sp
+  0x16de68: ldr      x9, [x0]
+  0x16de6c: ldr      x8, [x9, x8]
+  0x16de70: blr      x8
+  0x16de74: mov      x22, x19
+  0x16de78: ldr      x8, [x22, #0x28]!
+  0x16de7c: mov      x23, x22
+  0x16de80: mov      x20, x22
+  0x16de84: cbnz     x8, #0x16de98
+  0x16de88: b        #0x16debc
+  0x16de8c: ldr      x8, [x20]
+  0x16de90: mov      x23, x20
+  0x16de94: cbz      x8, #0x16debc
+  0x16de98: mov      x20, x8
+  0x16de9c: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x16dea0: cmp      w8, #5
+  0x16dea4: b.hs     #0x16de8c
+  0x16dea8: cmp      w8, #4
+  0x16deac: b.eq     #0x16df10
+  0x16deb0: ldr      x8, [x20, #8]
+  0x16deb4: cbnz     x8, #0x16de98
+  0x16deb8: add      x23, x20, #8
+  0x16debc: mov      w0, #0x60
+  0x16dec0: mov      x24, x20
+  0x16dec4: bl       #0x1c2850  ; -> _Znwm
+  0x16dec8: mov      w8, #4
+  0x16decc: str      xzr, [x0, #0x50]
+  0x16ded0: mov      x20, x0
+  0x16ded4: str      w8, [x0, #0x20]
+  0x16ded8: mov      x1, x0
+  0x16dedc: stp      xzr, xzr, [x0]
+  0x16dee0: str      x24, [x0, #0x10]
+  0x16dee4: str      x0, [x23]
+  0x16dee8: ldr      x8, [x19, #0x20]
+  0x16deec: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x16def0: cbz      x8, #0x16defc
+  0x16def4: str      x8, [x19, #0x20]
+  0x16def8: ldr      x1, [x23]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x16defc: ldr      x0, [x19, #0x28]
+  0x16df00: bl       #0x9d470
+  0x16df04: ldr      x8, [x19, #0x30]
+  0x16df08: add      x8, x8, #1  ; @0x1ce001
+  0x16df0c: str      x8, [x19, #0x30]
+  0x16df10: adrp     x8, #0x1ce000
+  0x16df14: adrp     x23, #0x1ce000
+  0x16df18: mov      x24, sp
+  0x16df1c: ldr      x8, [x8, #0xdf8]  ; GOT[0x1cedf8] -> _ZN6icomon8protocol21ICBleScaleNewProtocol14encodeUnitDataERNS_7ICValueEj
+  0x16df20: ldr      x23, [x23, #0xe00]  ; GOT[0x1cee00] -> _ZTVNSt6__ndk110__function6__funcINS_6__bindIMN6icomon8protocol21ICBleScaleNewProtocolEFNS_6vectorINS4_19_ICDataParserResultENS_9allocatorIS7_EEEERNS3_7ICValueEjEJPS5_RKNS_12placeholders4__phILi1EEERKNSH_ILi2EEEEEENS8_ISO_EEFSA_SC_jEEE
+  0x16df24: mov      x0, sp
+  0x16df28: add      x1, x20, #0x30
+  0x16df2c: stp      xzr, x19, [sp, #0x10]
+  0x16df30: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x16df34: str      x24, [sp, #0x20]
+  0x16df38: stp      x9, x8, [sp]
+  0x16df3c: bl       #0xa751c
+  0x16df40: ldr      x0, [sp, #0x20]
+  0x16df44: cmp      x0, x24
+  0x16df48: b.eq     #0x16df58
+  0x16df4c: cbz      x0, #0x16df6c
+  0x16df50: mov      w8, #0x28
+  0x16df54: b        #0x16df60
+  0x16df58: mov      w8, #0x20
+  0x16df5c: mov      x0, sp
+  0x16df60: ldr      x9, [x0]
+  0x16df64: ldr      x8, [x9, x8]
+  0x16df68: blr      x8
+  0x16df6c: ldr      x8, [x22]
+  0x16df70: mov      x20, x22
+  0x16df74: cbnz     x8, #0x16df88
+  0x16df78: b        #0x16dfac
+  0x16df7c: ldr      x8, [x20]
+  0x16df80: mov      x22, x20
+  0x16df84: cbz      x8, #0x16dfac
+  0x16df88: mov      x20, x8
+  0x16df8c: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x16df90: cmp      w8, #7
+  0x16df94: b.hs     #0x16df7c
+  0x16df98: cmp      w8, #6
+  0x16df9c: b.eq     #0x16e000
+  0x16dfa0: ldr      x8, [x20, #8]
+  0x16dfa4: cbnz     x8, #0x16df88
+  0x16dfa8: add      x22, x20, #8
+  0x16dfac: mov      w0, #0x60
+  0x16dfb0: mov      x24, x20
+  0x16dfb4: bl       #0x1c2850  ; -> _Znwm
+  0x16dfb8: mov      w8, #6
+  0x16dfbc: str      xzr, [x0, #0x50]
+  0x16dfc0: mov      x20, x0
+  0x16dfc4: str      w8, [x0, #0x20]
+  0x16dfc8: mov      x1, x0
+  0x16dfcc: stp      xzr, xzr, [x0]
+  0x16dfd0: str      x24, [x0, #0x10]
+  0x16dfd4: str      x0, [x22]
+  0x16dfd8: ldr      x8, [x19, #0x20]
+  0x16dfdc: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x16dfe0: cbz      x8, #0x16dfec
+  0x16dfe4: str      x8, [x19, #0x20]
+  0x16dfe8: ldr      x1, [x22]
+  0x16dfec: ldr      x0, [x19, #0x28]
+  0x16dff0: bl       #0x9d470
+  0x16dff4: ldr      x8, [x19, #0x30]
+  0x16dff8: add      x8, x8, #1  ; @0x1ce001
+  0x16dffc: str      x8, [x19, #0x30]
+  0x16e000: adrp     x8, #0x1ce000
+  0x16e004: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x16e008: mov      x0, sp
+  0x16e00c: ldr      x8, [x8, #0xe08]  ; GOT[0x1cee08] -> _ZN6icomon8protocol21ICBleScaleNewProtocol18encodePushTimeDataERNS_7ICValueEj
+  0x16e010: stp      xzr, x19, [sp, #0x10]
+  0x16e014: mov      x19, sp
+  0x16e018: add      x1, x20, #0x30
+  0x16e01c: str      x19, [sp, #0x20]
+  0x16e020: stp      x9, x8, [sp]
+  0x16e024: bl       #0xa751c
+  0x16e028: ldr      x0, [sp, #0x20]
+  0x16e02c: cmp      x0, x19
+  0x16e030: b.eq     #0x16e040
+  0x16e034: cbz      x0, #0x16e054
+  0x16e038: mov      w8, #0x28
+  0x16e03c: b        #0x16e048
+  0x16e040: mov      w8, #0x20
+  0x16e044: mov      x0, sp
+  0x16e048: ldr      x9, [x0]
+  0x16e04c: ldr      x8, [x9, x8]
+  0x16e050: blr      x8
+  0x16e054: ldr      x8, [x21, #0x28]
+  0x16e058: ldur     x9, [x29, #-8]
+  0x16e05c: cmp      x8, x9
+  0x16e060: b.ne     #0x16e084
+  0x16e064: ldp      x20, x19, [sp, #0x90]
+  0x16e068: ldr      x27, [sp, #0x50]
+  0x16e06c: ldp      x22, x21, [sp, #0x80]
+  0x16e070: ldp      x24, x23, [sp, #0x70]
+  0x16e074: ldp      x26, x25, [sp, #0x60]
+  0x16e078: ldp      x29, x30, [sp, #0x40]
+  0x16e07c: add      sp, sp, #0xa0
+  0x16e080: ret      
+  0x16e084: bl       #0x1c2a10  ; -> __stack_chk_fail
+
+=== libICBleProtocol.so :: _ZN6icomon8protocol21ICBleScaleNewProtocol9splitDataEPcj @ 0x173a6c (size=308, shown=308B) ===
+  0x173a6c: sub      sp, sp, #0x60
+  0x173a70: stp      x29, x30, [sp, #0x30]
+  0x173a74: stp      x22, x21, [sp, #0x40]
+  0x173a78: stp      x20, x19, [sp, #0x50]
+  0x173a7c: add      x29, sp, #0x30
+  0x173a80: mrs      x22, tpidr_el0
+  0x173a84: mov      x19, x8
+  0x173a88: mov      w21, w1
+  0x173a8c: ldr      x8, [x22, #0x28]
+  0x173a90: mov      x20, x0
+  0x173a94: mov      x0, sp
+  0x173a98: mov      w1, #0x12c
+  0x173a9c: stur     x8, [x29, #-8]
+  0x173aa0: stp      xzr, xzr, [x19]
+  0x173aa4: str      xzr, [x19, #0x10]
+  0x173aa8: bl       #0x1c3130  ; -> _ZN6icomon13MStreamBufferC1Ej
+  0x173aac: mov      x0, sp
+  0x173ab0: mov      x1, x20
+  0x173ab4: mov      w2, w21
+  0x173ab8: bl       #0x1c30c0  ; -> _ZN6icomon13MStreamBuffer5WriteEPKcj
+  0x173abc: ldur     s0, [x20, #2]
+  0x173ac0: ldrb     w8, [x20, #6]
+  0x173ac4: ldrb     w9, [x20, #7]
+  0x173ac8: ushll    v0.8h, v0.8b, #0
+  0x173acc: addv     h0, v0.4h
+  0x173ad0: fmov     w10, s0
+  0x173ad4: add      w8, w10, w8
+  0x173ad8: mov      x0, sp
+  0x173adc: add      w1, w8, w9
+  0x173ae0: bl       #0x1c3070  ; -> _ZN6icomon13MStreamBuffer9WriteByteEh
+  0x173ae4: mov      x0, sp
+  0x173ae8: bl       #0x1c2a60  ; -> _ZN6icomon13MStreamBuffer6RewindEv
+  0x173aec: mov      x0, sp
+  0x173af0: mov      w1, #1
+  0x173af4: bl       #0x1c30f0  ; -> _ZN6icomon13MStreamBuffer9GetBufferEb
+  0x173af8: mov      x20, x0
+  0x173afc: mov      x0, sp
+  0x173b00: bl       #0x1c3110  ; -> _ZN6icomon13MStreamBuffer7GetSizeEv
+  0x173b04: mov      w21, w0
+  0x173b08: mov      w0, #0x10
+  0x173b0c: bl       #0x1c2850  ; -> _Znwm
+  0x173b10: str      x20, [x0]
+  0x173b14: add      x8, x0, #0x10
+  0x173b18: str      w21, [x0, #8]
+  0x173b1c: str      x0, [x19]
+  0x173b20: mov      x0, sp
+  0x173b24: stp      x8, x8, [x19, #8]
+  0x173b28: bl       #0x1c2b70  ; -> _ZN6icomon13MStreamBufferD1Ev
+  0x173b2c: ldr      x8, [x22, #0x28]
+  0x173b30: ldur     x9, [x29, #-8]
+  0x173b34: cmp      x8, x9
+  0x173b38: b.ne     #0x173b9c
+  0x173b3c: ldp      x20, x19, [sp, #0x50]
+  0x173b40: ldp      x22, x21, [sp, #0x40]
+  0x173b44: ldp      x29, x30, [sp, #0x30]
+  0x173b48: add      sp, sp, #0x60
+  0x173b4c: ret      
+  0x173b50: b        #0x173b64
+  0x173b54: mov      x20, x0
+  0x173b58: mov      x21, xzr
+  0x173b5c: b        #0x173b6c
+  0x173b60: b        #0x173b64
+  0x173b64: ldr      x21, [x19]
+  0x173b68: mov      x20, x0
+  0x173b6c: mov      x0, sp
+  0x173b70: bl       #0x1c2b70  ; -> _ZN6icomon13MStreamBufferD1Ev
+  0x173b74: cbz      x21, #0x173b84
+  0x173b78: mov      x0, x21
+  0x173b7c: str      x21, [x19, #8]
+  0x173b80: bl       #0x1c29f0  ; -> _ZdlPv
+  0x173b84: ldr      x8, [x22, #0x28]
+  0x173b88: ldur     x9, [x29, #-8]
+  0x173b8c: cmp      x8, x9
+  0x173b90: b.ne     #0x173b9c
+  0x173b94: mov      x0, x20
+  0x173b98: bl       #0x1be96c
+  0x173b9c: bl       #0x1c2a10  ; -> __stack_chk_fail
+
+=== libICBleProtocol.so :: _ZN6icomon8protocol18ICBleScaleProtocol4initEv @ 0x174014 (size=6196, shown=6196B) ===
+  0x174014: sub      sp, sp, #0xa0
+  0x174018: stp      x29, x30, [sp, #0x40]
+  0x17401c: stp      x28, x27, [sp, #0x50]
+  0x174020: stp      x26, x25, [sp, #0x60]
+  0x174024: stp      x24, x23, [sp, #0x70]
+  0x174028: stp      x22, x21, [sp, #0x80]
+  0x17402c: stp      x20, x19, [sp, #0x90]
+  0x174030: add      x29, sp, #0x40
+  0x174034: mrs      x21, tpidr_el0
+  0x174038: mov      x22, x0
+  0x17403c: mov      x19, x0
+  0x174040: ldr      x8, [x21, #0x28]
+  0x174044: stur     x8, [x29, #-8]
+  0x174048: ldr      x8, [x22, #0x10]!
+  0x17404c: mov      x23, x22
+  0x174050: mov      x20, x22
+  0x174054: cbnz     x8, #0x174068
+  0x174058: b        #0x17408c
+  0x17405c: ldr      x8, [x20]
+  0x174060: mov      x23, x20
+  0x174064: cbz      x8, #0x17408c
+  0x174068: mov      x20, x8
+  0x17406c: ldr      w8, [x8, #0x20]
+  0x174070: cmp      w8, #0xcf
+  0x174074: b.hs     #0x17405c
+  0x174078: cmp      w8, #0xce
+  0x17407c: b.eq     #0x1740e0
+  0x174080: ldr      x8, [x20, #8]
+  0x174084: cbnz     x8, #0x174068
+  0x174088: add      x23, x20, #8
+  0x17408c: mov      w0, #0x60
+  0x174090: mov      x24, x20
+  0x174094: bl       #0x1c2850  ; -> _Znwm
+  0x174098: mov      w8, #0xce
+  0x17409c: str      xzr, [x0, #0x50]
+  0x1740a0: mov      x20, x0
+  0x1740a4: str      w8, [x0, #0x20]
+  0x1740a8: mov      x1, x0
+  0x1740ac: stp      xzr, xzr, [x0]
+  0x1740b0: str      x24, [x0, #0x10]
+  0x1740b4: str      x0, [x23]
+  0x1740b8: ldr      x8, [x19, #8]
+  0x1740bc: ldr      x8, [x8]
+  0x1740c0: cbz      x8, #0x1740cc
+  0x1740c4: str      x8, [x19, #8]
+  0x1740c8: ldr      x1, [x23]
+  0x1740cc: ldr      x0, [x19, #0x10]
+  0x1740d0: bl       #0x9d470
+  0x1740d4: ldr      x8, [x19, #0x18]
+  0x1740d8: add      x8, x8, #1
+  0x1740dc: str      x8, [x19, #0x18]
+  0x1740e0: adrp     x24, #0x1ce000
+  0x1740e4: adrp     x23, #0x1ce000
+  0x1740e8: mov      x25, sp
+  0x1740ec: ldr      x24, [x24, #0xe38]  ; GOT[0x1cee38] -> _ZN6icomon8protocol18ICBleScaleProtocol16decodeWeightDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x1740f0: ldr      x23, [x23, #0xe40]  ; GOT[0x1cee40] -> _ZTVNSt6__ndk110__function6__funcINS_6__bindIMN6icomon8protocol18ICBleScaleProtocolEFNS_6vectorINS3_7ICValueENS_9allocatorIS7_EEEEPhjRNS_3mapINS_12basic_stringIcNS_11char_traitsIcEENS8_IcEEEES7_NS_4lessISH_EENS8_INS_4pairIKSH_S7_EEEEEEjEJPS5_RKNS_12placeholders4__phILi1EEERKNSU_ILi2EEERKNSU_ILi3EEERKNSU_ILi4EEEEEENS8_IS17_EEFSA_SB_jSP_jEEE
+  0x1740f4: mov      x0, sp
+  0x1740f8: add      x1, x20, #0x30
+  0x1740fc: stp      xzr, x19, [sp, #0x10]
+  0x174100: add      x8, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174104: str      x25, [sp, #0x20]
+  0x174108: stp      x8, x24, [sp]
+  0x17410c: bl       #0xa72f4
+  0x174110: ldr      x0, [sp, #0x20]
+  0x174114: cmp      x0, x25
+  0x174118: b.eq     #0x174128
+  0x17411c: cbz      x0, #0x17413c
+  0x174120: mov      w8, #0x28
+  0x174124: b        #0x174130
+  0x174128: mov      w8, #0x20
+  0x17412c: mov      x0, sp
+  0x174130: ldr      x9, [x0]
+  0x174134: ldr      x8, [x9, x8]
+  0x174138: blr      x8
+  0x17413c: ldr      x8, [x22]
+  0x174140: mov      x25, x22
+  0x174144: mov      x20, x22
+  0x174148: cbnz     x8, #0x17415c
+  0x17414c: b        #0x174180
+  0x174150: ldr      x8, [x20]
+  0x174154: mov      x25, x20
+  0x174158: cbz      x8, #0x174180
+  0x17415c: mov      x20, x8
+  0x174160: ldr      w8, [x8, #0x20]  ; GOT[0x1ce030] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol22encodeGetBaseAddr_0x05ERNS_7ICValueEj
+  0x174164: cmp      w8, #0xcb
+  0x174168: b.hs     #0x174150
+  0x17416c: cmp      w8, #0xca
+  0x174170: b.eq     #0x1741d4
+  0x174174: ldr      x8, [x20, #8]
+  0x174178: cbnz     x8, #0x17415c
+  0x17417c: add      x25, x20, #8
+  0x174180: mov      w0, #0x60
+  0x174184: mov      x26, x20
+  0x174188: bl       #0x1c2850  ; -> _Znwm
+  0x17418c: mov      w8, #0xca
+  0x174190: str      xzr, [x0, #0x50]
+  0x174194: mov      x20, x0
+  0x174198: str      w8, [x0, #0x20]
+  0x17419c: mov      x1, x0
+  0x1741a0: stp      xzr, xzr, [x0]
+  0x1741a4: str      x26, [x0, #0x10]
+  0x1741a8: str      x0, [x25]
+  0x1741ac: ldr      x8, [x19, #8]
+  0x1741b0: ldr      x8, [x8]  ; GOT[0x1ce010] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x1741b4: cbz      x8, #0x1741c0
+  0x1741b8: str      x8, [x19, #8]
+  0x1741bc: ldr      x1, [x25]
+  0x1741c0: ldr      x0, [x19, #0x10]
+  0x1741c4: bl       #0x9d470
+  0x1741c8: ldr      x8, [x19, #0x18]
+  0x1741cc: add      x8, x8, #1  ; @0x1ce011
+  0x1741d0: str      x8, [x19, #0x18]
+  0x1741d4: add      x8, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x1741d8: mov      x25, sp
+  0x1741dc: mov      x0, sp
+  0x1741e0: add      x1, x20, #0x30
+  0x1741e4: stp      xzr, x19, [sp, #0x10]
+  0x1741e8: stp      x8, x24, [sp]
+  0x1741ec: str      x25, [sp, #0x20]
+  0x1741f0: bl       #0xa72f4
+  0x1741f4: ldr      x0, [sp, #0x20]
+  0x1741f8: cmp      x0, x25
+  0x1741fc: b.eq     #0x17420c
+  0x174200: cbz      x0, #0x174220
+  0x174204: mov      w8, #0x28
+  0x174208: b        #0x174214
+  0x17420c: mov      w8, #0x20
+  0x174210: mov      x0, sp
+  0x174214: ldr      x9, [x0]
+  0x174218: ldr      x8, [x9, x8]
+  0x17421c: blr      x8
+  0x174220: ldr      x8, [x22]
+  0x174224: mov      x25, x22
+  0x174228: mov      x20, x22
+  0x17422c: cbnz     x8, #0x174240
+  0x174230: b        #0x174264
+  0x174234: ldr      x8, [x20]
+  0x174238: mov      x25, x20
+  0x17423c: cbz      x8, #0x174264
+  0x174240: mov      x20, x8
+  0x174244: ldr      w8, [x8, #0x20]  ; GOT[0x1ce030] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol22encodeGetBaseAddr_0x05ERNS_7ICValueEj
+  0x174248: cmp      w8, #0xa
+  0x17424c: b.hs     #0x174234
+  0x174250: cmp      w8, #9
+  0x174254: b.eq     #0x1742b8
+  0x174258: ldr      x8, [x20, #8]
+  0x17425c: cbnz     x8, #0x174240
+  0x174260: add      x25, x20, #8
+  0x174264: mov      w0, #0x60
+  0x174268: mov      x26, x20
+  0x17426c: bl       #0x1c2850  ; -> _Znwm
+  0x174270: mov      w8, #9
+  0x174274: str      xzr, [x0, #0x50]
+  0x174278: mov      x20, x0
+  0x17427c: str      w8, [x0, #0x20]
+  0x174280: mov      x1, x0
+  0x174284: stp      xzr, xzr, [x0]
+  0x174288: str      x26, [x0, #0x10]
+  0x17428c: str      x0, [x25]
+  0x174290: ldr      x8, [x19, #8]
+  0x174294: ldr      x8, [x8]  ; GOT[0x1ce010] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174298: cbz      x8, #0x1742a4
+  0x17429c: str      x8, [x19, #8]
+  0x1742a0: ldr      x1, [x25]
+  0x1742a4: ldr      x0, [x19, #0x10]
+  0x1742a8: bl       #0x9d470
+  0x1742ac: ldr      x8, [x19, #0x18]
+  0x1742b0: add      x8, x8, #1  ; @0x1ce011
+  0x1742b4: str      x8, [x19, #0x18]
+  0x1742b8: add      x8, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x1742bc: mov      x25, sp
+  0x1742c0: mov      x0, sp
+  0x1742c4: add      x1, x20, #0x30
+  0x1742c8: stp      xzr, x19, [sp, #0x10]
+  0x1742cc: stp      x8, x24, [sp]
+  0x1742d0: str      x25, [sp, #0x20]
+  0x1742d4: bl       #0xa72f4
+  0x1742d8: ldr      x0, [sp, #0x20]
+  0x1742dc: cmp      x0, x25
+  0x1742e0: b.eq     #0x1742f0
+  0x1742e4: cbz      x0, #0x174304
+  0x1742e8: mov      w8, #0x28
+  0x1742ec: b        #0x1742f8
+  0x1742f0: mov      w8, #0x20
+  0x1742f4: mov      x0, sp
+  0x1742f8: ldr      x9, [x0]
+  0x1742fc: ldr      x8, [x9, x8]
+  0x174300: blr      x8
+  0x174304: ldr      x8, [x22]
+  0x174308: mov      x25, x22
+  0x17430c: mov      x20, x22
+  0x174310: cbnz     x8, #0x174324
+  0x174314: b        #0x174348
+  0x174318: ldr      x8, [x20]
+  0x17431c: mov      x25, x20
+  0x174320: cbz      x8, #0x174348
+  0x174324: mov      x20, x8
+  0x174328: ldr      w8, [x8, #0x20]  ; GOT[0x1ce030] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol22encodeGetBaseAddr_0x05ERNS_7ICValueEj
+  0x17432c: cmp      w8, #0xd0
+  0x174330: b.hs     #0x174318
+  0x174334: cmp      w8, #0xcf
+  0x174338: b.eq     #0x17439c
+  0x17433c: ldr      x8, [x20, #8]
+  0x174340: cbnz     x8, #0x174324
+  0x174344: add      x25, x20, #8
+  0x174348: mov      w0, #0x60
+  0x17434c: mov      x26, x20
+  0x174350: bl       #0x1c2850  ; -> _Znwm
+  0x174354: mov      w8, #0xcf
+  0x174358: str      xzr, [x0, #0x50]
+  0x17435c: mov      x20, x0
+  0x174360: str      w8, [x0, #0x20]
+  0x174364: mov      x1, x0
+  0x174368: stp      xzr, xzr, [x0]
+  0x17436c: str      x26, [x0, #0x10]
+  0x174370: str      x0, [x25]
+  0x174374: ldr      x8, [x19, #8]
+  0x174378: ldr      x8, [x8]  ; GOT[0x1ce010] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x17437c: cbz      x8, #0x174388
+  0x174380: str      x8, [x19, #8]
+  0x174384: ldr      x1, [x25]
+  0x174388: ldr      x0, [x19, #0x10]
+  0x17438c: bl       #0x9d470
+  0x174390: ldr      x8, [x19, #0x18]
+  0x174394: add      x8, x8, #1  ; @0x1ce011
+  0x174398: str      x8, [x19, #0x18]
+  0x17439c: adrp     x8, #0x1ce000
+  0x1743a0: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x1743a4: mov      x25, sp
+  0x1743a8: ldr      x8, [x8, #0xe48]  ; GOT[0x1cee48] -> _ZN6icomon8protocol18ICBleScaleProtocol21decodeHistoryFlagDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x1743ac: mov      x0, sp
+  0x1743b0: add      x1, x20, #0x30
+  0x1743b4: stp      xzr, x19, [sp, #0x10]
+  0x1743b8: stp      x9, x8, [sp]
+  0x1743bc: str      x25, [sp, #0x20]
+  0x1743c0: bl       #0xa72f4
+  0x1743c4: ldr      x0, [sp, #0x20]
+  0x1743c8: cmp      x0, x25
+  0x1743cc: b.eq     #0x1743dc
+  0x1743d0: cbz      x0, #0x1743f0
+  0x1743d4: mov      w8, #0x28
+  0x1743d8: b        #0x1743e4
+  0x1743dc: mov      w8, #0x20
+  0x1743e0: mov      x0, sp
+  0x1743e4: ldr      x9, [x0]
+  0x1743e8: ldr      x8, [x9, x8]
+  0x1743ec: blr      x8
+  0x1743f0: ldr      x8, [x22]
+  0x1743f4: mov      x25, x22
+  0x1743f8: mov      x20, x22
+  0x1743fc: cbnz     x8, #0x174410
+  0x174400: b        #0x174430
+  0x174404: ldr      x8, [x20]
+  0x174408: mov      x25, x20
+  0x17440c: cbz      x8, #0x174430
+  0x174410: mov      x20, x8
+  0x174414: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x174418: cmp      w8, #2
+  0x17441c: b.hs     #0x174404
+  0x174420: cbnz     w8, #0x174484
+  0x174424: ldr      x8, [x20, #8]
+  0x174428: cbnz     x8, #0x174410
+  0x17442c: add      x25, x20, #8
+  0x174430: mov      w0, #0x60
+  0x174434: mov      x26, x20
+  0x174438: bl       #0x1c2850  ; -> _Znwm
+  0x17443c: mov      w8, #1
+  0x174440: str      xzr, [x0, #0x50]
+  0x174444: mov      x20, x0
+  0x174448: str      w8, [x0, #0x20]
+  0x17444c: mov      x1, x0
+  0x174450: stp      xzr, xzr, [x0]
+  0x174454: str      x26, [x0, #0x10]
+  0x174458: str      x0, [x25]
+  0x17445c: ldr      x8, [x19, #8]
+  0x174460: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x174464: cbz      x8, #0x174470
+  0x174468: str      x8, [x19, #8]
+  0x17446c: ldr      x1, [x25]
+  0x174470: ldr      x0, [x19, #0x10]
+  0x174474: bl       #0x9d470
+  0x174478: ldr      x8, [x19, #0x18]
+  0x17447c: add      x8, x8, #1  ; @0x1ce001
+  0x174480: str      x8, [x19, #0x18]
+  0x174484: adrp     x8, #0x1ce000
+  0x174488: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x17448c: mov      x25, sp
+  0x174490: ldr      x8, [x8, #0xe50]  ; GOT[0x1cee50] -> _ZN6icomon8protocol18ICBleScaleProtocol17decodeHistoryDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x174494: mov      x0, sp
+  0x174498: add      x1, x20, #0x30
+  0x17449c: stp      xzr, x19, [sp, #0x10]
+  0x1744a0: stp      x9, x8, [sp]
+  0x1744a4: str      x25, [sp, #0x20]
+  0x1744a8: bl       #0xa72f4
+  0x1744ac: ldr      x0, [sp, #0x20]
+  0x1744b0: cmp      x0, x25
+  0x1744b4: b.eq     #0x1744c4
+  0x1744b8: cbz      x0, #0x1744d8
+  0x1744bc: mov      w8, #0x28
+  0x1744c0: b        #0x1744cc
+  0x1744c4: mov      w8, #0x20
+  0x1744c8: mov      x0, sp
+  0x1744cc: ldr      x9, [x0]
+  0x1744d0: ldr      x8, [x9, x8]
+  0x1744d4: blr      x8
+  0x1744d8: ldr      x8, [x22]
+  0x1744dc: mov      x25, x22
+  0x1744e0: mov      x20, x22
+  0x1744e4: cbnz     x8, #0x1744f8
+  0x1744e8: b        #0x17451c
+  0x1744ec: ldr      x8, [x20]
+  0x1744f0: mov      x25, x20
+  0x1744f4: cbz      x8, #0x17451c
+  0x1744f8: mov      x20, x8
+  0x1744fc: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x174500: cmp      w8, #0xcd
+  0x174504: b.hs     #0x1744ec
+  0x174508: cmp      w8, #0xcc
+  0x17450c: b.eq     #0x174570
+  0x174510: ldr      x8, [x20, #8]
+  0x174514: cbnz     x8, #0x1744f8
+  0x174518: add      x25, x20, #8
+  0x17451c: mov      w0, #0x60
+  0x174520: mov      x26, x20
+  0x174524: bl       #0x1c2850  ; -> _Znwm
+  0x174528: mov      w8, #0xcc
+  0x17452c: str      xzr, [x0, #0x50]
+  0x174530: mov      x20, x0
+  0x174534: str      w8, [x0, #0x20]
+  0x174538: mov      x1, x0
+  0x17453c: stp      xzr, xzr, [x0]
+  0x174540: str      x26, [x0, #0x10]
+  0x174544: str      x0, [x25]
+  0x174548: ldr      x8, [x19, #8]
+  0x17454c: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x174550: cbz      x8, #0x17455c
+  0x174554: str      x8, [x19, #8]
+  0x174558: ldr      x1, [x25]
+  0x17455c: ldr      x0, [x19, #0x10]
+  0x174560: bl       #0x9d470
+  0x174564: ldr      x8, [x19, #0x18]
+  0x174568: add      x8, x8, #1  ; @0x1ce001
+  0x17456c: str      x8, [x19, #0x18]
+  0x174570: adrp     x8, #0x1ce000
+  0x174574: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174578: mov      x25, sp
+  0x17457c: ldr      x8, [x8, #0xe58]  ; GOT[0x1cee58] -> _ZN6icomon8protocol18ICBleScaleProtocol23decodeSettingResultDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x174580: mov      x0, sp
+  0x174584: add      x1, x20, #0x30
+  0x174588: stp      xzr, x19, [sp, #0x10]
+  0x17458c: stp      x9, x8, [sp]
+  0x174590: str      x25, [sp, #0x20]
+  0x174594: bl       #0xa72f4
+  0x174598: ldr      x0, [sp, #0x20]
+  0x17459c: cmp      x0, x25
+  0x1745a0: b.eq     #0x1745b0
+  0x1745a4: cbz      x0, #0x1745c4
+  0x1745a8: mov      w8, #0x28
+  0x1745ac: b        #0x1745b8
+  0x1745b0: mov      w8, #0x20
+  0x1745b4: mov      x0, sp
+  0x1745b8: ldr      x9, [x0]
+  0x1745bc: ldr      x8, [x9, x8]
+  0x1745c0: blr      x8
+  0x1745c4: ldr      x8, [x22]
+  0x1745c8: mov      x25, x22
+  0x1745cc: mov      x20, x22
+  0x1745d0: cbnz     x8, #0x1745e4
+  0x1745d4: b        #0x174608
+  0x1745d8: ldr      x8, [x20]
+  0x1745dc: mov      x25, x20
+  0x1745e0: cbz      x8, #0x174608
+  0x1745e4: mov      x20, x8
+  0x1745e8: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x1745ec: cmp      w8, #0xcc
+  0x1745f0: b.hs     #0x1745d8
+  0x1745f4: cmp      w8, #0xcb
+  0x1745f8: b.eq     #0x17465c
+  0x1745fc: ldr      x8, [x20, #8]
+  0x174600: cbnz     x8, #0x1745e4
+  0x174604: add      x25, x20, #8
+  0x174608: mov      w0, #0x60
+  0x17460c: mov      x26, x20
+  0x174610: bl       #0x1c2850  ; -> _Znwm
+  0x174614: mov      w8, #0xcb
+  0x174618: str      xzr, [x0, #0x50]
+  0x17461c: mov      x20, x0
+  0x174620: str      w8, [x0, #0x20]
+  0x174624: mov      x1, x0
+  0x174628: stp      xzr, xzr, [x0]
+  0x17462c: str      x26, [x0, #0x10]
+  0x174630: str      x0, [x25]
+  0x174634: ldr      x8, [x19, #8]
+  0x174638: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x17463c: cbz      x8, #0x174648
+  0x174640: str      x8, [x19, #8]
+  0x174644: ldr      x1, [x25]
+  0x174648: ldr      x0, [x19, #0x10]
+  0x17464c: bl       #0x9d470
+  0x174650: ldr      x8, [x19, #0x18]
+  0x174654: add      x8, x8, #1  ; @0x1ce001
+  0x174658: str      x8, [x19, #0x18]
+  0x17465c: adrp     x25, #0x1ce000
+  0x174660: add      x8, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174664: mov      x26, sp
+  0x174668: ldr      x25, [x25, #0xe60]  ; GOT[0x1cee60] -> _ZN6icomon8protocol18ICBleScaleProtocol17decodeMeasureDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x17466c: mov      x0, sp
+  0x174670: add      x1, x20, #0x30
+  0x174674: stp      xzr, x19, [sp, #0x10]
+  0x174678: stp      x8, x25, [sp]
+  0x17467c: str      x26, [sp, #0x20]
+  0x174680: bl       #0xa72f4
+  0x174684: ldr      x0, [sp, #0x20]
+  0x174688: cmp      x0, x26
+  0x17468c: b.eq     #0x17469c
+  0x174690: cbz      x0, #0x1746b0
+  0x174694: mov      w8, #0x28
+  0x174698: b        #0x1746a4
+  0x17469c: mov      w8, #0x20
+  0x1746a0: mov      x0, sp
+  0x1746a4: ldr      x9, [x0]
+  0x1746a8: ldr      x8, [x9, x8]
+  0x1746ac: blr      x8
+  0x1746b0: ldr      x8, [x22]
+  0x1746b4: mov      x26, x22
+  0x1746b8: mov      x20, x22
+  0x1746bc: cbnz     x8, #0x1746d0
+  0x1746c0: b        #0x1746f4
+  0x1746c4: ldr      x8, [x20]
+  0x1746c8: mov      x26, x20
+  0x1746cc: cbz      x8, #0x1746f4
+  0x1746d0: mov      x20, x8
+  0x1746d4: ldr      w8, [x8, #0x20]  ; GOT[0x1ce030] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol22encodeGetBaseAddr_0x05ERNS_7ICValueEj
+  0x1746d8: cmp      w8, #8
+  0x1746dc: b.hs     #0x1746c4
+  0x1746e0: cmp      w8, #7
+  0x1746e4: b.eq     #0x174748
+  0x1746e8: ldr      x8, [x20, #8]
+  0x1746ec: cbnz     x8, #0x1746d0
+  0x1746f0: add      x26, x20, #8
+  0x1746f4: mov      w0, #0x60
+  0x1746f8: mov      x27, x20
+  0x1746fc: bl       #0x1c2850  ; -> _Znwm
+  0x174700: mov      w8, #7
+  0x174704: str      xzr, [x0, #0x50]
+  0x174708: mov      x20, x0
+  0x17470c: str      w8, [x0, #0x20]
+  0x174710: mov      x1, x0
+  0x174714: stp      xzr, xzr, [x0]
+  0x174718: str      x27, [x0, #0x10]
+  0x17471c: str      x0, [x26]
+  0x174720: ldr      x8, [x19, #8]
+  0x174724: ldr      x8, [x8]  ; GOT[0x1ce010] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174728: cbz      x8, #0x174734
+  0x17472c: str      x8, [x19, #8]
+  0x174730: ldr      x1, [x26]
+  0x174734: ldr      x0, [x19, #0x10]
+  0x174738: bl       #0x9d470
+  0x17473c: ldr      x8, [x19, #0x18]
+  0x174740: add      x8, x8, #1  ; @0x1ce011
+  0x174744: str      x8, [x19, #0x18]
+  0x174748: adrp     x8, #0x1ce000
+  0x17474c: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174750: mov      x26, sp
+  0x174754: ldr      x8, [x8, #0xe68]  ; GOT[0x1cee68] -> _ZN6icomon8protocol18ICBleScaleProtocol18decodeWeightAEDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x174758: mov      x0, sp
+  0x17475c: add      x1, x20, #0x30
+  0x174760: stp      xzr, x19, [sp, #0x10]
+  0x174764: stp      x9, x8, [sp]
+  0x174768: str      x26, [sp, #0x20]
+  0x17476c: bl       #0xa72f4
+  0x174770: ldr      x0, [sp, #0x20]
+  0x174774: cmp      x0, x26
+  0x174778: b.eq     #0x174788
+  0x17477c: cbz      x0, #0x17479c
+  0x174780: mov      w8, #0x28
+  0x174784: b        #0x174790
+  0x174788: mov      w8, #0x20
+  0x17478c: mov      x0, sp
+  0x174790: ldr      x9, [x0]
+  0x174794: ldr      x8, [x9, x8]
+  0x174798: blr      x8
+  0x17479c: ldr      x8, [x22]
+  0x1747a0: mov      x26, x22
+  0x1747a4: mov      x20, x22
+  0x1747a8: cbnz     x8, #0x1747bc
+  0x1747ac: b        #0x1747e0
+  0x1747b0: ldr      x8, [x20]
+  0x1747b4: mov      x26, x20
+  0x1747b8: cbz      x8, #0x1747e0
+  0x1747bc: mov      x20, x8
+  0x1747c0: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x1747c4: cmp      w8, #0xc1
+  0x1747c8: b.hs     #0x1747b0
+  0x1747cc: cmp      w8, #0xc0
+  0x1747d0: b.eq     #0x174834
+  0x1747d4: ldr      x8, [x20, #8]
+  0x1747d8: cbnz     x8, #0x1747bc
+  0x1747dc: add      x26, x20, #8
+  0x1747e0: mov      w0, #0x60
+  0x1747e4: mov      x27, x20
+  0x1747e8: bl       #0x1c2850  ; -> _Znwm
+  0x1747ec: mov      w8, #0xc0
+  0x1747f0: str      xzr, [x0, #0x50]
+  0x1747f4: mov      x20, x0
+  0x1747f8: str      w8, [x0, #0x20]
+  0x1747fc: mov      x1, x0
+  0x174800: stp      xzr, xzr, [x0]
+  0x174804: str      x27, [x0, #0x10]
+  0x174808: str      x0, [x26]
+  0x17480c: ldr      x8, [x19, #8]
+  0x174810: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x174814: cbz      x8, #0x174820
+  0x174818: str      x8, [x19, #8]
+  0x17481c: ldr      x1, [x26]
+  0x174820: ldr      x0, [x19, #0x10]
+  0x174824: bl       #0x9d470
+  0x174828: ldr      x8, [x19, #0x18]
+  0x17482c: add      x8, x8, #1  ; @0x1ce001
+  0x174830: str      x8, [x19, #0x18]
+  0x174834: adrp     x26, #0x1ce000
+  0x174838: add      x8, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x17483c: mov      x27, sp
+  0x174840: ldr      x26, [x26, #0xe70]  ; GOT[0x1cee70] -> _ZN6icomon8protocol18ICBleScaleProtocol15decodeCoordDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x174844: mov      x0, sp
+  0x174848: add      x1, x20, #0x30
+  0x17484c: stp      xzr, x19, [sp, #0x10]
+  0x174850: stp      x8, x26, [sp]
+  0x174854: str      x27, [sp, #0x20]
+  0x174858: bl       #0xa72f4
+  0x17485c: ldr      x0, [sp, #0x20]
+  0x174860: cmp      x0, x27
+  0x174864: b.eq     #0x174874
+  0x174868: cbz      x0, #0x174888
+  0x17486c: mov      w8, #0x28
+  0x174870: b        #0x17487c
+  0x174874: mov      w8, #0x20
+  0x174878: mov      x0, sp
+  0x17487c: ldr      x9, [x0]
+  0x174880: ldr      x8, [x9, x8]
+  0x174884: blr      x8
+  0x174888: ldr      x8, [x22]
+  0x17488c: mov      x27, x22
+  0x174890: mov      x20, x22
+  0x174894: cbnz     x8, #0x1748a8
+  0x174898: b        #0x1748cc
+  0x17489c: ldr      x8, [x20]
+  0x1748a0: mov      x27, x20
+  0x1748a4: cbz      x8, #0x1748cc
+  0x1748a8: mov      x20, x8
+  0x1748ac: ldr      w8, [x8, #0x20]  ; GOT[0x1ce030] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol22encodeGetBaseAddr_0x05ERNS_7ICValueEj
+  0x1748b0: cmp      w8, #0xc5
+  0x1748b4: b.hs     #0x17489c
+  0x1748b8: cmp      w8, #0xc4
+  0x1748bc: b.eq     #0x174920
+  0x1748c0: ldr      x8, [x20, #8]
+  0x1748c4: cbnz     x8, #0x1748a8
+  0x1748c8: add      x27, x20, #8
+  0x1748cc: mov      w0, #0x60
+  0x1748d0: mov      x28, x20
+  0x1748d4: bl       #0x1c2850  ; -> _Znwm
+  0x1748d8: mov      w8, #0xc4
+  0x1748dc: str      xzr, [x0, #0x50]
+  0x1748e0: mov      x20, x0
+  0x1748e4: str      w8, [x0, #0x20]
+  0x1748e8: mov      x1, x0
+  0x1748ec: stp      xzr, xzr, [x0]
+  0x1748f0: str      x28, [x0, #0x10]
+  0x1748f4: str      x0, [x27]
+  0x1748f8: ldr      x8, [x19, #8]
+  0x1748fc: ldr      x8, [x8]  ; GOT[0x1ce010] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174900: cbz      x8, #0x17490c
+  0x174904: str      x8, [x19, #8]
+  0x174908: ldr      x1, [x27]
+  0x17490c: ldr      x0, [x19, #0x10]
+  0x174910: bl       #0x9d470
+  0x174914: ldr      x8, [x19, #0x18]
+  0x174918: add      x8, x8, #1  ; @0x1ce011
+  0x17491c: str      x8, [x19, #0x18]
+  0x174920: add      x8, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174924: mov      x0, sp
+  0x174928: add      x1, x20, #0x30
+  0x17492c: stp      x8, x26, [sp]
+  0x174930: mov      x26, sp
+  0x174934: stp      xzr, x19, [sp, #0x10]
+  0x174938: str      x26, [sp, #0x20]
+  0x17493c: bl       #0xa72f4
+  0x174940: ldr      x0, [sp, #0x20]
+  0x174944: cmp      x0, x26
+  0x174948: b.eq     #0x174958
+  0x17494c: cbz      x0, #0x17496c
+  0x174950: mov      w8, #0x28
+  0x174954: b        #0x174960
+  0x174958: mov      w8, #0x20
+  0x17495c: mov      x0, sp
+  0x174960: ldr      x9, [x0]
+  0x174964: ldr      x8, [x9, x8]
+  0x174968: blr      x8
+  0x17496c: ldr      x8, [x22]
+  0x174970: mov      x26, x22
+  0x174974: mov      x20, x22
+  0x174978: cbnz     x8, #0x17498c
+  0x17497c: b        #0x1749b0
+  0x174980: ldr      x8, [x20]
+  0x174984: mov      x26, x20
+  0x174988: cbz      x8, #0x1749b0
+  0x17498c: mov      x20, x8
+  0x174990: ldr      w8, [x8, #0x20]  ; GOT[0x1ce030] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol22encodeGetBaseAddr_0x05ERNS_7ICValueEj
+  0x174994: cmp      w8, #0xc3
+  0x174998: b.hs     #0x174980
+  0x17499c: cmp      w8, #0xc2
+  0x1749a0: b.eq     #0x174a04
+  0x1749a4: ldr      x8, [x20, #8]
+  0x1749a8: cbnz     x8, #0x17498c
+  0x1749ac: add      x26, x20, #8
+  0x1749b0: mov      w0, #0x60
+  0x1749b4: mov      x27, x20
+  0x1749b8: bl       #0x1c2850  ; -> _Znwm
+  0x1749bc: mov      w8, #0xc2
+  0x1749c0: str      xzr, [x0, #0x50]
+  0x1749c4: mov      x20, x0
+  0x1749c8: str      w8, [x0, #0x20]
+  0x1749cc: mov      x1, x0
+  0x1749d0: stp      xzr, xzr, [x0]
+  0x1749d4: str      x27, [x0, #0x10]
+  0x1749d8: str      x0, [x26]
+  0x1749dc: ldr      x8, [x19, #8]
+  0x1749e0: ldr      x8, [x8]  ; GOT[0x1ce010] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x1749e4: cbz      x8, #0x1749f0
+  0x1749e8: str      x8, [x19, #8]
+  0x1749ec: ldr      x1, [x26]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x1749f0: ldr      x0, [x19, #0x10]
+  0x1749f4: bl       #0x9d470
+  0x1749f8: ldr      x8, [x19, #0x18]
+  0x1749fc: add      x8, x8, #1  ; @0x1ce011
+  0x174a00: str      x8, [x19, #0x18]
+  0x174a04: adrp     x8, #0x1ce000
+  0x174a08: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174a0c: mov      x26, sp
+  0x174a10: ldr      x8, [x8, #0xe78]  ; GOT[0x1cee78] -> _ZN6icomon8protocol18ICBleScaleProtocol19decodeNewCenterDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x174a14: mov      x0, sp
+  0x174a18: add      x1, x20, #0x30
+  0x174a1c: stp      xzr, x19, [sp, #0x10]
+  0x174a20: stp      x9, x8, [sp]
+  0x174a24: str      x26, [sp, #0x20]
+  0x174a28: bl       #0xa72f4
+  0x174a2c: ldr      x0, [sp, #0x20]
+  0x174a30: cmp      x0, x26
+  0x174a34: b.eq     #0x174a44
+  0x174a38: cbz      x0, #0x174a58
+  0x174a3c: mov      w8, #0x28
+  0x174a40: b        #0x174a4c
+  0x174a44: mov      w8, #0x20
+  0x174a48: mov      x0, sp
+  0x174a4c: ldr      x9, [x0]
+  0x174a50: ldr      x8, [x9, x8]
+  0x174a54: blr      x8
+  0x174a58: ldr      x8, [x22]
+  0x174a5c: mov      x26, x22
+  0x174a60: mov      x20, x22
+  0x174a64: cbnz     x8, #0x174a78
+  0x174a68: b        #0x174a9c
+  0x174a6c: ldr      x8, [x20]
+  0x174a70: mov      x26, x20
+  0x174a74: cbz      x8, #0x174a9c
+  0x174a78: mov      x20, x8
+  0x174a7c: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x174a80: cmp      w8, #0xaf
+  0x174a84: b.hs     #0x174a6c
+  0x174a88: cmp      w8, #0xae
+  0x174a8c: b.eq     #0x174af0
+  0x174a90: ldr      x8, [x20, #8]
+  0x174a94: cbnz     x8, #0x174a78
+  0x174a98: add      x26, x20, #8
+  0x174a9c: mov      w0, #0x60
+  0x174aa0: mov      x27, x20
+  0x174aa4: bl       #0x1c2850  ; -> _Znwm
+  0x174aa8: mov      w8, #0xae
+  0x174aac: str      xzr, [x0, #0x50]
+  0x174ab0: mov      x20, x0
+  0x174ab4: str      w8, [x0, #0x20]
+  0x174ab8: mov      x1, x0
+  0x174abc: stp      xzr, xzr, [x0]
+  0x174ac0: str      x27, [x0, #0x10]
+  0x174ac4: str      x0, [x26]
+  0x174ac8: ldr      x8, [x19, #8]
+  0x174acc: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x174ad0: cbz      x8, #0x174adc
+  0x174ad4: str      x8, [x19, #8]
+  0x174ad8: ldr      x1, [x26]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x174adc: ldr      x0, [x19, #0x10]
+  0x174ae0: bl       #0x9d470
+  0x174ae4: ldr      x8, [x19, #0x18]
+  0x174ae8: add      x8, x8, #1  ; @0x1ce001
+  0x174aec: str      x8, [x19, #0x18]
+  0x174af0: add      x8, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174af4: mov      x26, sp
+  0x174af8: mov      x0, sp
+  0x174afc: add      x1, x20, #0x30
+  0x174b00: stp      xzr, x19, [sp, #0x10]
+  0x174b04: stp      x8, x24, [sp]
+  0x174b08: str      x26, [sp, #0x20]
+  0x174b0c: bl       #0xa72f4
+  0x174b10: ldr      x0, [sp, #0x20]
+  0x174b14: cmp      x0, x26
+  0x174b18: b.eq     #0x174b28
+  0x174b1c: cbz      x0, #0x174b3c
+  0x174b20: mov      w8, #0x28
+  0x174b24: b        #0x174b30
+  0x174b28: mov      w8, #0x20
+  0x174b2c: mov      x0, sp
+  0x174b30: ldr      x9, [x0]
+  0x174b34: ldr      x8, [x9, x8]
+  0x174b38: blr      x8
+  0x174b3c: ldr      x8, [x22]
+  0x174b40: mov      x26, x22
+  0x174b44: mov      x20, x22
+  0x174b48: cbnz     x8, #0x174b5c
+  0x174b4c: b        #0x174b80
+  0x174b50: ldr      x8, [x20]
+  0x174b54: mov      x26, x20
+  0x174b58: cbz      x8, #0x174b80
+  0x174b5c: mov      x20, x8
+  0x174b60: ldr      w8, [x8, #0x20]  ; GOT[0x1ce030] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol22encodeGetBaseAddr_0x05ERNS_7ICValueEj
+  0x174b64: cmp      w8, #0xab
+  0x174b68: b.hs     #0x174b50
+  0x174b6c: cmp      w8, #0xaa
+  0x174b70: b.eq     #0x174bd4
+  0x174b74: ldr      x8, [x20, #8]
+  0x174b78: cbnz     x8, #0x174b5c
+  0x174b7c: add      x26, x20, #8
+  0x174b80: mov      w0, #0x60
+  0x174b84: mov      x27, x20
+  0x174b88: bl       #0x1c2850  ; -> _Znwm
+  0x174b8c: mov      w8, #0xaa
+  0x174b90: str      xzr, [x0, #0x50]
+  0x174b94: mov      x20, x0
+  0x174b98: str      w8, [x0, #0x20]
+  0x174b9c: mov      x1, x0
+  0x174ba0: stp      xzr, xzr, [x0]
+  0x174ba4: str      x27, [x0, #0x10]
+  0x174ba8: str      x0, [x26]
+  0x174bac: ldr      x8, [x19, #8]
+  0x174bb0: ldr      x8, [x8]  ; GOT[0x1ce010] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174bb4: cbz      x8, #0x174bc0
+  0x174bb8: str      x8, [x19, #8]
+  0x174bbc: ldr      x1, [x26]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x174bc0: ldr      x0, [x19, #0x10]
+  0x174bc4: bl       #0x9d470
+  0x174bc8: ldr      x8, [x19, #0x18]
+  0x174bcc: add      x8, x8, #1  ; @0x1ce011
+  0x174bd0: str      x8, [x19, #0x18]
+  0x174bd4: add      x8, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174bd8: mov      x0, sp
+  0x174bdc: add      x1, x20, #0x30
+  0x174be0: stp      x8, x24, [sp]
+  0x174be4: mov      x24, sp
+  0x174be8: stp      xzr, x19, [sp, #0x10]
+  0x174bec: str      x24, [sp, #0x20]
+  0x174bf0: bl       #0xa72f4
+  0x174bf4: ldr      x0, [sp, #0x20]
+  0x174bf8: cmp      x0, x24
+  0x174bfc: b.eq     #0x174c0c
+  0x174c00: cbz      x0, #0x174c20
+  0x174c04: mov      w8, #0x28
+  0x174c08: b        #0x174c14
+  0x174c0c: mov      w8, #0x20
+  0x174c10: mov      x0, sp
+  0x174c14: ldr      x9, [x0]
+  0x174c18: ldr      x8, [x9, x8]
+  0x174c1c: blr      x8
+  0x174c20: ldr      x8, [x22]
+  0x174c24: mov      x24, x22
+  0x174c28: mov      x20, x22
+  0x174c2c: cbnz     x8, #0x174c40
+  0x174c30: b        #0x174c64
+  0x174c34: ldr      x8, [x20]
+  0x174c38: mov      x24, x20
+  0x174c3c: cbz      x8, #0x174c64
+  0x174c40: mov      x20, x8
+  0x174c44: ldr      w8, [x8, #0x20]  ; GOT[0x1ce030] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol22encodeGetBaseAddr_0x05ERNS_7ICValueEj
+  0x174c48: cmp      w8, #0xac
+  0x174c4c: b.hs     #0x174c34
+  0x174c50: cmp      w8, #0xab
+  0x174c54: b.eq     #0x174cb8
+  0x174c58: ldr      x8, [x20, #8]
+  0x174c5c: cbnz     x8, #0x174c40
+  0x174c60: add      x24, x20, #8
+  0x174c64: mov      w0, #0x60
+  0x174c68: mov      x26, x20
+  0x174c6c: bl       #0x1c2850  ; -> _Znwm
+  0x174c70: mov      w8, #0xab
+  0x174c74: str      xzr, [x0, #0x50]
+  0x174c78: mov      x20, x0
+  0x174c7c: str      w8, [x0, #0x20]
+  0x174c80: mov      x1, x0
+  0x174c84: stp      xzr, xzr, [x0]
+  0x174c88: str      x26, [x0, #0x10]
+  0x174c8c: str      x0, [x24]
+  0x174c90: ldr      x8, [x19, #8]
+  0x174c94: ldr      x8, [x8]  ; GOT[0x1ce010] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174c98: cbz      x8, #0x174ca4
+  0x174c9c: str      x8, [x19, #8]
+  0x174ca0: ldr      x1, [x24]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x174ca4: ldr      x0, [x19, #0x10]
+  0x174ca8: bl       #0x9d470
+  0x174cac: ldr      x8, [x19, #0x18]
+  0x174cb0: add      x8, x8, #1  ; @0x1ce011
+  0x174cb4: str      x8, [x19, #0x18]
+  0x174cb8: add      x8, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174cbc: mov      x24, sp
+  0x174cc0: mov      x0, sp
+  0x174cc4: add      x1, x20, #0x30
+  0x174cc8: stp      xzr, x19, [sp, #0x10]
+  0x174ccc: stp      x8, x25, [sp]
+  0x174cd0: str      x24, [sp, #0x20]
+  0x174cd4: bl       #0xa72f4
+  0x174cd8: ldr      x0, [sp, #0x20]
+  0x174cdc: cmp      x0, x24
+  0x174ce0: b.eq     #0x174cf0
+  0x174ce4: cbz      x0, #0x174d04
+  0x174ce8: mov      w8, #0x28
+  0x174cec: b        #0x174cf8
+  0x174cf0: mov      w8, #0x20
+  0x174cf4: mov      x0, sp
+  0x174cf8: ldr      x9, [x0]
+  0x174cfc: ldr      x8, [x9, x8]
+  0x174d00: blr      x8
+  0x174d04: ldr      x8, [x22]
+  0x174d08: mov      x24, x22
+  0x174d0c: mov      x20, x22
+  0x174d10: cbnz     x8, #0x174d24
+  0x174d14: b        #0x174d48
+  0x174d18: ldr      x8, [x20]
+  0x174d1c: mov      x24, x20
+  0x174d20: cbz      x8, #0x174d48
+  0x174d24: mov      x20, x8
+  0x174d28: ldr      w8, [x8, #0x20]  ; GOT[0x1ce030] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol22encodeGetBaseAddr_0x05ERNS_7ICValueEj
+  0x174d2c: cmp      w8, #0xaa
+  0x174d30: b.hs     #0x174d18
+  0x174d34: cmp      w8, #0xa9
+  0x174d38: b.eq     #0x174d9c
+  0x174d3c: ldr      x8, [x20, #8]
+  0x174d40: cbnz     x8, #0x174d24
+  0x174d44: add      x24, x20, #8
+  0x174d48: mov      w0, #0x60
+  0x174d4c: mov      x25, x20
+  0x174d50: bl       #0x1c2850  ; -> _Znwm
+  0x174d54: mov      w8, #0xa9
+  0x174d58: str      xzr, [x0, #0x50]
+  0x174d5c: mov      x20, x0
+  0x174d60: str      w8, [x0, #0x20]
+  0x174d64: mov      x1, x0
+  0x174d68: stp      xzr, xzr, [x0]
+  0x174d6c: str      x25, [x0, #0x10]
+  0x174d70: str      x0, [x24]
+  0x174d74: ldr      x8, [x19, #8]
+  0x174d78: ldr      x8, [x8]  ; GOT[0x1ce010] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174d7c: cbz      x8, #0x174d88
+  0x174d80: str      x8, [x19, #8]
+  0x174d84: ldr      x1, [x24]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x174d88: ldr      x0, [x19, #0x10]
+  0x174d8c: bl       #0x9d470
+  0x174d90: ldr      x8, [x19, #0x18]
+  0x174d94: add      x8, x8, #1  ; @0x1ce011
+  0x174d98: str      x8, [x19, #0x18]
+  0x174d9c: adrp     x8, #0x1ce000
+  0x174da0: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174da4: mov      x24, sp
+  0x174da8: ldr      x8, [x8, #0xe80]  ; GOT[0x1cee80] -> _ZN6icomon8protocol18ICBleScaleProtocol21decodeTemperatureDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x174dac: mov      x0, sp
+  0x174db0: add      x1, x20, #0x30
+  0x174db4: stp      xzr, x19, [sp, #0x10]
+  0x174db8: stp      x9, x8, [sp]
+  0x174dbc: str      x24, [sp, #0x20]
+  0x174dc0: bl       #0xa72f4
+  0x174dc4: ldr      x0, [sp, #0x20]
+  0x174dc8: cmp      x0, x24
+  0x174dcc: b.eq     #0x174ddc
+  0x174dd0: cbz      x0, #0x174df0
+  0x174dd4: mov      w8, #0x28
+  0x174dd8: b        #0x174de4
+  0x174ddc: mov      w8, #0x20
+  0x174de0: mov      x0, sp
+  0x174de4: ldr      x9, [x0]
+  0x174de8: ldr      x8, [x9, x8]
+  0x174dec: blr      x8
+  0x174df0: ldr      x8, [x22]
+  0x174df4: mov      x24, x22
+  0x174df8: mov      x20, x22
+  0x174dfc: cbnz     x8, #0x174e10
+  0x174e00: b        #0x174e34
+  0x174e04: ldr      x8, [x20]
+  0x174e08: mov      x24, x20
+  0x174e0c: cbz      x8, #0x174e34
+  0x174e10: mov      x20, x8
+  0x174e14: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x174e18: cmp      w8, #6
+  0x174e1c: b.hs     #0x174e04
+  0x174e20: cmp      w8, #5
+  0x174e24: b.eq     #0x174e88
+  0x174e28: ldr      x8, [x20, #8]
+  0x174e2c: cbnz     x8, #0x174e10
+  0x174e30: add      x24, x20, #8
+  0x174e34: mov      w0, #0x60
+  0x174e38: mov      x25, x20
+  0x174e3c: bl       #0x1c2850  ; -> _Znwm
+  0x174e40: mov      w8, #5
+  0x174e44: str      xzr, [x0, #0x50]
+  0x174e48: mov      x20, x0
+  0x174e4c: str      w8, [x0, #0x20]
+  0x174e50: mov      x1, x0
+  0x174e54: stp      xzr, xzr, [x0]
+  0x174e58: str      x25, [x0, #0x10]
+  0x174e5c: str      x0, [x24]
+  0x174e60: ldr      x8, [x19, #8]
+  0x174e64: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x174e68: cbz      x8, #0x174e74
+  0x174e6c: str      x8, [x19, #8]
+  0x174e70: ldr      x1, [x24]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x174e74: ldr      x0, [x19, #0x10]
+  0x174e78: bl       #0x9d470
+  0x174e7c: ldr      x8, [x19, #0x18]
+  0x174e80: add      x8, x8, #1  ; @0x1ce001
+  0x174e84: str      x8, [x19, #0x18]
+  0x174e88: adrp     x8, #0x1ce000
+  0x174e8c: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174e90: mov      x24, sp
+  0x174e94: ldr      x8, [x8, #0xe88]  ; GOT[0x1cee88] -> _ZN6icomon8protocol18ICBleScaleProtocol15decodePointDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x174e98: mov      x0, sp
+  0x174e9c: add      x1, x20, #0x30
+  0x174ea0: stp      xzr, x19, [sp, #0x10]
+  0x174ea4: stp      x9, x8, [sp]
+  0x174ea8: str      x24, [sp, #0x20]
+  0x174eac: bl       #0xa72f4
+  0x174eb0: ldr      x0, [sp, #0x20]
+  0x174eb4: cmp      x0, x24
+  0x174eb8: b.eq     #0x174ec8
+  0x174ebc: cbz      x0, #0x174edc
+  0x174ec0: mov      w8, #0x28
+  0x174ec4: b        #0x174ed0
+  0x174ec8: mov      w8, #0x20
+  0x174ecc: mov      x0, sp
+  0x174ed0: ldr      x9, [x0]
+  0x174ed4: ldr      x8, [x9, x8]
+  0x174ed8: blr      x8
+  0x174edc: ldr      x8, [x22]
+  0x174ee0: mov      x24, x22
+  0x174ee4: mov      x20, x22
+  0x174ee8: cbnz     x8, #0x174efc
+  0x174eec: b        #0x174f20
+  0x174ef0: ldr      x8, [x20]
+  0x174ef4: mov      x24, x20
+  0x174ef8: cbz      x8, #0x174f20
+  0x174efc: mov      x20, x8
+  0x174f00: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x174f04: cmp      w8, #0x11
+  0x174f08: b.hs     #0x174ef0
+  0x174f0c: cmp      w8, #0x10
+  0x174f10: b.eq     #0x174f74
+  0x174f14: ldr      x8, [x20, #8]
+  0x174f18: cbnz     x8, #0x174efc
+  0x174f1c: add      x24, x20, #8
+  0x174f20: mov      w0, #0x60
+  0x174f24: mov      x25, x20
+  0x174f28: bl       #0x1c2850  ; -> _Znwm
+  0x174f2c: mov      w8, #0x10
+  0x174f30: str      xzr, [x0, #0x50]
+  0x174f34: mov      x20, x0
+  0x174f38: str      w8, [x0, #0x20]
+  0x174f3c: mov      x1, x0
+  0x174f40: stp      xzr, xzr, [x0]
+  0x174f44: str      x25, [x0, #0x10]
+  0x174f48: str      x0, [x24]
+  0x174f4c: ldr      x8, [x19, #8]
+  0x174f50: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x174f54: cbz      x8, #0x174f60
+  0x174f58: str      x8, [x19, #8]
+  0x174f5c: ldr      x1, [x24]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x174f60: ldr      x0, [x19, #0x10]
+  0x174f64: bl       #0x9d470
+  0x174f68: ldr      x8, [x19, #0x18]
+  0x174f6c: add      x8, x8, #1  ; @0x1ce001
+  0x174f70: str      x8, [x19, #0x18]
+  0x174f74: adrp     x8, #0x1ce000
+  0x174f78: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x174f7c: mov      x24, sp
+  0x174f80: ldr      x8, [x8, #0xe90]  ; GOT[0x1cee90] -> _ZN6icomon8protocol18ICBleScaleProtocol17decodeControlDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x174f84: mov      x0, sp
+  0x174f88: add      x1, x20, #0x30
+  0x174f8c: stp      xzr, x19, [sp, #0x10]
+  0x174f90: stp      x9, x8, [sp]
+  0x174f94: str      x24, [sp, #0x20]
+  0x174f98: bl       #0xa72f4
+  0x174f9c: ldr      x0, [sp, #0x20]
+  0x174fa0: cmp      x0, x24
+  0x174fa4: b.eq     #0x174fb4
+  0x174fa8: cbz      x0, #0x174fc8
+  0x174fac: mov      w8, #0x28
+  0x174fb0: b        #0x174fbc
+  0x174fb4: mov      w8, #0x20
+  0x174fb8: mov      x0, sp
+  0x174fbc: ldr      x9, [x0]
+  0x174fc0: ldr      x8, [x9, x8]
+  0x174fc4: blr      x8
+  0x174fc8: ldr      x8, [x22]
+  0x174fcc: mov      x24, x22
+  0x174fd0: mov      x20, x22
+  0x174fd4: cbnz     x8, #0x174fe8
+  0x174fd8: b        #0x17500c
+  0x174fdc: ldr      x8, [x20]
+  0x174fe0: mov      x24, x20
+  0x174fe4: cbz      x8, #0x17500c
+  0x174fe8: mov      x20, x8
+  0x174fec: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x174ff0: cmp      w8, #0xae
+  0x174ff4: b.hs     #0x174fdc
+  0x174ff8: cmp      w8, #0xad
+  0x174ffc: b.eq     #0x175060
+  0x175000: ldr      x8, [x20, #8]
+  0x175004: cbnz     x8, #0x174fe8
+  0x175008: add      x24, x20, #8
+  0x17500c: mov      w0, #0x60
+  0x175010: mov      x25, x20
+  0x175014: bl       #0x1c2850  ; -> _Znwm
+  0x175018: mov      w8, #0xad
+  0x17501c: str      xzr, [x0, #0x50]
+  0x175020: mov      x20, x0
+  0x175024: str      w8, [x0, #0x20]
+  0x175028: mov      x1, x0
+  0x17502c: stp      xzr, xzr, [x0]
+  0x175030: str      x25, [x0, #0x10]
+  0x175034: str      x0, [x24]
+  0x175038: ldr      x8, [x19, #8]
+  0x17503c: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x175040: cbz      x8, #0x17504c
+  0x175044: str      x8, [x19, #8]
+  0x175048: ldr      x1, [x24]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x17504c: ldr      x0, [x19, #0x10]
+  0x175050: bl       #0x9d470
+  0x175054: ldr      x8, [x19, #0x18]
+  0x175058: add      x8, x8, #1  ; @0x1ce001
+  0x17505c: str      x8, [x19, #0x18]
+  0x175060: adrp     x8, #0x1ce000
+  0x175064: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x175068: mov      x24, sp
+  0x17506c: ldr      x8, [x8, #0xe98]  ; GOT[0x1cee98] -> _ZN6icomon8protocol18ICBleScaleProtocol20decodeNewMeasureDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x175070: mov      x0, sp
+  0x175074: add      x1, x20, #0x30
+  0x175078: stp      xzr, x19, [sp, #0x10]
+  0x17507c: stp      x9, x8, [sp]
+  0x175080: str      x24, [sp, #0x20]
+  0x175084: bl       #0xa72f4
+  0x175088: ldr      x0, [sp, #0x20]
+  0x17508c: cmp      x0, x24
+  0x175090: b.eq     #0x1750a0
+  0x175094: cbz      x0, #0x1750b4
+  0x175098: mov      w8, #0x28
+  0x17509c: b        #0x1750a8
+  0x1750a0: mov      w8, #0x20
+  0x1750a4: mov      x0, sp
+  0x1750a8: ldr      x9, [x0]
+  0x1750ac: ldr      x8, [x9, x8]
+  0x1750b0: blr      x8
+  0x1750b4: ldr      x8, [x22]
+  0x1750b8: mov      x24, x22
+  0x1750bc: mov      x20, x22
+  0x1750c0: cbnz     x8, #0x1750d4
+  0x1750c4: b        #0x1750f8
+  0x1750c8: ldr      x8, [x20]
+  0x1750cc: mov      x24, x20
+  0x1750d0: cbz      x8, #0x1750f8
+  0x1750d4: mov      x20, x8
+  0x1750d8: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x1750dc: cmp      w8, #0xb0
+  0x1750e0: b.hs     #0x1750c8
+  0x1750e4: cmp      w8, #0xaf
+  0x1750e8: b.eq     #0x17514c
+  0x1750ec: ldr      x8, [x20, #8]
+  0x1750f0: cbnz     x8, #0x1750d4
+  0x1750f4: add      x24, x20, #8
+  0x1750f8: mov      w0, #0x60
+  0x1750fc: mov      x25, x20
+  0x175100: bl       #0x1c2850  ; -> _Znwm
+  0x175104: mov      w8, #0xaf
+  0x175108: str      xzr, [x0, #0x50]
+  0x17510c: mov      x20, x0
+  0x175110: str      w8, [x0, #0x20]
+  0x175114: mov      x1, x0
+  0x175118: stp      xzr, xzr, [x0]
+  0x17511c: str      x25, [x0, #0x10]
+  0x175120: str      x0, [x24]
+  0x175124: ldr      x8, [x19, #8]
+  0x175128: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x17512c: cbz      x8, #0x175138
+  0x175130: str      x8, [x19, #8]
+  0x175134: ldr      x1, [x24]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x175138: ldr      x0, [x19, #0x10]
+  0x17513c: bl       #0x9d470
+  0x175140: ldr      x8, [x19, #0x18]
+  0x175144: add      x8, x8, #1  ; @0x1ce001
+  0x175148: str      x8, [x19, #0x18]
+  0x17514c: adrp     x8, #0x1ce000
+  0x175150: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x175154: mov      x24, sp
+  0x175158: ldr      x8, [x8, #0xea0]  ; GOT[0x1ceea0] -> _ZN6icomon8protocol18ICBleScaleProtocol16decodeNewADCDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x17515c: mov      x0, sp
+  0x175160: add      x1, x20, #0x30
+  0x175164: stp      xzr, x19, [sp, #0x10]
+  0x175168: stp      x9, x8, [sp]
+  0x17516c: str      x24, [sp, #0x20]
+  0x175170: bl       #0xa72f4
+  0x175174: ldr      x0, [sp, #0x20]
+  0x175178: cmp      x0, x24
+  0x17517c: b.eq     #0x17518c
+  0x175180: cbz      x0, #0x1751a0
+  0x175184: mov      w8, #0x28
+  0x175188: b        #0x175194
+  0x17518c: mov      w8, #0x20
+  0x175190: mov      x0, sp
+  0x175194: ldr      x9, [x0]
+  0x175198: ldr      x8, [x9, x8]
+  0x17519c: blr      x8
+  0x1751a0: ldr      x8, [x22]
+  0x1751a4: mov      x20, x22
+  0x1751a8: cbnz     x8, #0x1751bc
+  0x1751ac: b        #0x1751e0
+  0x1751b0: ldr      x8, [x20]
+  0x1751b4: mov      x22, x20
+  0x1751b8: cbz      x8, #0x1751e0
+  0x1751bc: mov      x20, x8
+  0x1751c0: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x1751c4: cmp      w8, #0xa9
+  0x1751c8: b.hs     #0x1751b0
+  0x1751cc: cmp      w8, #0xa8
+  0x1751d0: b.eq     #0x175234
+  0x1751d4: ldr      x8, [x20, #8]
+  0x1751d8: cbnz     x8, #0x1751bc
+  0x1751dc: add      x22, x20, #8
+  0x1751e0: mov      w0, #0x60
+  0x1751e4: mov      x24, x20
+  0x1751e8: bl       #0x1c2850  ; -> _Znwm
+  0x1751ec: mov      w8, #0xa8
+  0x1751f0: str      xzr, [x0, #0x50]
+  0x1751f4: mov      x20, x0
+  0x1751f8: str      w8, [x0, #0x20]
+  0x1751fc: mov      x1, x0
+  0x175200: stp      xzr, xzr, [x0]
+  0x175204: str      x24, [x0, #0x10]
+  0x175208: str      x0, [x22]
+  0x17520c: ldr      x8, [x19, #8]
+  0x175210: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x175214: cbz      x8, #0x175220
+  0x175218: str      x8, [x19, #8]
+  0x17521c: ldr      x1, [x22]
+  0x175220: ldr      x0, [x19, #0x10]
+  0x175224: bl       #0x9d470
+  0x175228: ldr      x8, [x19, #0x18]
+  0x17522c: add      x8, x8, #1  ; @0x1ce001
+  0x175230: str      x8, [x19, #0x18]
+  0x175234: adrp     x8, #0x1ce000
+  0x175238: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x17523c: mov      x22, sp
+  0x175240: ldr      x8, [x8, #0xea8]  ; GOT[0x1ceea8] -> _ZN6icomon8protocol18ICBleScaleProtocol20decodeNewHistoryDataEPhjRNSt6__ndk13mapINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_7ICValueENS3_4lessISA_EENS8_INS3_4pairIKSA_SB_EEEEEEj
+  0x175244: mov      x0, sp
+  0x175248: add      x1, x20, #0x30
+  0x17524c: stp      xzr, x19, [sp, #0x10]
+  0x175250: stp      x9, x8, [sp]
+  0x175254: str      x22, [sp, #0x20]
+  0x175258: bl       #0xa72f4
+  0x17525c: ldr      x0, [sp, #0x20]
+  0x175260: cmp      x0, x22
+  0x175264: b.eq     #0x175274
+  0x175268: cbz      x0, #0x175288
+  0x17526c: mov      w8, #0x28
+  0x175270: b        #0x17527c
+  0x175274: mov      w8, #0x20
+  0x175278: mov      x0, sp
+  0x17527c: ldr      x9, [x0]
+  0x175280: ldr      x8, [x9, x8]
+  0x175284: blr      x8
+  0x175288: mov      x22, x19
+  0x17528c: ldr      x8, [x22, #0x28]!
+  0x175290: mov      x23, x22
+  0x175294: mov      x20, x22
+  0x175298: cbnz     x8, #0x1752ac
+  0x17529c: b        #0x1752cc
+  0x1752a0: ldr      x8, [x20]
+  0x1752a4: mov      x23, x20
+  0x1752a8: cbz      x8, #0x1752cc
+  0x1752ac: mov      x20, x8
+  0x1752b0: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x1752b4: cmp      w8, #2
+  0x1752b8: b.hs     #0x1752a0
+  0x1752bc: cbnz     w8, #0x175320
+  0x1752c0: ldr      x8, [x20, #8]
+  0x1752c4: cbnz     x8, #0x1752ac
+  0x1752c8: add      x23, x20, #8
+  0x1752cc: mov      w0, #0x60
+  0x1752d0: mov      x24, x20
+  0x1752d4: bl       #0x1c2850  ; -> _Znwm
+  0x1752d8: mov      w8, #1
+  0x1752dc: str      xzr, [x0, #0x50]
+  0x1752e0: mov      x20, x0
+  0x1752e4: str      w8, [x0, #0x20]
+  0x1752e8: mov      x1, x0
+  0x1752ec: stp      xzr, xzr, [x0]
+  0x1752f0: str      x24, [x0, #0x10]
+  0x1752f4: str      x0, [x23]
+  0x1752f8: ldr      x8, [x19, #0x20]
+  0x1752fc: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x175300: cbz      x8, #0x17530c
+  0x175304: str      x8, [x19, #0x20]
+  0x175308: ldr      x1, [x23]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x17530c: ldr      x0, [x19, #0x28]
+  0x175310: bl       #0x9d470
+  0x175314: ldr      x8, [x19, #0x30]
+  0x175318: add      x8, x8, #1  ; @0x1ce001
+  0x17531c: str      x8, [x19, #0x30]
+  0x175320: adrp     x8, #0x1ce000
+  0x175324: adrp     x23, #0x1ce000
+  0x175328: mov      x24, sp
+  0x17532c: ldr      x8, [x8, #0xeb0]  ; GOT[0x1ceeb0] -> _ZN6icomon8protocol18ICBleScaleProtocol22encodeApplyHistoryDataERNS_7ICValueEj
+  0x175330: ldr      x23, [x23, #0xeb8]  ; GOT[0x1ceeb8] -> _ZTVNSt6__ndk110__function6__funcINS_6__bindIMN6icomon8protocol18ICBleScaleProtocolEFNS_6vectorINS4_19_ICDataParserResultENS_9allocatorIS7_EEEERNS3_7ICValueEjEJPS5_RKNS_12placeholders4__phILi1EEERKNSH_ILi2EEEEEENS8_ISO_EEFSA_SC_jEEE
+  0x175334: mov      x0, sp
+  0x175338: add      x1, x20, #0x30
+  0x17533c: stp      xzr, x19, [sp, #0x10]
+  0x175340: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x175344: str      x24, [sp, #0x20]
+  0x175348: stp      x9, x8, [sp]
+  0x17534c: bl       #0xa751c
+  0x175350: ldr      x0, [sp, #0x20]
+  0x175354: cmp      x0, x24
+  0x175358: b.eq     #0x175368
+  0x17535c: cbz      x0, #0x17537c
+  0x175360: mov      w8, #0x28
+  0x175364: b        #0x175370
+  0x175368: mov      w8, #0x20
+  0x17536c: mov      x0, sp
+  0x175370: ldr      x9, [x0]
+  0x175374: ldr      x8, [x9, x8]
+  0x175378: blr      x8
+  0x17537c: ldr      x8, [x22]
+  0x175380: mov      x24, x22
+  0x175384: mov      x20, x22
+  0x175388: cbnz     x8, #0x17539c
+  0x17538c: b        #0x1753c0
+  0x175390: ldr      x8, [x20]
+  0x175394: mov      x24, x20
+  0x175398: cbz      x8, #0x1753c0
+  0x17539c: mov      x20, x8
+  0x1753a0: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x1753a4: cmp      w8, #3
+  0x1753a8: b.hs     #0x175390
+  0x1753ac: cmp      w8, #2
+  0x1753b0: b.eq     #0x175414
+  0x1753b4: ldr      x8, [x20, #8]
+  0x1753b8: cbnz     x8, #0x17539c
+  0x1753bc: add      x24, x20, #8
+  0x1753c0: mov      w0, #0x60
+  0x1753c4: mov      x25, x20
+  0x1753c8: bl       #0x1c2850  ; -> _Znwm
+  0x1753cc: mov      w8, #2
+  0x1753d0: str      xzr, [x0, #0x50]
+  0x1753d4: mov      x20, x0
+  0x1753d8: str      w8, [x0, #0x20]
+  0x1753dc: mov      x1, x0
+  0x1753e0: stp      xzr, xzr, [x0]
+  0x1753e4: str      x25, [x0, #0x10]
+  0x1753e8: str      x0, [x24]
+  0x1753ec: ldr      x8, [x19, #0x20]
+  0x1753f0: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x1753f4: cbz      x8, #0x175400
+  0x1753f8: str      x8, [x19, #0x20]
+  0x1753fc: ldr      x1, [x24]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x175400: ldr      x0, [x19, #0x28]
+  0x175404: bl       #0x9d470
+  0x175408: ldr      x8, [x19, #0x30]
+  0x17540c: add      x8, x8, #1  ; @0x1ce001
+  0x175410: str      x8, [x19, #0x30]
+  0x175414: adrp     x8, #0x1ce000
+  0x175418: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x17541c: mov      x24, sp
+  0x175420: ldr      x8, [x8, #0xec0]  ; GOT[0x1ceec0] -> _ZN6icomon8protocol18ICBleScaleProtocol14encodeUserDataERNS_7ICValueEj
+  0x175424: mov      x0, sp
+  0x175428: add      x1, x20, #0x30
+  0x17542c: stp      xzr, x19, [sp, #0x10]
+  0x175430: stp      x9, x8, [sp]
+  0x175434: str      x24, [sp, #0x20]
+  0x175438: bl       #0xa751c
+  0x17543c: ldr      x0, [sp, #0x20]
+  0x175440: cmp      x0, x24
+  0x175444: b.eq     #0x175454
+  0x175448: cbz      x0, #0x175468
+  0x17544c: mov      w8, #0x28
+  0x175450: b        #0x17545c
+  0x175454: mov      w8, #0x20
+  0x175458: mov      x0, sp
+  0x17545c: ldr      x9, [x0]
+  0x175460: ldr      x8, [x9, x8]
+  0x175464: blr      x8
+  0x175468: ldr      x8, [x22]
+  0x17546c: mov      x24, x22
+  0x175470: mov      x20, x22
+  0x175474: cbnz     x8, #0x175488
+  0x175478: b        #0x1754ac
+  0x17547c: ldr      x8, [x20]
+  0x175480: mov      x24, x20
+  0x175484: cbz      x8, #0x1754ac
+  0x175488: mov      x20, x8
+  0x17548c: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x175490: cmp      w8, #4
+  0x175494: b.hs     #0x17547c
+  0x175498: cmp      w8, #3
+  0x17549c: b.eq     #0x175500
+  0x1754a0: ldr      x8, [x20, #8]
+  0x1754a4: cbnz     x8, #0x175488
+  0x1754a8: add      x24, x20, #8
+  0x1754ac: mov      w0, #0x60
+  0x1754b0: mov      x25, x20
+  0x1754b4: bl       #0x1c2850  ; -> _Znwm
+  0x1754b8: mov      w8, #3
+  0x1754bc: str      xzr, [x0, #0x50]
+  0x1754c0: mov      x20, x0
+  0x1754c4: str      w8, [x0, #0x20]
+  0x1754c8: mov      x1, x0
+  0x1754cc: stp      xzr, xzr, [x0]
+  0x1754d0: str      x25, [x0, #0x10]
+  0x1754d4: str      x0, [x24]
+  0x1754d8: ldr      x8, [x19, #0x20]
+  0x1754dc: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x1754e0: cbz      x8, #0x1754ec
+  0x1754e4: str      x8, [x19, #0x20]
+  0x1754e8: ldr      x1, [x24]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x1754ec: ldr      x0, [x19, #0x28]
+  0x1754f0: bl       #0x9d470
+  0x1754f4: ldr      x8, [x19, #0x30]
+  0x1754f8: add      x8, x8, #1  ; @0x1ce001
+  0x1754fc: str      x8, [x19, #0x30]
+  0x175500: adrp     x8, #0x1ce000
+  0x175504: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x175508: mov      x24, sp
+  0x17550c: ldr      x8, [x8, #0xec8]  ; GOT[0x1ceec8] -> _ZN6icomon8protocol18ICBleScaleProtocol14encodeTimeDataERNS_7ICValueEj
+  0x175510: mov      x0, sp
+  0x175514: add      x1, x20, #0x30
+  0x175518: stp      xzr, x19, [sp, #0x10]
+  0x17551c: stp      x9, x8, [sp]
+  0x175520: str      x24, [sp, #0x20]
+  0x175524: bl       #0xa751c
+  0x175528: ldr      x0, [sp, #0x20]
+  0x17552c: cmp      x0, x24
+  0x175530: b.eq     #0x175540
+  0x175534: cbz      x0, #0x175554
+  0x175538: mov      w8, #0x28
+  0x17553c: b        #0x175548
+  0x175540: mov      w8, #0x20
+  0x175544: mov      x0, sp
+  0x175548: ldr      x9, [x0]
+  0x17554c: ldr      x8, [x9, x8]
+  0x175550: blr      x8
+  0x175554: ldr      x8, [x22]
+  0x175558: mov      x24, x22
+  0x17555c: mov      x20, x22
+  0x175560: cbnz     x8, #0x175574
+  0x175564: b        #0x175598
+  0x175568: ldr      x8, [x20]
+  0x17556c: mov      x24, x20
+  0x175570: cbz      x8, #0x175598
+  0x175574: mov      x20, x8
+  0x175578: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x17557c: cmp      w8, #5
+  0x175580: b.hs     #0x175568
+  0x175584: cmp      w8, #4
+  0x175588: b.eq     #0x1755ec
+  0x17558c: ldr      x8, [x20, #8]
+  0x175590: cbnz     x8, #0x175574
+  0x175594: add      x24, x20, #8
+  0x175598: mov      w0, #0x60
+  0x17559c: mov      x25, x20
+  0x1755a0: bl       #0x1c2850  ; -> _Znwm
+  0x1755a4: mov      w8, #4
+  0x1755a8: str      xzr, [x0, #0x50]
+  0x1755ac: mov      x20, x0
+  0x1755b0: str      w8, [x0, #0x20]
+  0x1755b4: mov      x1, x0
+  0x1755b8: stp      xzr, xzr, [x0]
+  0x1755bc: str      x25, [x0, #0x10]
+  0x1755c0: str      x0, [x24]
+  0x1755c4: ldr      x8, [x19, #0x20]
+  0x1755c8: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x1755cc: cbz      x8, #0x1755d8
+  0x1755d0: str      x8, [x19, #0x20]
+  0x1755d4: ldr      x1, [x24]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x1755d8: ldr      x0, [x19, #0x28]
+  0x1755dc: bl       #0x9d470
+  0x1755e0: ldr      x8, [x19, #0x30]
+  0x1755e4: add      x8, x8, #1  ; @0x1ce001
+  0x1755e8: str      x8, [x19, #0x30]
+  0x1755ec: adrp     x8, #0x1ce000
+  0x1755f0: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x1755f4: mov      x24, sp
+  0x1755f8: ldr      x8, [x8, #0xed0]  ; GOT[0x1ceed0] -> _ZN6icomon8protocol18ICBleScaleProtocol14encodeUnitDataERNS_7ICValueEj
+  0x1755fc: mov      x0, sp
+  0x175600: add      x1, x20, #0x30
+  0x175604: stp      xzr, x19, [sp, #0x10]
+  0x175608: stp      x9, x8, [sp]
+  0x17560c: str      x24, [sp, #0x20]
+  0x175610: bl       #0xa751c
+  0x175614: ldr      x0, [sp, #0x20]
+  0x175618: cmp      x0, x24
+  0x17561c: b.eq     #0x17562c
+  0x175620: cbz      x0, #0x175640
+  0x175624: mov      w8, #0x28
+  0x175628: b        #0x175634
+  0x17562c: mov      w8, #0x20
+  0x175630: mov      x0, sp
+  0x175634: ldr      x9, [x0]
+  0x175638: ldr      x8, [x9, x8]
+  0x17563c: blr      x8
+  0x175640: ldr      x8, [x22]
+  0x175644: mov      x24, x22
+  0x175648: mov      x20, x22
+  0x17564c: cbnz     x8, #0x175660
+  0x175650: b        #0x175684
+  0x175654: ldr      x8, [x20]
+  0x175658: mov      x24, x20
+  0x17565c: cbz      x8, #0x175684
+  0x175660: mov      x20, x8
+  0x175664: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x175668: cmp      w8, #6
+  0x17566c: b.hs     #0x175654
+  0x175670: cmp      w8, #5
+  0x175674: b.eq     #0x1756d8
+  0x175678: ldr      x8, [x20, #8]
+  0x17567c: cbnz     x8, #0x175660
+  0x175680: add      x24, x20, #8
+  0x175684: mov      w0, #0x60
+  0x175688: mov      x25, x20
+  0x17568c: bl       #0x1c2850  ; -> _Znwm
+  0x175690: mov      w8, #5
+  0x175694: str      xzr, [x0, #0x50]
+  0x175698: mov      x20, x0
+  0x17569c: str      w8, [x0, #0x20]
+  0x1756a0: mov      x1, x0
+  0x1756a4: stp      xzr, xzr, [x0]
+  0x1756a8: str      x25, [x0, #0x10]
+  0x1756ac: str      x0, [x24]
+  0x1756b0: ldr      x8, [x19, #0x20]
+  0x1756b4: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x1756b8: cbz      x8, #0x1756c4
+  0x1756bc: str      x8, [x19, #0x20]
+  0x1756c0: ldr      x1, [x24]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x1756c4: ldr      x0, [x19, #0x28]
+  0x1756c8: bl       #0x9d470
+  0x1756cc: ldr      x8, [x19, #0x30]
+  0x1756d0: add      x8, x8, #1  ; @0x1ce001
+  0x1756d4: str      x8, [x19, #0x30]
+  0x1756d8: adrp     x8, #0x1ce000
+  0x1756dc: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x1756e0: mov      x24, sp
+  0x1756e4: ldr      x8, [x8, #0xed8]  ; GOT[0x1ceed8] -> _ZN6icomon8protocol18ICBleScaleProtocol15encodePointDataERNS_7ICValueEj
+  0x1756e8: mov      x0, sp
+  0x1756ec: add      x1, x20, #0x30
+  0x1756f0: stp      xzr, x19, [sp, #0x10]
+  0x1756f4: stp      x9, x8, [sp]
+  0x1756f8: str      x24, [sp, #0x20]
+  0x1756fc: bl       #0xa751c
+  0x175700: ldr      x0, [sp, #0x20]
+  0x175704: cmp      x0, x24
+  0x175708: b.eq     #0x175718
+  0x17570c: cbz      x0, #0x17572c
+  0x175710: mov      w8, #0x28
+  0x175714: b        #0x175720
+  0x175718: mov      w8, #0x20
+  0x17571c: mov      x0, sp
+  0x175720: ldr      x9, [x0]
+  0x175724: ldr      x8, [x9, x8]
+  0x175728: blr      x8
+  0x17572c: ldr      x8, [x22]
+  0x175730: mov      x20, x22
+  0x175734: cbnz     x8, #0x175748
+  0x175738: b        #0x17576c
+  0x17573c: ldr      x8, [x20]
+  0x175740: mov      x22, x20
+  0x175744: cbz      x8, #0x17576c
+  0x175748: mov      x20, x8
+  0x17574c: ldr      w8, [x8, #0x20]  ; GOT[0x1ce020] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol20encodeEraseData_0x03ERNS_7ICValueEj
+  0x175750: cmp      w8, #7
+  0x175754: b.hs     #0x17573c
+  0x175758: cmp      w8, #6
+  0x17575c: b.eq     #0x1757c0
+  0x175760: ldr      x8, [x20, #8]
+  0x175764: cbnz     x8, #0x175748
+  0x175768: add      x22, x20, #8
+  0x17576c: mov      w0, #0x60
+  0x175770: mov      x24, x20
+  0x175774: bl       #0x1c2850  ; -> _Znwm
+  0x175778: mov      w8, #6
+  0x17577c: str      xzr, [x0, #0x50]
+  0x175780: mov      x20, x0
+  0x175784: str      w8, [x0, #0x20]
+  0x175788: mov      x1, x0
+  0x17578c: stp      xzr, xzr, [x0]
+  0x175790: str      x24, [x0, #0x10]
+  0x175794: str      x0, [x22]
+  0x175798: ldr      x8, [x19, #0x20]
+  0x17579c: ldr      x8, [x8]  ; GOT[0x1ce000] -> _ZN6icomon8protocol19ICBaseSTOTAProtocol19encodeEnterOTA_0x01ERNS_7ICValueEj
+  0x1757a0: cbz      x8, #0x1757ac
+  0x1757a4: str      x8, [x19, #0x20]
+  0x1757a8: ldr      x1, [x22]
+  0x1757ac: ldr      x0, [x19, #0x28]
+  0x1757b0: bl       #0x9d470
+  0x1757b4: ldr      x8, [x19, #0x30]
+  0x1757b8: add      x8, x8, #1  ; @0x1ce001
+  0x1757bc: str      x8, [x19, #0x30]
+  0x1757c0: adrp     x8, #0x1ce000
+  0x1757c4: add      x9, x23, #0x10  ; @0x1ce010 sym=_ZN6icomon8protocol19ICBaseSTOTAProtocol21encodeRebootData_0x02ERNS_7ICValueEj
+  0x1757c8: mov      x0, sp
+  0x1757cc: ldr      x8, [x8, #0xee0]  ; GOT[0x1ceee0] -> _ZN6icomon8protocol18ICBleScaleProtocol18encodePushTimeDataERNS_7ICValueEj
+  0x1757d0: stp      xzr, x19, [sp, #0x10]
+  0x1757d4: mov      x19, sp
+  0x1757d8: add      x1, x20, #0x30
+  0x1757dc: str      x19, [sp, #0x20]
+  0x1757e0: stp      x9, x8, [sp]
+  0x1757e4: bl       #0xa751c
+  0x1757e8: ldr      x0, [sp, #0x20]
+  0x1757ec: cmp      x0, x19
+  0x1757f0: b.eq     #0x175800
+  0x1757f4: cbz      x0, #0x175814
+  0x1757f8: mov      w8, #0x28
+  0x1757fc: b        #0x175808
+  0x175800: mov      w8, #0x20
+  0x175804: mov      x0, sp
+  0x175808: ldr      x9, [x0]
+  0x17580c: ldr      x8, [x9, x8]
+  0x175810: blr      x8
+  0x175814: ldr      x8, [x21, #0x28]
+  0x175818: ldur     x9, [x29, #-8]
+  0x17581c: cmp      x8, x9
+  0x175820: b.ne     #0x175844
+  0x175824: ldp      x20, x19, [sp, #0x90]
+  0x175828: ldp      x22, x21, [sp, #0x80]
+  0x17582c: ldp      x24, x23, [sp, #0x70]
+  0x175830: ldp      x26, x25, [sp, #0x60]
+  0x175834: ldp      x28, x27, [sp, #0x50]
+  0x175838: ldp      x29, x30, [sp, #0x40]
+  0x17583c: add      sp, sp, #0xa0
+  0x175840: ret      
+  0x175844: bl       #0x1c2a10  ; -> __stack_chk_fail
+
+=== libICBleProtocol.so :: _ZN6icomon8protocol18ICBleScaleProtocol9splitDataEPcj @ 0x18027c (size=308, shown=308B) ===
+  0x18027c: sub      sp, sp, #0x60
+  0x180280: stp      x29, x30, [sp, #0x30]
+  0x180284: stp      x22, x21, [sp, #0x40]
+  0x180288: stp      x20, x19, [sp, #0x50]
+  0x18028c: add      x29, sp, #0x30
+  0x180290: mrs      x22, tpidr_el0
+  0x180294: mov      x19, x8
+  0x180298: mov      w21, w1
+  0x18029c: ldr      x8, [x22, #0x28]
+  0x1802a0: mov      x20, x0
+  0x1802a4: mov      x0, sp
+  0x1802a8: mov      w1, #0x12c
+  0x1802ac: stur     x8, [x29, #-8]
+  0x1802b0: stp      xzr, xzr, [x19]
+  0x1802b4: str      xzr, [x19, #0x10]
+  0x1802b8: bl       #0x1c3130  ; -> _ZN6icomon13MStreamBufferC1Ej
+  0x1802bc: mov      x0, sp
+  0x1802c0: mov      x1, x20
+  0x1802c4: mov      w2, w21
+  0x1802c8: bl       #0x1c30c0  ; -> _ZN6icomon13MStreamBuffer5WriteEPKcj
+  0x1802cc: ldur     s0, [x20, #2]
+  0x1802d0: ldrb     w8, [x20, #6]
+  0x1802d4: ldrb     w9, [x20, #7]
+  0x1802d8: ushll    v0.8h, v0.8b, #0
+  0x1802dc: addv     h0, v0.4h
+  0x1802e0: fmov     w10, s0
+  0x1802e4: add      w8, w10, w8
+  0x1802e8: mov      x0, sp
+  0x1802ec: add      w1, w8, w9
+  0x1802f0: bl       #0x1c3070  ; -> _ZN6icomon13MStreamBuffer9WriteByteEh
+  0x1802f4: mov      x0, sp
+  0x1802f8: bl       #0x1c2a60  ; -> _ZN6icomon13MStreamBuffer6RewindEv
+  0x1802fc: mov      x0, sp
+  0x180300: mov      w1, #1
+  0x180304: bl       #0x1c30f0  ; -> _ZN6icomon13MStreamBuffer9GetBufferEb
+  0x180308: mov      x20, x0
+  0x18030c: mov      x0, sp
+  0x180310: bl       #0x1c3110  ; -> _ZN6icomon13MStreamBuffer7GetSizeEv
+  0x180314: mov      w21, w0
+  0x180318: mov      w0, #0x10
+  0x18031c: bl       #0x1c2850  ; -> _Znwm
+  0x180320: str      x20, [x0]
+  0x180324: add      x8, x0, #0x10
+  0x180328: str      w21, [x0, #8]
+  0x18032c: str      x0, [x19]
+  0x180330: mov      x0, sp
+  0x180334: stp      x8, x8, [x19, #8]
+  0x180338: bl       #0x1c2b70  ; -> _ZN6icomon13MStreamBufferD1Ev
+  0x18033c: ldr      x8, [x22, #0x28]
+  0x180340: ldur     x9, [x29, #-8]
+  0x180344: cmp      x8, x9
+  0x180348: b.ne     #0x1803ac
+  0x18034c: ldp      x20, x19, [sp, #0x50]
+  0x180350: ldp      x22, x21, [sp, #0x40]
+  0x180354: ldp      x29, x30, [sp, #0x30]
+  0x180358: add      sp, sp, #0x60
+  0x18035c: ret      
+  0x180360: b        #0x180374
+  0x180364: mov      x20, x0
+  0x180368: mov      x21, xzr
+  0x18036c: b        #0x18037c
+  0x180370: b        #0x180374
+  0x180374: ldr      x21, [x19]
+  0x180378: mov      x20, x0
+  0x18037c: mov      x0, sp
+  0x180380: bl       #0x1c2b70  ; -> _ZN6icomon13MStreamBufferD1Ev
+  0x180384: cbz      x21, #0x180394
+  0x180388: mov      x0, x21
+  0x18038c: str      x21, [x19, #8]
+  0x180390: bl       #0x1c29f0  ; -> _ZdlPv
+  0x180394: ldr      x8, [x22, #0x28]
+  0x180398: ldur     x9, [x29, #-8]
+  0x18039c: cmp      x8, x9
+  0x1803a0: b.ne     #0x1803ac
+  0x1803a4: mov      x0, x20
+  0x1803a8: bl       #0x1be96c
+  0x1803ac: bl       #0x1c2a10  ; -> __stack_chk_fail
+

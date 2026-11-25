@@ -1,0 +1,106 @@
+[
+  {
+    "apk": "split_config.arm64_v8a.apk",
+    "zip_entry": "lib/arm64-v8a/libAesJni.so",
+    "name": "libAesJni.so",
+    "size_bytes": 22432,
+    "sha256": "61430B9E7B81B4EC69F7BFF8E53C38F5731B2A30851384B088E167970D2EE0F6",
+    "local_path": "analysis/native-libraries/arm64-v8a/libAesJni.so"
+  },
+  {
+    "apk": "split_config.arm64_v8a.apk",
+    "zip_entry": "lib/arm64-v8a/libICBleProtocol.so",
+    "name": "libICBleProtocol.so",
+    "size_bytes": 1886056,
+    "sha256": "A3AEC3A3C8AEBC3B614F7E5ECA8526D270677243F92F40F3F6251CEABF4B8E7C",
+    "local_path": "analysis/native-libraries/arm64-v8a/libICBleProtocol.so"
+  },
+  {
+    "apk": "split_config.arm64_v8a.apk",
+    "zip_entry": "lib/arm64-v8a/libICBodyFatAlgorithms.so",
+    "name": "libICBodyFatAlgorithms.so",
+    "size_bytes": 690848,
+    "sha256": "6DA49045FD8E8BB97CE9A5D9B1378601F2B9C2161463370C53701CAAEE30D060",
+    "local_path": "analysis/native-libraries/arm64-v8a/libICBodyFatAlgorithms.so"
+  },
+  {
+    "apk": "split_config.arm64_v8a.apk",
+    "zip_entry": "lib/arm64-v8a/libICLogger.so",
+    "name": "libICLogger.so",
+    "size_bytes": 1075368,
+    "sha256": "3830750998AF772EFBEFABECD21561AD6D9987EBD909556CAB5D973C4C1B594A",
+    "local_path": "analysis/native-libraries/arm64-v8a/libICLogger.so"
+  },
+  {
+    "apk": "split_config.arm64_v8a.apk",
+    "zip_entry": "lib/arm64-v8a/libaicare-lib.so",
+    "name": "libaicare-lib.so",
+    "size_bytes": 122344,
+    "sha256": "27F7B19A223BAC35AFB6292C5B807E191A1A84634F4545AC5271348AA5363FB6",
+    "local_path": "analysis/native-libraries/arm64-v8a/libaicare-lib.so"
+  },
+  {
+    "apk": "split_config.arm64_v8a.apk",
+    "zip_entry": "lib/arm64-v8a/libalgorithm-lib.so",
+    "name": "libalgorithm-lib.so",
+    "size_bytes": 121280,
+    "sha256": "9B25BEB44553C3F2DFA4376C26F8CBF6EA364A1CFA9DA8584BA3AB32CDCE87C3",
+    "local_path": "analysis/native-libraries/arm64-v8a/libalgorithm-lib.so"
+  },
+  {
+    "apk": "split_config.arm64_v8a.apk",
+    "zip_entry": "lib/arm64-v8a/libchipsea_bias_v331.so",
+    "name": "libchipsea_bias_v331.so",
+    "size_bytes": 22208,
+    "sha256": "9D382469946B105187D745FFBB298C81A819963033721D9A117472319809AF01",
+    "local_path": "analysis/native-libraries/arm64-v8a/libchipsea_bias_v331.so"
+  },
+  {
+    "apk": "split_config.arm64_v8a.apk",
+    "zip_entry": "lib/arm64-v8a/libcountjni.so",
+    "name": "libcountjni.so",
+    "size_bytes": 46944,
+    "sha256": "FA245C6F83881830D7E8C0C45A2B0F44561385C844236780339005A832D848C2",
+    "local_path": "analysis/native-libraries/arm64-v8a/libcountjni.so"
+  },
+  {
+    "apk": "split_config.arm64_v8a.apk",
+    "zip_entry": "lib/arm64-v8a/libminilzo.so",
+    "name": "libminilzo.so",
+    "size_bytes": 235576,
+    "sha256": "028D75D9E302AB2B04EA9DCDC982605FC8317CC6403C65CAB82FB6ACE518A5D3",
+    "local_path": "analysis/native-libraries/arm64-v8a/libminilzo.so"
+  },
+  {
+    "apk": "split_config.arm64_v8a.apk",
+    "zip_entry": "lib/arm64-v8a/librealm-jni.so",
+    "name": "librealm-jni.so",
+    "size_bytes": 11048416,
+    "sha256": "D00E880FA7D2BA2D08798B5D8E4DF497B0ADAAA9D71C6F7D47A1A3BA78CA0A0D",
+    "local_path": "analysis/native-libraries/arm64-v8a/librealm-jni.so"
+  },
+  {
+    "apk": "split_config.arm64_v8a.apk",
+    "zip_entry": "lib/arm64-v8a/librealmc.so",
+    "name": "librealmc.so",
+    "size_bytes": 12156648,
+    "sha256": "B7EFAB7537ED532ECCA1DCA6FE18878F4F06F3BC78B9FBA65A69ED53BA8F1E1C",
+    "local_path": "analysis/native-libraries/arm64-v8a/librealmc.so"
+  },
+  {
+    "apk": "split_config.arm64_v8a.apk",
+    "zip_entry": "lib/arm64-v8a/libtensorflowlite_gpu_jni.so",
+    "name": "libtensorflowlite_gpu_jni.so",
+    "size_bytes": 2025864,
+    "sha256": "B508B7E9B286718883665F6319F5478A14CD1C5D0109896610ACCC3D807E49A1",
+    "local_path": "analysis/native-libraries/arm64-v8a/libtensorflowlite_gpu_jni.so"
+  },
+  {
+    "apk": "split_config.arm64_v8a.apk",
+    "zip_entry": "lib/arm64-v8a/libtensorflowlite_jni.so",
+    "name": "libtensorflowlite_jni.so",
+    "size_bytes": 3549384,
+    "sha256": "CFECB1F2DA022A555DC916FD890DF385221034CC3BD27365706A3F91847A1990",
+    "local_path": "analysis/native-libraries/arm64-v8a/libtensorflowlite_jni.so"
+  }
+]

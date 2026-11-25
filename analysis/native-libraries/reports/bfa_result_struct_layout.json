@@ -1,0 +1,618 @@
+[
+  {
+    "key": "bmi",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x0",
+    "result_offset_dec": 0,
+    "load_kind": "ldr d",
+    "insn_addr": "0x70d88"
+  },
+  {
+    "key": "bfr",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x8",
+    "result_offset_dec": 8,
+    "load_kind": "ldr d",
+    "insn_addr": "0x70e50"
+  },
+  {
+    "key": "muscle",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x10",
+    "result_offset_dec": 16,
+    "load_kind": "ldr d",
+    "insn_addr": "0x70f14"
+  },
+  {
+    "key": "subcutfat",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x18",
+    "result_offset_dec": 24,
+    "load_kind": "ldr d",
+    "insn_addr": "0x70fd8"
+  },
+  {
+    "key": "vfal",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x20",
+    "result_offset_dec": 32,
+    "load_kind": "ldr d",
+    "insn_addr": "0x71094"
+  },
+  {
+    "key": "bone",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x28",
+    "result_offset_dec": 40,
+    "load_kind": "ldr d",
+    "insn_addr": "0x71150"
+  },
+  {
+    "key": "water",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x30",
+    "result_offset_dec": 48,
+    "load_kind": "ldr d",
+    "insn_addr": "0x71210"
+  },
+  {
+    "key": "protein",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x38",
+    "result_offset_dec": 56,
+    "load_kind": "ldr d",
+    "insn_addr": "0x712d8"
+  },
+  {
+    "key": "sm",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x40",
+    "result_offset_dec": 64,
+    "load_kind": "ldr d",
+    "insn_addr": "0x71390"
+  },
+  {
+    "key": "bmr",
+    "icvalue_ctor": "i",
+    "result_offset_hex": "0x48",
+    "result_offset_dec": 72,
+    "load_kind": "ldr w",
+    "insn_addr": "0x71448"
+  },
+  {
+    "key": "age",
+    "icvalue_ctor": "i",
+    "result_offset_hex": "0x4c",
+    "result_offset_dec": 76,
+    "load_kind": "ldr w",
+    "insn_addr": "0x71500"
+  },
+  {
+    "key": "leftArmM",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0xa0",
+    "result_offset_dec": 160,
+    "load_kind": "ldr d",
+    "insn_addr": "0x715c8"
+  },
+  {
+    "key": "leftArmMuscleMass",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0xa8",
+    "result_offset_dec": 168,
+    "load_kind": "ldr d",
+    "insn_addr": "0x7168c"
+  },
+  {
+    "key": "leftArmBodyfatPercentage",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x90",
+    "result_offset_dec": 144,
+    "load_kind": "ldr d",
+    "insn_addr": "0x71768"
+  },
+  {
+    "key": "leftArmBodyfatMass",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x98",
+    "result_offset_dec": 152,
+    "load_kind": "ldr d",
+    "insn_addr": "0x71830"
+  },
+  {
+    "key": "leftLegM",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x60",
+    "result_offset_dec": 96,
+    "load_kind": "ldr d",
+    "insn_addr": "0x718f8"
+  },
+  {
+    "key": "leftLegMuscleMass",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x68",
+    "result_offset_dec": 104,
+    "load_kind": "ldr d",
+    "insn_addr": "0x719bc"
+  },
+  {
+    "key": "leftLegBodyfatPercentage",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x50",
+    "result_offset_dec": 80,
+    "load_kind": "ldr d",
+    "insn_addr": "0x71a90"
+  },
+  {
+    "key": "leftLegBodyfatMass",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x58",
+    "result_offset_dec": 88,
+    "load_kind": "ldr d",
+    "insn_addr": "0x71b58"
+  },
+  {
+    "key": "rightArm",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0xc0",
+    "result_offset_dec": 192,
+    "load_kind": "ldr d",
+    "insn_addr": "0x71c20"
+  },
+  {
+    "key": "rightArmMuscleMass",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0xc8",
+    "result_offset_dec": 200,
+    "load_kind": "ldr d",
+    "insn_addr": "0x71ce8"
+  },
+  {
+    "key": "rightArmBodyfatPercentage",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0xb0",
+    "result_offset_dec": 176,
+    "load_kind": "ldr d",
+    "insn_addr": "0x71dc4"
+  },
+  {
+    "key": "rightArmBodyfatMass",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0xb8",
+    "result_offset_dec": 184,
+    "load_kind": "ldr d",
+    "insn_addr": "0x71e90"
+  },
+  {
+    "key": "rightLeg",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x80",
+    "result_offset_dec": 128,
+    "load_kind": "ldr d",
+    "insn_addr": "0x71f58"
+  },
+  {
+    "key": "rightLegMuscleMass",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x88",
+    "result_offset_dec": 136,
+    "load_kind": "ldr d",
+    "insn_addr": "0x72020"
+  },
+  {
+    "key": "rightLegBodyfatPercentage",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x70",
+    "result_offset_dec": 112,
+    "load_kind": "ldr d",
+    "insn_addr": "0x720f4"
+  },
+  {
+    "key": "rightLegBodyfatMass",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x78",
+    "result_offset_dec": 120,
+    "load_kind": "ldr d",
+    "insn_addr": "0x721c0"
+  },
+  {
+    "key": "trunkMuscle",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0xe0",
+    "result_offset_dec": 224,
+    "load_kind": "ldr d",
+    "insn_addr": "0x7228c"
+  },
+  {
+    "key": "trunkMus",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0xe8",
+    "result_offset_dec": 232,
+    "load_kind": "ldr d",
+    "insn_addr": "0x72354"
+  },
+  {
+    "key": "trunkBodyfatPercentage",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0xd0",
+    "result_offset_dec": 208,
+    "load_kind": "ldr d",
+    "insn_addr": "0x7241c"
+  },
+  {
+    "key": "trunkBodyfatMass",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0xd8",
+    "result_offset_dec": 216,
+    "load_kind": "ldr d",
+    "insn_addr": "0x724dc"
+  },
+  {
+    "key": "bodyScore",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0xf0",
+    "result_offset_dec": 240,
+    "load_kind": "ldr d",
+    "insn_addr": "0x725a0"
+  },
+  {
+    "key": "bodyType",
+    "icvalue_ctor": "i",
+    "result_offset_hex": "0x118",
+    "result_offset_dec": 280,
+    "load_kind": "ldr w",
+    "insn_addr": "0x72664"
+  },
+  {
+    "key": "bfmControl",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x100",
+    "result_offset_dec": 256,
+    "load_kind": "ldr d",
+    "insn_addr": "0x7272c"
+  },
+  {
+    "key": "ffmControl",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x108",
+    "result_offset_dec": 264,
+    "load_kind": "ldr d",
+    "insn_addr": "0x727f4"
+  },
+  {
+    "key": "weightCo",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x110",
+    "result_offset_dec": 272,
+    "load_kind": "ldr d",
+    "insn_addr": "0x728bc"
+  },
+  {
+    "key": "weightTarget",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0xf8",
+    "result_offset_dec": 248,
+    "load_kind": "ldr d",
+    "insn_addr": "0x72988"
+  },
+  {
+    "key": "code",
+    "icvalue_ctor": "i",
+    "result_offset_hex": "0x248",
+    "result_offset_dec": 584,
+    "load_kind": "ldr w",
+    "insn_addr": "0x72a44"
+  },
+  {
+    "key": "bfmStandard",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x128",
+    "result_offset_dec": 296,
+    "load_kind": "ldr d",
+    "insn_addr": "0x72b10"
+  },
+  {
+    "key": "bmiStandard",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x138",
+    "result_offset_dec": 312,
+    "load_kind": "ldr d",
+    "insn_addr": "0x72bdc"
+  },
+  {
+    "key": "bfpStandard",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x130",
+    "result_offset_dec": 304,
+    "load_kind": "ldr d",
+    "insn_addr": "0x72ca8"
+  },
+  {
+    "key": "bmrStandard",
+    "icvalue_ctor": "i",
+    "result_offset_hex": "0x150",
+    "result_offset_dec": 336,
+    "load_kind": "ldr w",
+    "insn_addr": "0x72d74"
+  },
+  {
+    "key": "weightSt",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x120",
+    "result_offset_dec": 288,
+    "load_kind": "ldr d",
+    "insn_addr": "0x72e3c"
+  },
+  {
+    "key": "ffmStandard",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x148",
+    "result_offset_dec": 328,
+    "load_kind": "ldr d",
+    "insn_addr": "0x72f08"
+  },
+  {
+    "key": "smmStandard",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x140",
+    "result_offset_dec": 320,
+    "load_kind": "ldr d",
+    "insn_addr": "0x72fd4"
+  },
+  {
+    "key": "smi",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x1f0",
+    "result_offset_dec": 496,
+    "load_kind": "ldr d",
+    "insn_addr": "0x7308c"
+  },
+  {
+    "key": "obesityD",
+    "icvalue_ctor": "i",
+    "result_offset_hex": "0x1f8",
+    "result_offset_dec": 504,
+    "load_kind": "ldr w",
+    "insn_addr": "0x73154"
+  },
+  {
+    "key": "whr",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x200",
+    "result_offset_dec": 512,
+    "load_kind": "ldr d",
+    "insn_addr": "0x7320c"
+  },
+  {
+    "key": "armBalance",
+    "icvalue_ctor": "i",
+    "result_offset_hex": "0x208",
+    "result_offset_dec": 520,
+    "load_kind": "ldr w",
+    "insn_addr": "0x732d4"
+  },
+  {
+    "key": "legBalance",
+    "icvalue_ctor": "i",
+    "result_offset_hex": "0x20c",
+    "result_offset_dec": 524,
+    "load_kind": "ldr w",
+    "insn_addr": "0x7339c"
+  },
+  {
+    "key": "armAndLegBalance",
+    "icvalue_ctor": "i",
+    "result_offset_hex": "0x210",
+    "result_offset_dec": 528,
+    "load_kind": "ldr w",
+    "insn_addr": "0x7345c"
+  },
+  {
+    "key": "waist",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x218",
+    "result_offset_dec": 536,
+    "load_kind": "ldr d",
+    "insn_addr": "0x7351c"
+  },
+  {
+    "key": "chest",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x220",
+    "result_offset_dec": 544,
+    "load_kind": "ldr d",
+    "insn_addr": "0x735dc"
+  },
+  {
+    "key": "hip",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x228",
+    "result_offset_dec": 552,
+    "load_kind": "ldr d",
+    "insn_addr": "0x73694"
+  },
+  {
+    "key": "arm",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x230",
+    "result_offset_dec": 560,
+    "load_kind": "ldr d",
+    "insn_addr": "0x7374c"
+  },
+  {
+    "key": "thigh",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x238",
+    "result_offset_dec": 568,
+    "load_kind": "ldr d",
+    "insn_addr": "0x7380c"
+  },
+  {
+    "key": "neck",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x240",
+    "result_offset_dec": 576,
+    "load_kind": "ldr d",
+    "insn_addr": "0x738c8"
+  },
+  {
+    "key": "bmi_max",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x158",
+    "result_offset_dec": 344,
+    "load_kind": "ldr d",
+    "insn_addr": "0x73990"
+  },
+  {
+    "key": "bmi_min",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x160",
+    "result_offset_dec": 352,
+    "load_kind": "ldr d",
+    "insn_addr": "0x73a58"
+  },
+  {
+    "key": "bfm_max",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x168",
+    "result_offset_dec": 360,
+    "load_kind": "ldr d",
+    "insn_addr": "0x73b20"
+  },
+  {
+    "key": "bfm_min",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x170",
+    "result_offset_dec": 368,
+    "load_kind": "ldr d",
+    "insn_addr": "0x73be8"
+  },
+  {
+    "key": "bfp_max",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x178",
+    "result_offset_dec": 376,
+    "load_kind": "ldr d",
+    "insn_addr": "0x73cb0"
+  },
+  {
+    "key": "bfp_min",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x180",
+    "result_offset_dec": 384,
+    "load_kind": "ldr d",
+    "insn_addr": "0x73d78"
+  },
+  {
+    "key": "weight_max",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x188",
+    "result_offset_dec": 392,
+    "load_kind": "ldr d",
+    "insn_addr": "0x73e40"
+  },
+  {
+    "key": "weight_min",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x190",
+    "result_offset_dec": 400,
+    "load_kind": "ldr d",
+    "insn_addr": "0x73f08"
+  },
+  {
+    "key": "smm_max",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x198",
+    "result_offset_dec": 408,
+    "load_kind": "ldr d",
+    "insn_addr": "0x73fd0"
+  },
+  {
+    "key": "smm_min",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x1a0",
+    "result_offset_dec": 416,
+    "load_kind": "ldr d",
+    "insn_addr": "0x74098"
+  },
+  {
+    "key": "bone_max",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x1a8",
+    "result_offset_dec": 424,
+    "load_kind": "ldr d",
+    "insn_addr": "0x7415c"
+  },
+  {
+    "key": "bone_min",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x1b0",
+    "result_offset_dec": 432,
+    "load_kind": "ldr d",
+    "insn_addr": "0x74220"
+  },
+  {
+    "key": "waterMas",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x1c0",
+    "result_offset_dec": 448,
+    "load_kind": "ldr d",
+    "insn_addr": "0x742e8"
+  },
+  {
+    "key": "waterMas",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x1c8",
+    "result_offset_dec": 456,
+    "load_kind": "ldr d",
+    "insn_addr": "0x743b0"
+  },
+  {
+    "key": "proteinM",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x1d0",
+    "result_offset_dec": 464,
+    "load_kind": "ldr d",
+    "insn_addr": "0x74478"
+  },
+  {
+    "key": "proteinM",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x1d8",
+    "result_offset_dec": 472,
+    "load_kind": "ldr d",
+    "insn_addr": "0x74540"
+  },
+  {
+    "key": "muscleMa",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x1e0",
+    "result_offset_dec": 480,
+    "load_kind": "ldr d",
+    "insn_addr": "0x74608"
+  },
+  {
+    "key": "muscleMa",
+    "icvalue_ctor": "d",
+    "result_offset_hex": "0x1e8",
+    "result_offset_dec": 488,
+    "load_kind": "ldr d",
+    "insn_addr": "0x746d0"
+  },
+  {
+    "key": "bmr_max",
+    "icvalue_ctor": "i",
+    "result_offset_hex": "0x1b8",
+    "result_offset_dec": 440,
+    "load_kind": "ldr w",
+    "insn_addr": "0x74798"
+  },
+  {
+    "key": "bmr_min",
+    "icvalue_ctor": "i",
+    "result_offset_hex": "0x1bc",
+    "result_offset_dec": 444,
+    "load_kind": "ldr w",
+    "insn_addr": "0x74860"
+  }
+]

@@ -72,7 +72,17 @@ Across the primary Icomon scale protocol workers (`ICWeightScaleWoker`, `ICWeigh
    - All low-level encoding/decoding in Icomon workers delegates via JNI to `cn.icomon.icbleprotocol.ICBleProtocol` (`System.loadLibrary("ICBleProtocol")`) ([ICBleProtocol.java](file:///d:/dr-trust-reverse-engineering/analysis/jadx/sources/cn/icomon/icbleprotocol/ICBleProtocol.java)).
    - Supported `ICBleProtocolVer` values include `ICBleProtocolVerScale` (`100`), `BroadcastScale` (`101`), `BroadcastScaleBM15` (`102`), `ScaleAE` (`103`), `ScaleA4` (`104`), `ScaleNew` (`105`), `ScaleNew2` (`106`), `WeightGeneral` (`107`), `WeightGeneralV2` (`108`), `BalanceScale` (`109`).
    - Decoded notification maps inside `ICWeightScaleNewWorker` include packet type IDs (`package_type`: `0xA0`, `0xA4`, `0xA5`, `0xA6`, `0xA8`, `0xA9`, `0xAD`, `0xC0`, `0xC4`) containing weight fields (`weight_kg`, `weight_lb`, `weight_st`, `weight_g`, `precision_*`), `temperature`, `hr`, `adc`/`adc1`, `dianji` (electrode count), and `bfaType` ([ICWeightScaleNewWorker.smali](file:///d:/dr-trust-reverse-engineering/analysis/apktool/smali_classes4/cn/icomon/icdevicemanager/manager/worker/scale/ICWeightScaleNewWorker.smali#L183-L2565)).
-   - **Why binary framing is still `[Unknown]`**: `input/apk/DrTrust 360.apk` is an Android App Bundle `base.apk` (`requiredSplitTypes="base__abi,base__density"`), so `libICBleProtocol.so` is stored in the device's ABI split APK rather than inside `base.apk`.
+3. **Native `libICBleProtocol.so` Framing & Advertisement Classification [Confirmed in Native Binary / Hypothesis for `SSW526`]**:
+   - **Extracted Library**: `libICBleProtocol.so` (`arm64-v8a`, `1,886,056` B, SHA-256 `A3AEC3A3C8AEBC3B614F7E5ECA8526D270677243F92F40F3F6251CEABF4B8E7C`), `ICBleProtocolFactory::version()` = `"1.1.0_build_615_122fd14_20260907110553"`.
+   - **Advertisement Classification (`ICBleHandler.java:888-895, 1047-1170` + [ICWorkerManager.java](file:///d:/dr-trust-reverse-engineering/analysis/jadx/sources/cn/icomon/icdevicemanager/manager/worker/ICWorkerManager.java#L355-L399))**:
+     - If `FFB0` service UUID is present and 16-byte mfg data has `mfg[14] == 0xAC && mfg[15] == 0x26`, `ICBleHandler` permutes `[14:16] + [8:14] + [0:8]`.
+     - Byte `0` is `0xAC` or `0xCA`; Byte `1` bit 7 selects `Connect` (`0`) vs `Broadcast` (`1`), bits `6..4` (`proto_major`) and bits `3..0` (`device_subtype`) dispatch to `ICWeightScaleWoker` (`ver=100`, `major=0`), `ICWeightScaleNewWorker` (`ver=105`, `major=2, sub=0`), `ICWeightScaleA4Worker` (`ver=104`, `sub in {3..6}`), `ICWeightScale27Worker` (`ver=106`, `sub in {7,9,10}`), or `ICWeightScaleV3Worker` (`ver=107/108`, `sub in {8,11,12,13}`).
+   - **TX Framing & Checksums (`ICBleScaleNewProtocol::splitData @ 0x173a6c`, `ICBleScaleProtocol::splitData @ 0x18027c`)**:
+     - Outgoing `0xAC` packets append a 1-byte checksum `sum(buf[2:8]) & 0xFF` (verified against `encodeUnitData`: `AC <devType> FE 06 <unit> 00 CC <chk>`).
+     - `ICBleScaleGeneralProtocol::checksum @ 0x14e3ac` sums bytes `0..min(16, len-1)` mod 256.
+   - **RX Notification Verification (`ICBleScaleNewProtocol::getProtocolData @ 0x173ba0`)**:
+     - Reads opcode `cmd = (int8)buf[1]`; when `cmd < 0`, skips 6 bytes, handles `0xA3`/`0xA5` 6-byte short vs 18-byte frames, XOR-deobfuscates body bytes with `(cmd & 0xFF)`, and checks `(sum(body[:-1]) & 0x1F) == (trailer & 0x1F)`.
+     - Full protocol disassembly notes live in [NATIVE_ANALYSIS_PHASE3.md](file:///d:/dr-trust-reverse-engineering/docs/reverse-engineering/NATIVE_ANALYSIS_PHASE3.md). Live physical `SSW526` capture is still required to confirm which `ICBleProtocolVer` and AD payload hardware `W52625020515735` emits.
 
 ---
 

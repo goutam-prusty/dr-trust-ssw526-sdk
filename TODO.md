@@ -21,11 +21,12 @@
 - [x] Verify Windows host BLE passive scan (`captures/advertisements/smoke_test_scan.json`)
 - [ ] **[User Action Required]** Wake/step onto `SSW526` near laptop to capture its live BLE advertisement & GATT table via `tools/ble/`
 
-## P3 — Phase 3: Android Runtime & Split Native Library Extraction (Waiting on Phone)
-- [x] Create `tools/instrumentation/collect_device_info.ps1` and `tools/instrumentation/capture_logcat.ps1`
-- [ ] **[User Action Required]** Connect Android phone via USB with USB Debugging enabled
-- [ ] Pull ABI split APK from phone (`adb shell pm path com.nurecausa.drtrustscaleconnect` -> `adb pull`) to extract `libICBleProtocol.so` & `libICBodyFatAlgorithms.so` (if present and accessible cleanly without bypassing protections)
-- [ ] Capture `adb logcat` and Android Bluetooth HCI snoop log during a real `SSW526` weigh-in
+## P3 — Phase 3: Android Runtime & Split Native Library Extraction (Prep Complete; Waiting on HCI Snoop & Live Weigh-In)
+- [x] Create `tools/instrumentation/collect_device_info.ps1`, `capture_logcat.ps1`, `pull_split_apks.ps1`, and `collect_bt_snoop.ps1`
+- [x] Connect Android phone `SM-A556E` via USB Debugging and confirm BLE permissions (`ACCESS_FINE_LOCATION`, `BLUETOOTH_SCAN`, `BLUETOOTH_CONNECT`, `BLUETOOTH_ADVERTISE`)
+- [x] Pull base + `arm64-v8a` / `en` / `xxhdpi` split APKs from phone (`input/apk/device_pull/`) and extract all 13 `arm64-v8a` `.so` libraries unchanged
+- [x] Map all JNI exports (`jni_mapping.json`), disassemble `libICBleProtocol.so` & `libICBodyFatAlgorithms.so`, recover 14-input / 77-output structs, and build working Unicorn ARM64 harness (`tools/decoding/native_bfa_harness.py`) + passive Icomon decoder (`tools/ble/icomon_adv_decoder.py`)
+- [ ] **[User Action Required]** Enable `Enable Bluetooth HCI snoop log` in Developer Options on `SM-A556E` (toggle BT OFF/ON), weigh in on `SSW526` in `Dr Trust 360`, and capture `btsnoop_hci.log` (`tools/instrumentation/collect_bt_snoop.ps1 -CaptureBugreport`) + `logcat`
 
 ## P4 — Phase 4 & 5: Protocol & Body-Composition Reconstruction
 - [ ] Decode exact `SSW526` BLE framing (from live capture + `libICBleProtocol.so` analysis)
