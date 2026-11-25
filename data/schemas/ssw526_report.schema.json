@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dr-trust-ssw526-sdk.local/schemas/ssw526_report.schema.json",
+  "title": "SSW526 BodyCompositionReport",
+  "description": "Versioned JSON report schema for independent Dr Trust Legend 526 (SSW526) measurements.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "timestamp",
+    "device",
+    "user_profile",
+    "raw_measurement",
+    "algorithm",
+    "metrics",
+    "native_raw",
+    "validation"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "device": {
+      "type": "object",
+      "required": ["model", "model_identifier", "device_id", "protocol_version", "transport"],
+      "properties": {
+        "model": { "type": "string" },
+        "model_identifier": { "type": "string" },
+        "device_id": { "type": "string" },
+        "protocol_version": { "type": "string" },
+        "transport": { "type": "string" }
+      }
+    },
+    "user_profile": {
+      "type": "object",
+      "required": ["height_cm", "weight_kg", "age", "sex", "people_type", "weight_unit"],
+      "properties": {
+        "height_cm": { "type": "integer", "minimum": 50, "maximum": 260 },
+        "weight_kg": { "type": "number", "minimum": 0 },
+        "age": { "type": "integer", "minimum": 1, "maximum": 120 },
+        "sex": { "type": "integer", "enum": [0, 1, 2] },
+        "people_type": { "type": "integer", "enum": [0, 1] },
+        "weight_unit": { "type": "integer", "enum": [0, 1, 2, 3] },
+        "bfa_type_code": { "type": "integer" },
+        "user_index": { "type": "integer" },
+        "target_weight_kg": { "type": "number" },
+        "last_impedance_ohm": { "type": "number" },
+        "schema_version": { "type": "string" }
+      }
+    },
+    "raw_measurement": {
+      "type": "object",
+      "required": ["weight_kg", "impedance_ohm", "is_stabilized", "electrode_count"],
+      "properties": {
+        "weight_kg": { "type": "number", "minimum": 0 },
+        "impedance_ohm": { "type": "number", "minimum": 0 },
+        "weight_g": { "type": "integer", "minimum": 0 },
+        "electrode_count": { "type": "integer", "enum": [4, 8] },
+        "is_stabilized": { "type": "boolean" },
+        "state": { "type": "integer" },
+        "precision_kg": { "type": "integer" },
+        "kg_scale_division": { "type": "integer" },
+        "lb_scale_division": { "type": "integer" },
+        "timestamp_iso": { "type": "string" },
+        "raw_frame_hex": { "type": "string" },
+        "raw_frames": { "type": "array", "items": { "type": "string" } },
+        "protocol_alg_type": { "type": ["integer", "null"] },
+        "device_id": { "type": "string" },
+        "schema_version": { "type": "string" }
+      }
+    },
+    "algorithm": {
+      "type": "object",
+      "required": [
+        "protocol_alg_type",
+        "android_bfa_type",
+        "native_alg_type",
+        "native_alg_class",
+        "impedance_source",
+        "impedance_ohm_used"
+      ],
+      "properties": {
+        "protocol_alg_type": { "type": ["integer", "null"] },
+        "android_bfa_type": { "type": "string" },
+        "native_alg_type": { "type": "integer" },
+        "native_alg_class": { "type": "string" },
+        "alg_type": { "type": "integer" },
+        "impedance_source": { "type": "string" },
+        "impedance_ohm_used": { "type": "number" },
+        "obesity_level": { "type": "string" },
+        "engine_name": { "type": "string" },
+        "library_name": { "type": "string" },
+        "library_version": { "type": "string" },
+        "schema_version": { "type": "string" }
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "required": [
+        "weight_kg",
+        "bmi",
+        "body_fat_percent",
+        "muscle_rate_percent",
+        "body_water_percent",
+        "bone_mass_kg",
+        "bmr_kcal"
+      ],
+      "properties": {
+        "weight_kg": { "type": "number" },
+        "bmi": { "type": ["number", "null"] },
+        "body_fat_percent": { "type": ["number", "null"] },
+        "fat_mass_kg": { "type": ["number", "null"] },
+        "muscle_rate_percent": { "type": ["number", "null"] },
+        "muscle_mass_kg": { "type": ["number", "null"] },
+        "skeletal_muscle_mass_kg": { "type": ["number", "null"] },
+        "skeletal_muscle_percent": { "type": ["number", "null"] },
+        "body_water_percent": { "type": ["number", "null"] },
+        "water_mass_kg": { "type": ["number", "null"] },
+        "bone_mass_kg": { "type": ["number", "null"] },
+        "protein_mass_kg": { "type": ["number", "null"] },
+        "protein_percent": { "type": ["number", "null"] },
+        "visceral_fat": { "type": ["number", "null"] },
+        "subcutaneous_fat_percent": { "type": ["number", "null"] },
+        "bmr_kcal": { "type": ["integer", "null"] },
+        "metabolic_age": { "type": ["integer", "null"] },
+        "body_score": { "type": ["number", "null"] },
+        "weight_without_fat_kg": { "type": ["number", "null"] },
+        "obesity_level": { "type": ["string", "null"] },
+        "body_type": { "type": ["integer", "null"] },
+        "target_weight_kg": { "type": ["number", "null"] },
+        "standard_weight_kg": { "type": ["number", "null"] },
+        "weight_control_kg": { "type": ["number", "null"] },
+        "bfm_control_kg": { "type": ["number", "null"] },
+        "ffm_control_kg": { "type": ["number", "null"] },
+        "obesity_degree": { "type": ["integer", "null"] }
+      }
+    },
+    "native_raw": { "type": "object" },
+    "validation": {
+      "type": "object",
+      "required": ["parity_status", "reference_app", "validated_metrics"],
+      "properties": {
+        "parity_status": { "type": "string" },
+        "reference_app": { "type": "string" },
+        "validated_metrics": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "string" }
+      }
+    },
+    "session": { "type": "object" }
+  }
+}
