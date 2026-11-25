@@ -124,8 +124,6 @@ class Scale27MeasurementSession:
                     self.battery = d["battery"]
                 if d.get("is_stabilized"):
                     self.is_stabilized = True
-                    if not self.support_zx:
-                        self.is_complete = True
             elif ptype == CMD_ADC_DATA:
                 adcs = list(d.get("adcs") or [])
                 self.adcs_raw = adcs

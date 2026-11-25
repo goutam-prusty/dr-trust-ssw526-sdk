@@ -204,12 +204,17 @@ def raw_adc_to_impedance(raw_adc: float, weight_kg: float) -> float:
 
 
 def decode_weight_body(body16: bytes, unit: int) -> dict[str, Any]:
-    """Decode normalized 16-byte `0xD5` weight body (mirrors `ICBleScale27Protocol::decodeWeightData`)."""
+    """Decode normalized 16-byte `0xD5` weight body (mirrors `ICBleScale27Protocol::decodeWeightData`).
+
+    `ICBleScale27Protocol::getProtocolData` prepends a 1-byte length (`0x11`) before `body16`,
+    which `decodeWeightData` consumes with an initial `ReadByte()`. Thus `body16[0:4]` is the
+    packed weight+flags `uint32` and `body16[4]` is `mode`.
+    """
     if len(body16) < 16:
         raise ValueError(f"Expected 16-byte Scale27 weight body, got {len(body16)}")
 
-    packed = struct.unpack_from(">I", body16, 1)[0]
-    mode = body16[5]
+    packed = struct.unpack_from(">I", body16, 0)[0]
+    mode = body16[4]
 
     weight_g = packed & 0x3FFFF
     kg_div = (packed >> 18) & 0x7
@@ -245,13 +250,13 @@ def decode_weight_body(body16: bytes, unit: int) -> dict[str, Any]:
         "unit": unit,
     }
     if mode == 1:
-        batt_byte = body16[7]
-        out["calibration_mode"] = body16[6]
+        batt_byte = body16[6]
+        out["calibration_mode"] = body16[5]
         out["charging"] = (batt_byte >> 7) & 1
         out["battery"] = batt_byte & 0x7F
-        out["over_weight"] = body16[8]
+        out["over_weight"] = body16[7]
     elif mode == 2:
-        mask = struct.unpack_from(">I", body16, 6)[0]
+        mask = struct.unpack_from(">I", body16, 5)[0]
         out["support_funs"] = [bit for bit in range(32) if (mask >> bit) & 1]
     return out
 
@@ -261,9 +266,9 @@ def decode_adc_body(body16: bytes, unit: int) -> dict[str, Any]:
     if len(body16) < 16:
         raise ValueError(f"Expected 16-byte Scale27 ADC body, got {len(body16)}")
 
-    count = body16[1]
-    adcs = [float(struct.unpack_from(">H", body16, 3 + 2 * i)[0]) for i in range(count)]
-    mode_off = 3 + 2 * count
+    count = body16[0]
+    adcs = [float(struct.unpack_from(">H", body16, 2 + 2 * i)[0]) for i in range(count)]
+    mode_off = 2 + 2 * count
     mode = body16[mode_off] if mode_off < len(body16) else 0
 
     out: dict[str, Any] = {
@@ -288,12 +293,12 @@ def decode_other_body(body16: bytes, unit: int) -> dict[str, Any]:
     """Decode normalized 16-byte `0xD7` heart-rate/other body."""
     if len(body16) < 16:
         raise ValueError(f"Expected 16-byte Scale27 other body, got {len(body16)}")
-    data_type = body16[1]
+    data_type = body16[0]
     out: dict[str, Any] = {"package_type": CMD_OTHER_DATA, "data_type": data_type, "alg_type": body16[15], "unit": unit}
     if data_type == 0:
-        out["hr"] = body16[2]
+        out["hr"] = body16[1]
     elif data_type == 1:
-        out["state"] = body16[2]
+        out["state"] = body16[1]
     return out
 
 
@@ -302,13 +307,13 @@ def decrypt_scale27_frame(frame: bytes) -> Scale27Frame:
     if len(frame) < 2:
         raise ValueError("Scale27 frame too short")
 
-    cmd = frame[1]
-    signed_cmd = cmd - 256 if cmd >= 128 else cmd
-    offset = 8 if signed_cmd < 0 else 2
+    header_byte = frame[1]
+    signed_header = header_byte - 256 if header_byte >= 128 else header_byte
+    offset = 8 if signed_header < 0 else 2
     if len(frame) < offset + 18:
         return Scale27Frame(
             status="imperfect",
-            cmd=cmd,
+            cmd=header_byte,
             body16=b"",
             unit=0,
             checksum_byte=0,
@@ -317,10 +322,11 @@ def decrypt_scale27_frame(frame: bytes) -> Scale27Frame:
         )
 
     body = bytearray(frame[offset : offset + 18])
-    if signed_cmd < 0:
+    if signed_header < 0:
         for i in range(18):
-            body[i] ^= cmd
+            body[i] ^= header_byte
 
+    cmd = body[16]
     checksum_byte = body[17]
     if checksum_byte == 0xDC:
         return Scale27Frame(

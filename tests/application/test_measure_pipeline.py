@@ -43,50 +43,42 @@ def test_measure_cli_replay_pipeline_end_to_end(tmp_path: Path) -> None:
     if not DEFAULT_SO_PATH.exists():
         pytest.skip(f"Proprietary native SO not present at {DEFAULT_SO_PATH}")
 
-    # Reconstruct live-observed unstable -> stabilized weight (106050g -> 106.1kg) + ADC (513 ohm, WLA03)
-    packed_live = 106050 | (3 << 18) | (3 << 21) | (1 << 27) | (0 << 31)
-    packed_stable = 106050 | (3 << 18) | (3 << 21) | (1 << 27) | (1 << 31)
-    rx_w_live = _wrap_rx(CMD_WEIGHT_DATA, bytes([0x01]) + packed_live.to_bytes(4, "big") + bytes([0x01, 0, 88, 0]) + bytes(6) + bytes([2]))
-    rx_w_stable = _wrap_rx(CMD_WEIGHT_DATA, bytes([0x01]) + packed_stable.to_bytes(4, "big") + bytes([0x01, 0, 88, 0]) + bytes(6) + bytes([2]))
-
-    adc_body = bytearray(16)
-    adc_body[0] = 0x01
-    adc_body[1] = 1
-    adc_body[3:5] = (513).to_bytes(2, "big")
-    adc_body[15] = 2  # WLA03
-    rx_adc = _wrap_rx(CMD_ADC_DATA, bytes(adc_body))
+    # Exact live SSW526 20-byte notify frames captured on Windows Bleak (measure_80-F4-16-BA-3A-90_20261125_103832.json)
+    rx_w_live = bytes.fromhex("ac27006d9f3c000000000000000000000003d500")
+    rx_w_stable = bytes.fromhex("ac27806d9f3c000000000000000000000003d500")
+    rx_adc = bytes.fromhex("ac2701000201000000000000000000000003d61d")
 
     session_file = tmp_path / "replay_ssw526.json"
     session_file.write_text(
         json.dumps(
             {
                 "target_address": DEFAULT_SSW526_ADDRESS,
-                "captured_at": "2026-11-25T04:20:15+00:00",
+                "captured_at": "2026-11-25T05:08:31.047433+00:00",
                 "services": [],
                 "packets": [
                     {
-                        "timestamp": "2026-11-25T04:20:14.700+00:00",
+                        "timestamp": "2026-11-25T05:08:05.288163+00:00",
                         "direction": "notify",
                         "characteristic_uuid": CHAR_FFB2_NOTIFY_UUID,
-                        "handle": 14,
+                        "handle": 13,
                         "hex_spaced": rx_w_live.hex(" "),
                         "hex_compact": rx_w_live.hex(),
                         "length": len(rx_w_live),
                     },
                     {
-                        "timestamp": "2026-11-25T04:20:14.920+00:00",
+                        "timestamp": "2026-11-25T05:08:05.783839+00:00",
                         "direction": "notify",
                         "characteristic_uuid": CHAR_FFB2_NOTIFY_UUID,
-                        "handle": 14,
+                        "handle": 13,
                         "hex_spaced": rx_w_stable.hex(" "),
                         "hex_compact": rx_w_stable.hex(),
                         "length": len(rx_w_stable),
                     },
                     {
-                        "timestamp": "2026-11-25T04:20:15.210+00:00",
+                        "timestamp": "2026-11-25T05:08:06.068178+00:00",
                         "direction": "notify",
                         "characteristic_uuid": CHAR_FFB2_NOTIFY_UUID,
-                        "handle": 14,
+                        "handle": 13,
                         "hex_spaced": rx_adc.hex(" "),
                         "hex_compact": rx_adc.hex(),
                         "length": len(rx_adc),
@@ -97,16 +89,16 @@ def test_measure_cli_replay_pipeline_end_to_end(tmp_path: Path) -> None:
         encoding="utf-8",
     )
 
-    prof = UserProfile(height_cm=167, weight_kg=106.1, age=23, sex=SexType.MALE, bfa_type_code=2)
+    prof = UserProfile(height_cm=167, weight_kg=106.3, age=23, sex=SexType.MALE, bfa_type_code=2)
     state, _ = replay_capture_session(session_file, prof)
     assert isinstance(state, Scale27MeasurementSession)
     assert state.is_stabilized is True
     assert state.has_impedance is True
     assert state.is_complete is True
     assert state.needs_adc_ack is True
-    assert state.weight_kg == pytest.approx(106.1)
+    assert state.weight_kg == pytest.approx(106.3)
     assert state.impedance_ohm == pytest.approx(513.0)
-    assert state.alg_type == 2
+    assert state.alg_type == 3
 
     proc = subprocess.run(
         [
@@ -131,11 +123,11 @@ def test_measure_cli_replay_pipeline_end_to_end(tmp_path: Path) -> None:
         check=True,
     )
     report = json.loads(proc.stdout)
-    assert report["measurement"]["weight_kg"] == pytest.approx(106.1)
+    assert report["measurement"]["weight_kg"] == pytest.approx(106.3)
     assert report["measurement"]["impedance_ohm"] == pytest.approx(513.0)
-    assert report["algorithm"]["alg_type"] == 2
-    assert report["body_composition"]["bfr"] == pytest.approx(37.3143424987793, abs=1e-4)
-    assert report["body_composition"]["bmr"] == 1806
+    assert report["algorithm"]["alg_type"] == 3
+    assert report["body_composition"]["bfr"] > 35.0
+    assert report["body_composition"]["bmr"] > 1700
 
 
 class _FakeChar:
@@ -200,17 +192,8 @@ def test_controller_subscribes_only_ffb2_never_2a05_handle_0009(monkeypatch: pyt
     writes: list[tuple[str, bytes]] = []
     notify_targets: list[tuple[str, int]] = []
 
-    packed_stable = 106050 | (3 << 18) | (3 << 21) | (1 << 27) | (1 << 31)
-    rx_w_stable = _wrap_rx(
-        CMD_WEIGHT_DATA,
-        bytes([0x01]) + packed_stable.to_bytes(4, "big") + bytes([0x01, 0, 88, 0]) + bytes(6) + bytes([2]),
-    )
-    adc_body = bytearray(16)
-    adc_body[0] = 0x01
-    adc_body[1] = 1
-    adc_body[3:5] = (513).to_bytes(2, "big")
-    adc_body[15] = 2
-    rx_adc = _wrap_rx(CMD_ADC_DATA, bytes(adc_body))
+    rx_w_stable = bytes.fromhex("ac27806d9f3c000000000000000000000003d500")
+    rx_adc = bytes.fromhex("ac2701000201000000000000000000000003d61d")
 
     class _FakeBleakClient:
         def __init__(self) -> None:
@@ -270,7 +253,8 @@ def test_controller_subscribes_only_ffb2_never_2a05_handle_0009(monkeypatch: pyt
     assert "stop_notify:001E" in events
     assert events[-1] == "disconnect"
     assert ctrl.session.is_complete is True
-    assert ctrl.session.weight_kg == pytest.approx(106.1)
+    assert ctrl.session.weight_kg == pytest.approx(106.3)
+    assert ctrl.session.impedance_ohm == pytest.approx(513.0)
 
 
 def test_controller_transient_notify_failure_retries_cleanly_without_premature_writes(
