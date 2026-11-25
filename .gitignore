@@ -1,0 +1,80 @@
+# Original proprietary inputs & captures (never commit)
+input/apk/*
+!input/apk/.gitkeep
+input/bluetooth-captures/*
+!input/bluetooth-captures/.gitkeep
+captures/**
+!captures/
+!captures/advertisements/
+!captures/gatt/
+!captures/sessions/
+!captures/**/.gitkeep
+
+# Binary APK / DEX / Native / Capture artifacts
+*.apk
+*.apks
+*.xapk
+*.apkm
+*.dex
+*.odex
+*.vdex
+*.art
+*.so
+*.dll
+*.exe
+*.jar
+*.hci
+*.btsnoop
+*.cfa
+*.pcap
+*.pcapng
+*.snoop
+
+# Decompiled / extracted proprietary APK outputs & runtime logs
+analysis/jadx/
+analysis/apktool/
+analysis/native-libraries/*.so
+analysis/runtime/
+*.log
+
+# Downloaded vendor tools
+tools/vendor/
+tools/bin/
+
+# Local measurement databases & personal test records
+*.db
+*.sqlite
+*.sqlite3
+data/private/
+
+# Secrets, keys, credentials, environment files
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+
+# Python & Node tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+node_modules/
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
