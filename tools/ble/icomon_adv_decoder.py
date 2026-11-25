@@ -29,7 +29,36 @@ class IcomonAdvertisementInfo:
     pole_count: int | None = None
     freq_count: int | None = None
     protocol_ver_flag: int | None = None
+    adv_mac: str | None = None
+    adv_protocol_ver_byte: int | None = None
     is_inferred_drtrust_526_family: bool = True
+
+
+def reconstruct_bleak_mfg_bytes(company_id: int | str, payload: bytes | bytearray | str) -> bytes:
+    """Reconstruct raw AD Type 0xFF payload bytes from Bleak's split `(company_id, data)` dict.
+
+    Bleak strips the first 2 little-endian Company Identifier bytes into the dict key;
+    for SSW526 (`company_id = 10156 = 0x27AC`), prepending `0x27AC` LE restores `ac 27 ...`.
+    """
+    cid = int(company_id)
+    if isinstance(payload, str):
+        body = bytes.fromhex(payload.replace(" ", ""))
+    else:
+        body = bytes(payload)
+    return cid.to_bytes(2, "little") + body
+
+
+def parse_bleak_advertisement(
+    manufacturer_data: dict[int | str, str | bytes | bytearray],
+    service_uuids: list[str] | None = None,
+) -> IcomonAdvertisementInfo | None:
+    """Parse Bleak `manufacturer_data` / `manufacturer_data_hex` entries into Icomon header metadata."""
+    for cid, payload in (manufacturer_data or {}).items():
+        raw = reconstruct_bleak_mfg_bytes(cid, payload)
+        info = parse_icomon_advertisement(raw, service_uuids=service_uuids)
+        if info is not None:
+            return info
+    return None
 
 
 def normalize_ffb0_mfg_data(mfg_data: bytes, service_uuids: list[str] | None = None) -> tuple[bytes, bool]:
@@ -62,6 +91,13 @@ def parse_icomon_advertisement(
     pole_count: int | None = None
     freq_count: int | None = None
     proto_ver_flag: int | None = None
+    adv_mac: str | None = None
+    adv_protocol_ver_byte: int | None = None
+
+    if len(norm) >= 8:
+        adv_mac = ":".join(f"{b:02X}" for b in reversed(norm[2:8]))
+    if len(norm) >= 9 and not (proto_major != 0 and device_subtype in (8, 11, 12, 13)):
+        adv_protocol_ver_byte = norm[8]
 
     if proto_major == 0:
         if is_broadcast and b1 in (0, 1):
@@ -112,6 +148,8 @@ def parse_icomon_advertisement(
         pole_count=pole_count,
         freq_count=freq_count,
         protocol_ver_flag=proto_ver_flag,
+        adv_mac=adv_mac,
+        adv_protocol_ver_byte=adv_protocol_ver_byte,
     )
 
 

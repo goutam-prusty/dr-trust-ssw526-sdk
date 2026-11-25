@@ -15,23 +15,25 @@
 - [x] Audit backend endpoints (`analysis/strings/api_endpoints.json`) and confirm local calculation vs cloud sync
 - [x] Document BIA JNI interfaces (`analysis/algorithms/algorithms_inventory.json`), `APP_ARCHITECTURE.md`, and `STATIC_ANALYSIS_PHASE1.md`
 
-## P2 — Phase 2: BLE Protocol Discovery & Toolkit (Waiting on Physical Scale)
+## P2 — Phase 2: BLE Protocol Discovery & Toolkit (Advertisement Verified; Raw ATT Capture Pending)
 - [x] Document preliminary SSW526 BLE protocol in `docs/bluetooth-protocol/PROTOCOL.md` with evidence levels
 - [x] Build `tools/ble/` Bleak toolkit (`ble_device.py`, `scan_devices.py`, `inspect_gatt.py`, `capture_session.py`, `export_capture.py`)
-- [x] Verify Windows host BLE passive scan (`captures/advertisements/smoke_test_scan.json`)
-- [ ] **[User Action Required]** Wake/step onto `SSW526` near laptop to capture its live BLE advertisement & GATT table via `tools/ble/`
+- [x] Capture live `SSW526` BLE advertisement (`80:F4:16:BA:3A:90`, `0000ffb0`, company ID `10156 = 0x27AC` -> `ac 27 90 3a ba 16 f4 80 01`) in `captures/advertisements/scan_20261125_094940.json`
+- [ ] **[User Action Required]** Step onto `SSW526` while running `python tools/ble/capture_session.py 80:F4:16:BA:3A:90 --duration 25` (or with Android HCI Full snoop enabled) to capture raw wire ATT/GATT frames
 
-## P3 — Phase 3: Android Runtime & Split Native Library Extraction (Prep Complete; Waiting on HCI Snoop & Live Weigh-In)
+## P3 — Phase 3: Android Runtime & Split Native Library Analysis (Protocol & BFA Verified Against Live Weigh-In)
 - [x] Create `tools/instrumentation/collect_device_info.ps1`, `capture_logcat.ps1`, `pull_split_apks.ps1`, and `collect_bt_snoop.ps1`
 - [x] Connect Android phone `SM-A556E` via USB Debugging and confirm BLE permissions (`ACCESS_FINE_LOCATION`, `BLUETOOTH_SCAN`, `BLUETOOTH_CONNECT`, `BLUETOOTH_ADVERTISE`)
 - [x] Pull base + `arm64-v8a` / `en` / `xxhdpi` split APKs from phone (`input/apk/device_pull/`) and extract all 13 `arm64-v8a` `.so` libraries unchanged
-- [x] Map all JNI exports (`jni_mapping.json`), disassemble `libICBleProtocol.so` & `libICBodyFatAlgorithms.so`, recover 14-input / 77-output structs, and build working Unicorn ARM64 harness (`tools/decoding/native_bfa_harness.py`) + passive Icomon decoder (`tools/ble/icomon_adv_decoder.py`)
-- [ ] **[User Action Required]** Enable `Enable Bluetooth HCI snoop log` in Developer Options on `SM-A556E` (toggle BT OFF/ON), weigh in on `SSW526` in `Dr Trust 360`, and capture `btsnoop_hci.log` (`tools/instrumentation/collect_bt_snoop.ps1 -CaptureBugreport`) + `logcat`
+- [x] Map all JNI exports (`jni_mapping.json`), disassemble `libICBleProtocol.so` (`ICBleScale27Protocol`) & `libICBodyFatAlgorithms.so`, recover 14-input / 77-output structs, and build working Unicorn ARM64 harness (`tools/decoding/native_bfa_harness.py`) + passive Icomon decoder (`tools/ble/icomon_adv_decoder.py`)
+- [x] Parse Samsung `BTSNOOP_LOG_SUMMARY` (`6,990` records -> verified `0` ACL/ATT payloads under default filtering) and correlate live `bugreport` runtime `ICMeasureStepMeasureOver` weigh-in (`106.1 kg`, `imp=513.0`, `WLA03`) bit-for-bit with `native_bfa_harness.py`
+- [ ] **[User Action Required]** Enable `Enable Bluetooth HCI snoop log -> Enabled (All packets)` in Developer Options on `SM-A556E` (toggle BT OFF/ON), weigh in on `SSW526` in `Dr Trust 360`, and re-run `collect_bt_snoop.ps1 -CaptureBugreport`
 
 ## P4 — Phase 4 & 5: Protocol & Body-Composition Reconstruction
-- [ ] Decode exact `SSW526` BLE framing (from live capture + `libICBleProtocol.so` analysis)
-- [ ] Analyze `libICBodyFatAlgorithms.so` / validate BIA formulas against live `DrTrust 360` outputs across controlled trials
-- [ ] Implement full `src/protocol/`, `src/device/`, and multi-metric `src/algorithms/` with fixture-based tests
+- [x] Decode exact `SSW526` (`Scale27`, `ver=106`) TX/RX wire framing from `libICBleProtocol.so` (`src/protocol/ssw526_codec.py`)
+- [x] Validate native BIA engine against live `DrTrust 360` outputs (`ICBFATypeWLA03`, `alg_type=2`)
+- [ ] Verify `src/protocol/ssw526_codec.py` directly against unfiltered captured ATT notifications (`0xD5`/`0xD6`) once Full HCI/Bleak GATT capture is collected
+- [ ] Implement full `src/device/`, `src/storage/`, and standalone CLI (`src/application/`)
 
 ## P5 — Phase 6: Independent Implementation & End-to-End Pipeline (Foundation Ready)
 - [x] Implement initial `src/models/` (`UserProfile`, `RawScaleMeasurement`, `BodyCompositionResult`) & verified Java helpers in `src/algorithms/`

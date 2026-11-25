@@ -34,27 +34,29 @@ Every protocol claim in this document is annotated with an evidence level:
 2. **Advertisement Parsing [Confirmed]**:  
    `ICDeviceManager.getScanResult` ([ICDeviceManager.java](file:///d:/dr-trust-reverse-engineering/analysis/jadx/sources/cn/icomon/icdevicemanager/ICDeviceManager.java#L680-L755)) and `ICBleHandler.onDiscoverPeripheral` parse AD records using `ICScanRecord` (`0x02/0x03` 16-bit Service UUIDs, `0x09` Local Name, `0x16` Service Data, `0xFF` Manufacturer Data).
    - Special manufacturer headers handled include `0xAC` (`-84`) / `0xCA` (`-54`), dual-manufacturer-record packets (promoting index `1` and injecting `0000FFB0-...`), `PPlusOTA`, `wliot.` (`FE95`), and `CMB` prefixes.
-3. **Target `SSW526` Advertisement Payload [Unknown]**:  
-   Exact advertised local name, RSSI/timing, service UUID list, manufacturer company ID, and whether `SSW526` is GATT-connected or broadcast-only have **not yet been observed** on the physical unit (`W52625020515735`). Live passive scanning with `tools/ble/scan_devices.py` is required.
+3. **Target `SSW526` Advertisement Payload [Confirmed]**:  
+   Observed live from physical `SSW526` (`80:F4:16:BA:3A:90`, RSSI `-54`) in [scan_20261125_094940.json](file:///d:/dr-trust-reverse-engineering/captures/advertisements/scan_20261125_094940.json):
+   - Local Name: `"SSW526"`
+   - Service UUID: `0000ffb0-0000-1000-8000-00805f9b34fb`
+   - Bleak Manufacturer Data: `{"10156": "90 3a ba 16 f4 80 01"}` (`10156 = 0x27AC` LE -> reconstructed AD payload `ac 27 90 3a ba 16 f4 80 01`)
+   - Decoded fields: magic `0xAC`, flags `0x27` (`Connect`, `proto_major=2`, `device_subtype=7`), reversed MAC `80:F4:16:BA:3A:90`, `protocol_ver=1` -> **`ICWeightScale27Worker` / `ICBleProtocolVerScaleNew2` (`106`)**.
 
 ---
 
-## 3. GATT Profile Across Icomon Scale Workers
+## 3. Live GATT Profile (`SSW526` / `ICWeightScale27Worker`)
 
-Static analysis of `cn/icomon/icdevicemanager/manager/worker/scale/` identified **14 scale workers** ([ble_inventory.json](file:///d:/dr-trust-reverse-engineering/analysis/bluetooth/ble_inventory.json)).  
-Across the primary Icomon scale protocol workers (`ICWeightScaleWoker`, `ICWeightScaleNewWorker`, `ICWeightScale27Worker`, `ICWeightScaleA4Worker`, `ICWeightScaleV3Worker`, `ICWeightScaleBroadcastBM02Woker`), the core vendor service and characteristics are consistently defined as:
+Observed live in Android `bta_gattc_display_explore_record` on `SM-A556E` (MTU negotiated `247`):
 
-| Service / Characteristic UUID | Properties / SDK Role | Workers Observing This UUID | Evidence Level |
+| Handle(s) | UUID | Properties / Role | Evidence Level |
 |---|---|---|---|
-| `0000FFB0-0000-1000-8000-00805F9B34FB` | Primary vendor scale GATT service (`SERVICE_UUID`) | `Woker`, `NewWorker`, `27Worker`, `A4Worker`, `V3Worker`, `BM02Woker` | **[Confirmed in SDK]** / **[Hypothesis for SSW526]** |
-| `0000FFB1-0000-1000-8000-00805F9B34FB` | Command Write characteristic (`CHARACTERISTICS_WRITE_UUID`) | `Woker`, `NewWorker`, `27Worker`, `A4Worker`, `V3Worker`, `BM02Woker` | **[Confirmed in SDK]** / **[Hypothesis for SSW526]** |
-| `0000FFB2-0000-1000-8000-00805F9B34FB` | Packet Notification characteristic (`CHARACTERISTICS_NOTIFY_UUID`) | `Woker`, `NewWorker`, `27Worker`, `A4Worker`, `V3Worker`, `BM02Woker` | **[Confirmed in SDK]** / **[Hypothesis for SSW526]** |
-| `0000FFB3-0000-1000-8000-00805F9B34FB` | `CHARACTERISTICS_READ_UUID` (`Woker`/`BM02`) or `CHARACTERISTICS_INDICATE_UUID` (`V3Worker`) | `Woker`, `V3Worker`, `BM02Woker` | **[Confirmed in SDK]** |
-| `0000FFB4-0000-1000-8000-00805F9B34FB` | `CHARACTERISTICS_WRITE_WITHOUTRESP_UUID` | `V3Worker` | **[Confirmed in SDK]** |
-| `0000FFB5-0000-1000-8000-00805F9B34FB` | `CHARACTERISTICS_WRITE_WITHUSER_UUID` | `V3Worker` | **[Confirmed in SDK]** |
-| `0000180A-0000-1000-8000-00805F9B34FB` | Device Information Service (`2A23` MAC, `2A24` Model, `2A25` SN, `2A26` FW, `2A27` HW, `2A28` SW, `2A29` Manf) | `27Worker`, `V3Worker` | **[Confirmed in SDK]** |
+| `0x0001..0x0007` | `00001800-...` | Generic Access (`2a01` Read `0x03`, `2a00` Read `0x05`, `2a04` Read `0x07`) | **[Confirmed Live]** |
+| `0x0008..0x000B` | `00001801-...` | Generic Attribute (`2a05` Indicate `0x0a`, CCCD `2902` at `0x0b`) | **[Confirmed Live]** |
+| `0x000C..0x0011` | `0000FFB0-0000-1000-8000-00805F9B34FB` | Primary Icomon vendor service | **[Confirmed Live]** |
+| decl `0x000D`, val `0x000E` | `0000FFB2-0000-1000-8000-00805F9B34FB` | Notify (`prop=0x10`) | **[Confirmed Live]** |
+| decl `0x0010`, val `0x0011` | `0000FFB1-0000-1000-8000-00805F9B34FB` | Write (`prop=0x08`) | **[Confirmed Live]** |
+| `0x0000180A-...` | Device Information Service (optional) | Not present in `SSW526` `0x01..0x11` explore table; skipped cleanly by `ICWeightScale27Worker` | **[Confirmed Live]** |
 
-*(Alternative non-`FFB0` Icomon workers exist in the SDK — e.g. `0000FFF0`+`181B` in `Shouba`/`Migu`, `6E400001` Nordic UART in `InbodyH20`, `0000FD7B` in `Wyze`, or pure BLE ad broadcast in `ICWeightScaleBroadcastWoker` — so physical GATT enumeration on `SSW526` is mandatory before assuming `FFB0`.)*
+*(Full `Scale27` TX `0xD0`/`0xDF` and RX `0xD5`/`0xD6`/`0xD7` Big-Endian `MStreamBuffer` wire codec derived from `libICBleProtocol.so` is implemented in [ssw526_codec.py](file:///d:/dr-trust-reverse-engineering/src/protocol/ssw526_codec.py). Live Samsung `BTSNOOP_LOG_SUMMARY` captured only filtered HCI control/scan records with `0` ACL/ATT packets, so raw ATT hex frames on handles `0x000e`/`0x0011` still await Full HCI snoop or Bleak GATT session capture.)*
 
 ---
 

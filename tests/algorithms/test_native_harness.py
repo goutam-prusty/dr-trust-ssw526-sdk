@@ -83,3 +83,33 @@ def test_native_multiple_algorithm_types_execute_cleanly(native_engine: IcomonNa
         assert res["code"] == 0
         assert res["bmi"] > 10.0
         assert res["bfr"] > 5.0
+
+
+def test_native_matches_real_live_ssw526_wla03_calculation(native_engine: IcomonNativeBfaEngine) -> None:
+    """Validate `libICBodyFatAlgorithms.so` harness against live `ICMeasureStepMeasureOver` values."""
+    res = native_engine.calc_full(
+        BodyFatInput(
+            weight_kg=106.0999984741211,
+            height_cm=167,
+            sex=1,
+            age=23,
+            alg_type=2,  # ICBFATypeWLA03
+            imp1=513.0,
+        )
+    )
+    assert res["code"] == 0
+    assert res["bmi"] == pytest.approx(38.0, abs=1e-6)
+    assert res["bfr"] == pytest.approx(37.3143424987793, abs=1e-12)
+    assert res["subcutfat"] == pytest.approx(31.609015681233334, abs=1e-12)
+    assert res["vfal"] == pytest.approx(19.996931045857657, abs=1e-12)
+    assert res["muscle"] == pytest.approx(59.55137462615967, abs=1e-12)
+    assert res["bmr"] == 1806
+    assert res["bone"] == pytest.approx(3.3254740826143974, abs=1e-12)
+    assert res["water"] == pytest.approx(45.259044715881345, abs=1e-12)
+    assert res["age"] == 30
+    assert res["protein"] == pytest.approx(14.292329910278326, abs=1e-12)
+    assert res["sm"] == pytest.approx(40.49493474578858, abs=1e-12)
+    assert res["bodyScore"] == pytest.approx(65.0, abs=1e-6)
+    assert res["weightTarget"] == pytest.approx(75.79999923706055, abs=1e-12)
+    assert res["weightStandard"] == pytest.approx(61.400001525878906, abs=1e-12)
+    assert res["bmrStandard"] == 1496
