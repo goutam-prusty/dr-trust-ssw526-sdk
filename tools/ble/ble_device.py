@@ -17,7 +17,7 @@ from pathlib import Path
 from typing import Any
 
 from bleak import BleakClient, BleakScanner
-from bleak.backends.characteristic import BleakGattCharacteristic
+from bleak.backends.characteristic import BleakGATTCharacteristic
 from bleak.backends.device import BLEDevice
 from bleak.backends.scanner import AdvertisementData
 
@@ -209,7 +209,7 @@ class BleScaleSession:
         subscribed: list[str] = []
 
         def make_handler(char_uuid: str, handle: int):
-            def _handler(_sender: BleakGattCharacteristic, data: bytearray) -> None:
+            def _handler(_sender: BleakGATTCharacteristic, data: bytearray) -> None:
                 raw = bytes(data)
                 self.packets.append(
                     CapturedPacket(
